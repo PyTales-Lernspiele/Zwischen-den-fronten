@@ -23,7 +23,7 @@
       "nachklang": {
         "jahr": 1922,
         "datum": "1922",
-        "text": "Im Betrieb wird gestritten, wer schuld war. Zwei sagen, du seist der Einzige gewesen, der damals widersprochen hat. Sie sagen es nicht als Lob."
+        "text": "Jahre später spricht dich jemand auf den Abend im Wirtshaus an. „Du hast ihm damals widersprochen“, sagt er. Du erinnerst dich noch, wie still es am Tisch wurde."
       }
     },
     "wirtshaus_geschwiegen": {
@@ -53,7 +53,8 @@
       "nachklang": {
         "jahr": 1919,
         "datum": "Frühjahr 1919",
-        "text": "Ein Brief aus Rotterdam. Er hat es hinübergeschafft und fragt, ob er zurückkommen kann, jetzt, wo niemand mehr sucht. Unterschrieben hat er mit dem Namen, den er damals im Zivilanzug getragen hat."
+        "text": "Ein Brief aus Rotterdam. Dein Kamerad hat es über die Grenze geschafft. Er fragt, ob er zurückkommen kann. Unter der Frage steht sein Name.",
+        "monat": 3
       }
     },
     "kamerad_gemeldet": {
@@ -71,9 +72,10 @@
       "name": "Bei einer Arbeitsniederlegung vorangegangen",
       "rang": 76,
       "nachklang": {
-        "jahr": 1919,
+        "jahr": 1918,
         "datum": "November 1918",
-        "text": "Im Betrieb wird ein Arbeiterrat gewählt. Man kennt deinen Namen von damals, und man setzt ihn auf die Liste. Der Beamte, der dich 1916 aufgeschrieben hat, sitzt inzwischen woanders."
+        "text": "Im Betrieb wird ein Arbeiterrat gewählt. Man kennt deinen Namen von damals, und man setzt ihn auf die Liste. Der Beamte, der dich 1916 aufgeschrieben hat, sitzt inzwischen woanders.",
+        "monat": 11
       }
     },
     "zaehlung_ausgefuellt": {
@@ -141,7 +143,8 @@
       "nachklang": {
         "jahr": 1919,
         "datum": "Frühjahr 1919",
-        "text": "Das Werk stellt auf Friedensware um. Entlassen wird zuerst, wer zuletzt gekommen ist. Die Haut an deinen Händen ist immer noch gelb, und der Arzt sagt, das gehe wieder weg."
+        "text": "Das Werk stellt auf Friedensware um. Entlassen wird zuerst, wer zuletzt gekommen ist. Die Haut an deinen Händen ist immer noch gelb, und der Arzt sagt, das gehe wieder weg.",
+        "monat": 3
       }
     },
     "lazarett": {
@@ -161,7 +164,8 @@
       "nachklang": {
         "jahr": 1919,
         "datum": "Sommer 1919",
-        "text": "Im Sommer stehen wieder Städter mit Rucksäcken auf dem Hof. Ihr habt zu essen. In der Stadt habt ihr niemanden mehr, der euch grüßt."
+        "text": "Im Sommer stehen wieder Städter mit Rucksäcken auf dem Hof. Ihr habt zu essen. In der Stadt habt ihr niemanden mehr, der euch grüßt.",
+        "monat": 7
       }
     },
     "verwaltung": {
@@ -180,8 +184,9 @@
       "rang": 54,
       "nachklang": {
         "jahr": 1919,
-        "datum": "19. Januar 1919",
-        "text": "Du gehst zum ersten Mal wählen. Die Schlange vor dem Wahllokal ist kürzer als die vor der Ausgabestelle, und sie bewegt sich schneller."
+        "datum": "Frühjahr 1919",
+        "text": "Du nähst einen Mantel um, der für zwei neue Jacken reicht. Neben der Maschine liegt die neue Lebensmittelkarte. Die Woche will noch immer eingeteilt sein.",
+        "monat": 3
       }
     },
     "wohlfahrt": {
@@ -211,7 +216,8 @@
       "nachklang": {
         "jahr": 1923,
         "datum": "Herbst 1923",
-        "text": "Was die Familie gespart hatte, lag in Kriegsanleihen. Im Herbst 1923 reicht die Summe für ein Brot, wenn du dich beeilst."
+        "text": "Im Herbst 1923 ändert der Bäcker die Preise mitten am Tag. Was die Familie vor dem Krieg zur Seite gelegt hat, verliert über Nacht an Wert.",
+        "monat": 10
       }
     },
     "landbevoelkerung": {
@@ -231,7 +237,8 @@
       "nachklang": {
         "jahr": 1919,
         "datum": "August 1919",
-        "text": "Die Fürstenhöfe sind fort. Die neue Verfassung erklärt Adelsbezeichnungen zum Bestandteil des Namens, mehr nicht. Das Gut bleibt, der Vorrang nicht."
+        "text": "Die Fürstenhöfe sind fort. Die neue Verfassung erklärt Adelsbezeichnungen zum Bestandteil des Namens, mehr nicht. Das Gut bleibt, der Vorrang nicht.",
+        "monat": 8
       }
     },
     "kinder": {
@@ -319,6 +326,36 @@
       "name": "Einen Antrag gestellt",
       "rang": 22,
       "nachklang": null
+    },
+    "vater_gefallen": {
+      "gruppe": "lage",
+      "rang": 48,
+      "name": "Dein Vater ist gefallen",
+      "nachklang": {
+        "jahr": 1919,
+        "datum": "1919",
+        "text": "Dein Vater fehlt. Am Tisch erzählen die anderen manchmal von ihm. Heute erzählst du mit."
+      }
+    },
+    "ehemann_gefallen": {
+      "gruppe": "lage",
+      "rang": 48,
+      "name": "Dein Mann ist gefallen",
+      "nachklang": {
+        "jahr": 1919,
+        "datum": "1919",
+        "text": "Dein Mann fehlt. Am Tisch erzählen die anderen manchmal von ihm. Heute erzählst du mit."
+      }
+    },
+    "bruder_gefallen": {
+      "gruppe": "lage",
+      "rang": 48,
+      "name": "Dein Bruder ist gefallen",
+      "nachklang": {
+        "jahr": 1919,
+        "datum": "1919",
+        "text": "Dein Bruder fehlt. Am Tisch erzählen die anderen manchmal von ihm. Heute erzählst du mit."
+      }
     }
   },
   "lebenslauf": {
@@ -357,17 +394,20 @@
       "front": {
         "jahr": 1918,
         "datum": "November 1918",
-        "text": "Der Rückmarsch dauert Wochen. In den Dörfern hängen Fahnen, in Berlin werden die Truppen mit dem Satz begrüßt, kein Feind habe sie überwunden. In deiner Kompanie sind von den Männern des letzten Sommers elf übrig."
+        "text": "Der Rückmarsch dauert Wochen. In den Dörfern hängen Fahnen, in Berlin werden die Truppen mit dem Satz begrüßt, kein Feind habe sie überwunden. In deiner Kompanie sind von den Männern des letzten Sommers elf übrig.",
+        "monat": 11
       },
       "etappe": {
         "jahr": 1918,
         "datum": "November 1918",
-        "text": "Die Formation löst sich auf, bevor der Befehl dazu eintrifft. Züge werden von Soldatenräten eingeteilt, Vorräte verschwinden über Nacht. Du fährst nach Hause mit dem, was in einen Brotbeutel passt."
+        "text": "Die Formation löst sich auf, bevor der Befehl dazu eintrifft. Züge werden von Soldatenräten eingeteilt, Vorräte verschwinden über Nacht. Du fährst nach Hause mit dem, was in einen Brotbeutel passt.",
+        "monat": 11
       },
       "heimat": {
         "jahr": 1918,
         "datum": "November 1918",
-        "text": "Im Ort werden Arbeiter- und Soldatenräte gebildet. Am Rathaus hängt eine rote Fahne, dann wieder keine. Die Läden bleiben leer, aber zum ersten Mal seit vier Jahren fährt kein Zug mehr an die Front."
+        "text": "Im Ort werden Arbeiter- und Soldatenräte gebildet. Am Rathaus hängt eine rote Fahne, dann wieder keine. Die Läden bleiben leer, aber zum ersten Mal seit vier Jahren fährt kein Zug mehr an die Front.",
+        "monat": 11
       }
     },
     "politischeLage": [
@@ -382,7 +422,8 @@
         "eintrag": {
           "jahr": 1919,
           "datum": "November 1919",
-          "text": "Vor einem Untersuchungsausschuss des Reichstags sagt Hindenburg, das deutsche Heer sei von hinten erdolcht worden. Der Satz steht am nächsten Tag in jeder Zeitung. Wer im Feld war, wird von nun an gefragt, auf welcher Seite er dabei gestanden hat."
+          "text": "Vor einem Untersuchungsausschuss des Reichstags sagt Hindenburg, das deutsche Heer sei von hinten erdolcht worden. Der Satz steht am nächsten Tag in jeder Zeitung. Wer im Feld war, wird von nun an gefragt, auf welcher Seite er dabei gestanden hat.",
+          "monat": 11
         }
       },
       {
@@ -399,7 +440,8 @@
         "eintrag": {
           "jahr": 1919,
           "datum": "August 1919",
-          "text": "Am 11. August wird die neue Verfassung unterschrieben. Sie gibt allen ab zwanzig das Wahlrecht, Männern wie Frauen. Ob die Republik hält, entscheidet sich an anderen Stellen als in der Wahlkabine."
+          "text": "Am 11. August wird die neue Verfassung unterschrieben. Sie gibt allen ab zwanzig das Wahlrecht, Männern wie Frauen. Ob die Republik hält, entscheidet sich an anderen Stellen als in der Wahlkabine.",
+          "monat": 8
         }
       },
       {
@@ -417,7 +459,8 @@
     "versailles": {
       "jahr": 1919,
       "datum": "28. Juni 1919",
-      "text": "In Versailles unterschreibt die deutsche Abordnung einen Vertrag, über den sie nicht verhandeln durfte. Er nimmt dem Reich Gebiete, das Heer und sehr viel Geld. In Artikel 231 steht, wer den Krieg zu verantworten habe. In den Zeitungen heißt er von der ersten Zeile an das Diktat."
+      "text": "In Versailles unterschreibt die deutsche Abordnung einen Vertrag, über den sie nicht verhandeln durfte. Er nimmt dem Reich Gebiete, das Heer und sehr viel Geld. In Artikel 231 steht, wer den Krieg zu verantworten habe. In den Zeitungen heißt er von der ersten Zeile an das Diktat.",
+      "monat": 6
     },
     "ausgaenge": [
       {
@@ -506,7 +549,7 @@
         "eintrag": {
           "jahr": 1920,
           "datum": "1920",
-          "text": "In der Wirtschaft am Markt treffen sich die, die dabei waren. Dort wird erzählt, das Heer sei im Feld unbesiegt geblieben und zu Hause verraten worden. Du weißt, wie der Napf aussah und was in den Gräben lag. Du widersprichst nicht, weil es die Einzigen sind, die überhaupt fragen."
+          "text": "In der Wirtschaft am Markt treffen sich die Heimgekehrten. Wieder erzählt einer, das Heer sei im Felde unbesiegt geblieben. Als du von den letzten Wochen erzählst, hört nur dein Tischnachbar weiter zu."
         },
         "lehrplan": "Kl. 9, LB 2: Entstehung der Dolchstoßlegende aus der Erfahrung der Heimkehrer, Frontkämpferverbände."
       },
@@ -555,7 +598,7 @@
         "eintrag": {
           "jahr": 1919,
           "datum": "1919",
-          "text": "Am 19. Januar gehst du zum ersten Mal wählen. Im selben Frühjahr kommen die Verordnungen über die Demobilmachung: Stellen, die Frauen im Krieg übernommen haben, sollen an Heimkehrer zurück. Du bekommst eine Abfindung von zwei Wochenlöhnen und die Auskunft, das sei gerecht."
+          "text": "Am 19. Januar dürfen Frauen im ganzen Reich zur Nationalversammlung wählen. Im Frühjahr sollen viele ihre Stellen wieder abgeben. Bei euch am Tisch wird darüber gestritten, wer über deine Arbeit entscheiden darf."
         },
         "lehrplan": "Kl. 9, LB 1: Frauenwahlrecht 19.1.1919, Weimarer Verfassung; zugleich Verdrängung der Frauen aus der Erwerbsarbeit 1919/20."
       },
@@ -572,11 +615,11 @@
             "versorgung": 1
           }
         },
-        "deutung": "Ihr seid durchgekommen, ohne etwas zu entbehren. Behalten habt ihr es nicht.",
+        "deutung": "Eure Vorräte haben über die letzten Kriegsmonate gereicht. Was die Ersparnisse wert sind, zeigt sich erst später.",
         "eintrag": {
           "jahr": 1923,
           "datum": "1923",
-          "text": "Die Familie hat den Krieg mit ihrem Vermögen überstanden. Neun Zehntel davon liegen in Kriegsanleihen, gezeichnet aus Überzeugung. Im Herbst 1923 reicht die Summe für ein Brot, wenn du dich beeilst."
+          "text": "Was früher für Monate gereicht hätte, reicht im Herbst 1923 gerade für ein Brot. Vor dem Laden zählen alle ihr Geld, bevor der Preis wieder steigt."
         },
         "lehrplan": "Kl. 9, LB 2: Kriegsanleihen, Inflation 1923, Enttäuschung des Bürgertums als Mentalitätsfaktor."
       },
@@ -591,7 +634,7 @@
             "versorgung": 2
           }
         },
-        "deutung": "Ihr seid vollzählig. In dieser Straße ist das die Ausnahme.",
+        "deutung": "Ihr habt einander durch die Kriegsjahre geholfen. Auch jetzt ist jemand da, wenn du Hilfe brauchst.",
         "eintrag": {
           "jahr": 1919,
           "datum": "1919",

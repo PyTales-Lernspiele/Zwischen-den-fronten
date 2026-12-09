@@ -33,6 +33,7 @@ data class LebenslaufZeitleistenEintrag(
     val quelle: String,
     val fachTitel: String? = null,
     val merkmalId: String? = null,
+    val monat: Int = 0,
 )
 
 /**
@@ -233,6 +234,7 @@ class LebenslaufCalculator(
             LebenslaufZeitleistenEintrag(
                 jahr = kriegsende.jahr,
                 datum = kriegsende.datum,
+                monat = kriegsende.monat,
                 text = kriegsende.text,
                 quelle = "Kriegsende",
             )
@@ -242,6 +244,7 @@ class LebenslaufCalculator(
             LebenslaufZeitleistenEintrag(
                 jahr = ausgang.eintrag.jahr,
                 datum = ausgang.eintrag.datum,
+                monat = ausgang.eintrag.monat,
                 text = ausgang.eintrag.text,
                 quelle = "Ausgang",
             )
@@ -254,6 +257,7 @@ class LebenslaufCalculator(
                 LebenslaufZeitleistenEintrag(
                     jahr = nachklang.jahr,
                     datum = nachklang.datum,
+                    monat = nachklang.monat,
                     text = nachklang.text,
                     quelle = "${fach.titel}: $merkmalName",
                     fachTitel = fach.titel,
@@ -276,6 +280,7 @@ class LebenslaufCalculator(
                 LebenslaufZeitleistenEintrag(
                     jahr = politischeLage.eintrag.jahr,
                     datum = politischeLage.eintrag.datum,
+                    monat = politischeLage.eintrag.monat,
                     text = politischeLage.eintrag.text,
                     quelle = "Lage",
                 )
@@ -287,13 +292,24 @@ class LebenslaufCalculator(
             LebenslaufZeitleistenEintrag(
                 jahr = versailles.jahr,
                 datum = versailles.datum,
+                monat = versailles.monat,
                 text = versailles.text,
                 quelle = "Versailles",
             )
         )
 
-        // Stabile Sortierung nach Jahr: Reihenfolge innerhalb desselben Jahres bleibt erhalten.
-        val sortiert = eintraege.sortedBy { it.jahr }
+        for (entscheidung in state.protokoll) {
+            val erinnerung = entscheidung.nachklang ?: continue
+            eintraege.add(LebenslaufZeitleistenEintrag(
+                jahr = erinnerung.jahr,
+                monat = erinnerung.monat,
+                datum = erinnerung.datum,
+                text = erinnerung.text,
+                quelle = entscheidung.wahl,
+            ))
+        }
+
+        val sortiert = eintraege.sortedWith(compareBy({ it.jahr }, { it.monat }))
 
         return LebenslaufErgebnis(
             istVorzeitigerAbbruch = false,

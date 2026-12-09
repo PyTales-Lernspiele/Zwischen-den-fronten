@@ -250,6 +250,14 @@ def main(argv: list[str] | None = None) -> int:
         if ev["bildId"] not in einzelbilder_plan:
             errors.append(f"[{eid}] bildId '{ev['bildId']}' fehlt in medienplan.json")
 
+        for year, month in ev.get("monatImJahr", {}).items():
+            if year not in {str(j) for j in ev["jahre"]} or month not in range(1, 13):
+                errors.append(f"[{eid}] Ungueltige Datierung: {year}/{month}")
+        for vorher, nachher in ev.get("ersetztMerkmale", {}).items():
+            if vorher not in known_merkmale or nachher not in known_merkmale:
+                errors.append(f"[{eid}] Unbekannter Merkmalwechsel: {vorher} -> {nachher}")
+            produced_merkmale.add(nachher)
+
         # Merkmal-Referenzen pruefen
         for field in ("braucht", "brauchtEines", "verbietet", "knuepftAn"):
             for m in ev.get(field, []):
@@ -291,6 +299,11 @@ def main(argv: list[str] | None = None) -> int:
                 spieltexte.append((f"{eid}.opt{oidx}.ausgang", opt["ausgang"]["standard"]))
             for vidx, var in enumerate(opt["ausgang"].get("varianten", [])):
                 spieltexte.append((f"{eid}.opt{oidx}.ausgang.var{vidx}", var["text"]))
+
+            if nachklang := opt.get("nachklang"):
+                spieltexte.append((f"{eid}.opt{oidx}.nachklang", nachklang["text"]))
+                if not nachklang["text"].strip() or not nachklang["datum"].strip():
+                    errors.append(f"[{eid}] Nachklang ohne Text oder Datum.")
 
             for wk in opt.get("wirkung", {}).keys():
                 if wk not in valid_werte:

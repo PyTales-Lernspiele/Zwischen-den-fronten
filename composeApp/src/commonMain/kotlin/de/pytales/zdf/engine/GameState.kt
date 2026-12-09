@@ -9,6 +9,7 @@ import de.pytales.zdf.model.Kapitel
 import de.pytales.zdf.model.KapitelBogen
 import de.pytales.zdf.model.MusterungsGrad
 import de.pytales.zdf.model.MusterungsVermerk
+import de.pytales.zdf.model.Nachklang
 import de.pytales.zdf.model.Pfad
 import de.pytales.zdf.model.SpielModus
 import de.pytales.zdf.model.Stimmung
@@ -57,6 +58,7 @@ data class ProtokollEintrag(
     val jahr: Int,
     val ereignisId: String,
     val wahl: String,
+    val nachklang: Nachklang? = null,
 )
 
 enum class EinstiegKontext {

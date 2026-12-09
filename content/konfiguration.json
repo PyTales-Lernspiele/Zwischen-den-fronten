@@ -48,7 +48,7 @@
         "bezeichnung": "Hunger",
         "hochIstGut": true,
         "erklaerung": "Zeigt, wie satt du wirst. Lebensmittelkarten, lange Schlangen und teure Ware aus dem Schwarzhandel entscheiden darüber, was auf dem Tisch steht.",
-        "folge": "Je voller die Anzeige, desto weniger hast du zu essen. Ist sie ganz voll, endet der Durchgang.",
+        "folge": "Je weniger Segmente leuchten, desto hungriger bist du. Wenn die letzte Versorgung aufgebraucht ist, endet der Durchgang vor dem Epilog.",
         "stufenNamen": [
           "Satt",
           "Knapp",
@@ -75,7 +75,7 @@
         "bezeichnung": "Erschöpfung",
         "hochIstGut": false,
         "erklaerung": "Zeigt, wie sehr Angst, Trauer, Gewalt und harte Arbeit an dir zehren. Schlaf, Ruhe und Menschen, die dir zuhören, bauen dich wieder auf.",
-        "folge": "Je voller die Anzeige, desto schwerer trägst du. Ist sie ganz voll, brichst du zusammen.",
+        "folge": "Je weniger Segmente leuchten, desto erschöpfter bist du. Erreicht die Erschöpfung vor dem Epilog ihren Höchstwert, brichst du zusammen.",
         "stufenNamen": [
           "Ausgeruht",
           "Angespannt",
@@ -102,7 +102,7 @@
         "bezeichnung": "Verdacht",
         "hochIstGut": false,
         "erklaerung": "Zeigt, wie genau Behörden, Militär und Nachbarn auf dich achten. Wer gegen Verbote verstößt oder auffällt, landet in Listen und Akten.",
-        "folge": "Je voller die Anzeige, desto genauer sieht man hin. Auf den letzten Stufen wirst du abgeholt.",
+        "folge": "Je weniger Segmente leuchten, desto stärker wirst du beobachtet. Beim höchsten Verdacht droht vor dem Epilog die Verhaftung.",
         "stufenNamen": [
           "Unbekannt",
           "Aufgefallen",
@@ -129,7 +129,7 @@
         "bezeichnung": "Einsamkeit",
         "hochIstGut": true,
         "erklaerung": "Zeigt, wie viele Menschen zu dir halten: Familie, Kameraden, Nachbarn. Teilen, helfen und ehrlich sein bringen dir Rückhalt, Verrat kostet ihn.",
-        "folge": "Eine volle Anzeige beendet den Durchgang nicht. Sie macht aber alles andere schwerer.",
+        "folge": "Je weniger Segmente leuchten, desto einsamer bist du. Auch mit wenig Rückhalt kannst du weiterspielen.",
         "stufenNamen": [
           "Nicht allein",
           "Ein paar Leute",

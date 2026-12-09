@@ -2,7 +2,7 @@
   "jahrgaenge": [
     {
       "alter": 18,
-      "marke": "Gerade volljährig, ungebunden"
+      "marke": "Jung, am Anfang des eigenen Weges"
     },
     {
       "alter": 35,
@@ -436,7 +436,7 @@
       "kv": {
         "kurz": "k. v.",
         "lang": "kriegsverwendungsfähig",
-        "erklaerung": "Tauglich für den Dienst im Felde. Du wirst einem Feldtruppenteil überwiesen und kommst an die Front.",
+        "erklaerung": "Die Kommission hält dich körperlich für den Dienst an der Front geeignet. Über deinen Einsatz entscheidet die Zuweisung.",
         "befunde": [
           "ohne Befund",
           "kräftiger Körperbau, ohne Befund",

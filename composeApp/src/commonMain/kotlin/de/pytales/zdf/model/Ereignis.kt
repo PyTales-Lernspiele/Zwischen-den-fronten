@@ -32,6 +32,10 @@ data class Ereignis(
     val text: TextFassung,
     val optionen: List<EreignisOption>,
     val quelle: Quelle,
+    val monatImJahr: Map<Int, Int> = emptyMap(),
+    val nurAlsErsteStation: Boolean = false,
+    val nurAlsLetzteStation: Boolean = false,
+    val ersetztMerkmale: Map<String, String> = emptyMap(),
 )
 
 @Serializable
@@ -59,6 +63,7 @@ data class EreignisOption(
     val stimmung: Stimmung? = null,
     val folgeEreignis: FolgeEreignis? = null,
     val zufallsAusgaenge: List<ZufallsAusgang> = emptyList(),
+    val nachklang: Nachklang? = null,
 )
 
 @Serializable

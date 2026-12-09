@@ -33,7 +33,7 @@ class ContentDeserializationTest {
         assertEquals(listOf(1914, 1915, 1916, 1917, 1918, 1919), content.kapitel.kapitel.map { it.jahr })
         assertEquals(1919, content.kapitel.epilogJahr)
 
-        assertEquals(34, content.merkmale.register.size)
+        assertEquals(37, content.merkmale.register.size)
         assertEquals(4, content.merkmale.lebenslauf.faecher.size)
         assertEquals(10, content.merkmale.lebenslauf.ausgaenge.size)
 

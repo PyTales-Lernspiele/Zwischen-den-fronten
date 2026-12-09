@@ -7,6 +7,7 @@ import de.pytales.zdf.model.Geschlecht
 import de.pytales.zdf.model.HartesEndeId
 import de.pytales.zdf.model.MusterungsGrad
 import de.pytales.zdf.model.MusterungsVermerk
+import de.pytales.zdf.model.Nachklang
 import de.pytales.zdf.model.Pfad
 import de.pytales.zdf.model.SpielModus
 import de.pytales.zdf.model.Stimmung
@@ -368,7 +369,7 @@ class GameEngine(
 
         val istNormaleZiehung = !phase.istEinstieg && !phase.istFinale
         val neueZiehungen = if (istNormaleZiehung) state.ziehungenImKapitel + 1 else state.ziehungenImKapitel
-        val mitProtokoll = protokollEintragen(state, ereignisId = ereignis.id, wahl = option.titel)
+        val mitProtokoll = protokollEintragen(state, ereignis.id, option.titel, option.nachklang)
             .copy(ziehungenImKapitel = neueZiehungen)
 
         // Sofortiger Sprung in ein hartes Ende (z. B. `ende_gefallen`) -> respektvolles Auffangnetz
@@ -386,8 +387,9 @@ class GameEngine(
             stimmungUeberschreibung = stimmung,
         )
 
-        val neuVergeben = option.merkmale.filter { !aktualisiert.hatMerkmal(it) }
-        aktualisiert = merkmaleHinzufuegen(aktualisiert, option.merkmale)
+        val ersetzungen = ereignis.ersetztMerkmale.filterKeys { state.hatMerkmal(it) }
+        val neuVergeben = (ersetzungen.values + option.merkmale).distinct().filterNot(state::hatMerkmal)
+        aktualisiert = aktualisiert.copy(merkmale = state.merkmale - ersetzungen.keys + neuVergeben)
 
         val folge = option.folgeEreignis
         if (folge != null) {
@@ -627,7 +629,7 @@ class GameEngine(
 
     fun verfuegbareEreignisse(state: GameState): List<Ereignis> {
         val nurKern = konfiguration.modi.getValue(state.modus).nurKern
-        val merkmalSet = state.merkmale.toSet()
+        val fruehesterMonat = bisherigerMonat(state)
         val gespieltSet = state.gespielteEreignisse.toSet()
         return content.ereignisse.ereignisse.filter { ev ->
             !ev.nurKette &&
@@ -635,9 +637,7 @@ class GameEngine(
                 state.pfad in ev.pfade &&
                 (!nurKern || ev.kern) &&
                 ev.id !in gespieltSet &&
-                ev.braucht.all { it in merkmalSet } &&
-                ev.verbietet.none { it in merkmalSet } &&
-                (ev.brauchtEines.isEmpty() || ev.brauchtEines.any { it in merkmalSet })
+                passtZurSpielgeschichte(ev, state, fruehesterMonat)
         }
     }
 
@@ -804,6 +804,25 @@ class GameEngine(
         )
     }
 
+    private fun bisherigerMonat(state: GameState): Int {
+        val letzterMonat = state.protokoll.asReversed().firstNotNullOfOrNull { eintrag ->
+            if (eintrag.jahr == state.jahr) content.ereignisById[eintrag.ereignisId]?.monatImJahr?.get(state.jahr) else null
+        }
+        // Beim Abwarten kommt der Einberufungsbefehl laut Einstieg erst im Herbst.
+        return letzterMonat ?: if (state.jahr == 1914 && state.hatMerkmal("einberufen")) 9 else 1
+    }
+
+    private fun passtZurSpielgeschichte(ev: Ereignis, state: GameState, fruehesterMonat: Int): Boolean {
+        val monat = ev.monatImJahr[state.jahr]
+        val stationen = content.kapitelByJahr.getValue(state.jahr).ziehungen.getValue(state.modus)
+        return (monat == null || monat >= fruehesterMonat) &&
+            (!ev.nurAlsErsteStation || state.ziehungenImKapitel == 0) &&
+            (!ev.nurAlsLetzteStation || state.ziehungenImKapitel + 1 == stationen) &&
+            ev.braucht.all(state::hatMerkmal) &&
+            ev.verbietet.none(state::hatMerkmal) &&
+            (ev.brauchtEines.isEmpty() || ev.brauchtEines.any(state::hatMerkmal))
+    }
+
     private fun faelligeKetteZiehen(state: GameState): Pair<String, GameState>? {
         val gespieltSet = state.gespielteEreignisse.toSet()
         for ((index, kette) in state.vorgemerkteKetten.withIndex()) {
@@ -812,6 +831,7 @@ class GameEngine(
             if (kette.ereignisId in gespieltSet) continue
             if (state.pfad !in vorlage.pfade) continue
             if (state.jahr !in vorlage.jahre) continue
+            if (!passtZurSpielgeschichte(vorlage, state, bisherigerMonat(state))) continue
 
             val rest = state.vorgemerkteKetten.toMutableList().apply { removeAt(index) }
             return kette.ereignisId to state.copy(vorgemerkteKetten = rest)
@@ -992,11 +1012,13 @@ class GameEngine(
         state: GameState,
         ereignisId: String,
         wahl: String,
+        nachklang: Nachklang? = null,
     ): GameState = state.copy(
         protokoll = state.protokoll + ProtokollEintrag(
             jahr = state.jahr,
             ereignisId = ereignisId,
             wahl = wahl,
+            nachklang = nachklang,
         )
     )
 }

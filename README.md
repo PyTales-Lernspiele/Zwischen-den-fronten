@@ -13,7 +13,7 @@ content/                      Single Source of Truth für alle Spielinhalte & We
   konfiguration.json          Werte, 5 Stufen, Live-Emotionen, Modi, Onboarding, Enden
   herkunft.json               4 Herkünfte, 6 Erwerbslagen, Musterung, Jahrgänge, Namen
   kapitel.json                6 Kapitel (1914–1919) mit Leitfragen, Rückblick & Wirkungen
-  merkmale.json               34 erreichbare Merkmale, 4-Fächer-Lebenslauf & Ausgänge
+  merkmale.json               37 erreichbare Merkmale, 4-Fächer-Lebenslauf & Ausgänge
   ereignisse.json             104 geprüfte Zwei-Entscheidungs-Ereignisse mit 104/104 historischen Vollbelegen (Front/Etappe/Heimat)
   sprachregeln.json           Tabu- & Prüfbegriffe sowie Lesbarkeitsgrenzen (Klasse 8)
   medienplan.json             Bildplan (Stil A): 40 Live-Emotions-Portraits, 6 Kapitel, 17 Schauplätze und 104 individuelle Ereignisszenen
