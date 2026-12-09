@@ -22,6 +22,7 @@ data class Nachklang(
     val jahr: Int,
     val datum: String,
     val text: String,
+    val monat: Int = 0,
 )
 
 @Serializable

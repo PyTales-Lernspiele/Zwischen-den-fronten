@@ -70,6 +70,9 @@
         "voll": "Aufmarsch und Grenzschlachten im August 1914; Deutsches Historisches Museum, LeMO, Der Erste Weltkrieg, sowie Kriegstagebücher der Infanterieregimenter im Bundesarchiv-Militärarchiv Freiburg",
         "art": "darstellung",
         "einordnung": "Kriegstagebücher einzelner Regimenter belegen die hohen Tagesmärsche und Marschausfälle im August 1914. Eine einheitliche Gesamtstatistik über die tatsächliche Belastung auf den Landstraßen entstand daraus jedoch nicht."
+      },
+      "monatImJahr": {
+        "1914": 8
       }
     },
     {
@@ -141,6 +144,9 @@
         "voll": "Militärstrafgesetzbuch für das Deutsche Reich vom 20. Juni 1872 (§§ 128–135: Plünderung und unerlaubte Beute), Reichsgesetzblatt 1872, sowie Felddienst-Ordnung vom 22. März 1908",
         "art": "gesetz",
         "einordnung": "Das Militärstrafgesetzbuch und die Felddienst-Ordnung regelten Requisitionen streng und stellten eigenmächtiges Plündern unter schwere Strafe. Was Soldaten in geräumten Orten tatsächlich nahmen, halten die Vorschriften nicht fest."
+      },
+      "monatImJahr": {
+        "1914": 9
       }
     },
     {
@@ -211,6 +217,9 @@
         "voll": "Kriegs-Sanitätsordnung vom 27. Januar 1907 (Bestimmungen über Erkennungsmarke und Verlustmeldung) sowie Preußische Verlustlisten 1914–1919 im Deutschen Reichsanzeiger",
         "art": "akte",
         "einordnung": "Die Vorschrift über die Erkennungsmarke und die gedruckten Verlustlisten belegen den amtlichen Weg einer Todesnachricht vom Graben bis zur Familie. Sie nennen Namen und Daten, nicht aber, wer den Toten gefunden hat."
+      },
+      "monatImJahr": {
+        "1914": 8
       }
     },
     {
@@ -288,6 +297,9 @@
         "voll": "Übergang zum Stellungskrieg an der Westfront, Herbst 1914; Deutsches Historisches Museum, LeMO, Der Erste Weltkrieg",
         "art": "darstellung",
         "einordnung": "Belegt sind das Erstarren der Westfront von der Nordsee bis zur Schweiz im Herbst 1914 und die Befehle zum Ausbau der Gräben. Über den durchnässten Boden in Flandern sagt eine allgemeine Übersicht kaum etwas aus."
+      },
+      "monatImJahr": {
+        "1914": 11
       }
     },
     {
@@ -365,6 +377,9 @@
         "voll": "Weihnachtsfrieden an der Westfront, 24. bis 26. Dezember 1914; Deutsches Historisches Museum, LeMO",
         "art": "darstellung",
         "einordnung": "Belegt sind Verbrüderungen an mehreren Abschnitten der Westfront und die Divisionsbefehle, die jede Annäherung untersagten. Wie viele Männer beteiligt waren, lässt sich nicht sagen: Wer mitmachte, meldete es nicht."
+      },
+      "monatImJahr": {
+        "1914": 12
       }
     },
     {
@@ -492,7 +507,7 @@
         "front",
         "etappe"
       ],
-      "ort": "Grabenstellung",
+      "ort": "Postausgabe",
       "schauplatzBild": "schauplatz_graben",
       "bildId": "front_feldpost",
       "kartentyp": "feldpost",
@@ -514,7 +529,7 @@
             "abJahr": 1914
           },
           {
-            "text": "Diesmal ist es kein Paket, sondern ein dünner Brief. Das Brot werde knapp, schreibt sie, und die Kinder fragen nach dir. Am Rand steht eine Zahl: was ein Pfund Butter jetzt kostet. Du liest sie dreimal.",
+            "text": "Diesmal ist es ein dünner Brief von zu Hause. Das Brot werde knapp, steht darin. Am Rand steht, was ein Pfund Butter jetzt kostet. Du liest die Zahl dreimal.",
             "abJahr": 1915
           },
           {
@@ -554,7 +569,7 @@
           "titel": "Sie beruhigen",
           "beschreibung": "Alles halb so schlimm, gutes Quartier, warmes Essen.",
           "ausgang": {
-            "standard": "Es liest sich glaubhaft. Du legst den Bogen weg und hast das Gefühl, gerade jemanden verloren zu haben. Deine Hand ist kalt, obwohl der Unterstand geheizt ist.",
+            "standard": "Es liest sich glaubhaft. Du legst den Bogen weg. Deine Finger bleiben kalt, obwohl der Ofen geheizt ist.",
             "varianten": []
           },
           "hinweis": null,
@@ -729,7 +744,7 @@
           "zufallsAusgaenge": []
         },
         {
-          "titel": "Einräumen, was er weiß",
+          "titel": "Die Lücke in der Aussage zugeben",
           "beschreibung": "Du gibst zu, dass du ihn nicht gesehen hast.",
           "ausgang": {
             "standard": "Vierzehn Tage mittlerer Arrest wegen Nachlässigkeit im Dienst. Es ist weniger, als du befürchtet hast. Und mehr, als du verkraftest.",
@@ -834,6 +849,9 @@
         "voll": "Gasangriff bei Ypern am 22. April 1915; Deutsches Historisches Museum, LeMO, Der Erste Weltkrieg",
         "art": "darstellung",
         "einordnung": "Belegt sind Datum, Ort und die Eigenschaft des Chlorgases, schwerer als Luft zu sein und in Senken zu sinken. Wie zuverlässig der einzelne Atemschutz saß, ist daraus nicht abzulesen."
+      },
+      "monatImJahr": {
+        "1915": 4
       }
     },
     {
@@ -957,11 +975,11 @@
             "abJahr": 1915
           },
           {
-            "text": "Im Trichter liegt ein Tornister, den jemand abgeworfen hat. Darin sind Zwieback, eine Blechdose und ein Paar trockene Socken. Der Regen hat alles durchweicht, den Zwieback nicht. Zwei Schritte weiter liegt der, dem es gehört hat.",
+            "text": "Neben dem Gefallenen liegt sein offener Tornister. Zwischen zwei Konserven stecken Fotografien, vom Regen gewellt. Die Uhr an seinem Handgelenk tickt.",
             "abJahr": 1917
           },
           {
-            "text": "In dem eroberten Graben liegt ein Gefallener der Gegenseite. Neben ihm steht sein Tornister offen, und es riecht nach Rindfleisch aus der Büchse. Dazu ein Beutel mit weißem Mehl und ein Paar feste Stiefel. So viel habt ihr seit zwei Jahren nicht gesehen.",
+            "text": "In dem eroberten Graben liegt ein Gefallener. Sein Tornister steht offen. Neben den Fotografien siehst du Konserven mit Rindfleisch. Seine Armbanduhr geht noch.",
             "abJahr": 1918
           }
         ]
@@ -1177,7 +1195,7 @@
           "titel": "Ihnen recht geben",
           "beschreibung": "Du erzählst, was sie hören wollen.",
           "ausgang": {
-            "standard": "Vierzehn Tage lang bist du der Held der Straße. In der Nacht vor der Abfahrt sitzt du in der Küche und wartest, dass es hell wird. Der Koffer steht schon seit acht Uhr im Flur.",
+            "standard": "Beim Bäcker will man hören, dass es dir gut geht. Du sagst es so oft, bis dich keiner mehr fragt. In der Nacht vor der Rückfahrt sitzt du wach neben deinem Koffer.",
             "varianten": []
           },
           "hinweis": null,
@@ -1280,6 +1298,9 @@
         "voll": "Schlacht um Verdun 1916; Deutsches Historisches Museum, LeMO, Der Erste Weltkrieg",
         "art": "darstellung",
         "einordnung": "Belegt sind Beginn, Dauer und die Größenordnung der Verluste, die am Jahresende ungefähr zur Ausgangslage zurückführten. Was in der einzelnen Gruppe geschah, die über die Brustwehr stieg, steht in keiner dieser Darstellungen."
+      },
+      "monatImJahr": {
+        "1916": 2
       }
     },
     {
@@ -1422,6 +1443,9 @@
         "voll": "Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs vom 18. Oktober 1907, Abschnitt über Kriegsgefangene",
         "art": "gesetz",
         "einordnung": "Das Abkommen verpflichtet zur menschlichen Behandlung dessen, der sich ergibt, und beide Seiten hatten es unterschrieben. Was beim Räumen eines Grabens tatsächlich geschah, ist damit nicht belegt."
+      },
+      "monatImJahr": {
+        "1916": 7
       }
     },
     {
@@ -1501,6 +1525,9 @@
         "voll": "Erlass des Preußischen Kriegsministeriums vom 11. Oktober 1916 über die Erhebung der jüdischen Heeresangehörigen; Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Belegt sind der Erlass und die Tatsache, dass das Ergebnis nie veröffentlicht wurde. Gerade das Schweigen wurde nach dem Krieg von antisemitischen Verbänden als Beweis ausgegeben."
+      },
+      "monatImJahr": {
+        "1916": 10
       }
     },
     {
@@ -1546,7 +1573,7 @@
             "abJahr": 1916
           },
           {
-            "text": "Seit zwei Uhr stehst du an, und der Frost geht durch die Sohlen. Die Karte gilt für den halben Laib, den es vielleicht gibt. Vorn sagt eine Frau, das Brot sei aus Rüben und Streckmehl. Hinter dir zählt jemand halblaut die Leute vor sich.",
+            "text": "Seit zwei Uhr stehst du an, und der Frost geht durch die Sohlen. Die Karte gilt für den halben Laib, den es vielleicht gibt. Vorn sagt eine Frau, das Brot sei aus Rüben und Streckmehl. Hinter dir zählt jemand halblaut die Leute vor sich. Aus dem Hinterhof winkt dir der Brothändler.",
             "abJahr": 1917
           },
           {
@@ -1894,45 +1921,67 @@
       "nurKette": false,
       "stimmung": null,
       "braucht": [],
-      "brauchtEines": [],
+      "brauchtEines": [
+        "vater_im_feld",
+        "ehemann_im_feld",
+        "bruder_im_feld"
+      ],
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Ein Brief mit schwarzem Rand liegt im Kasten, und das Papier ist steif. „Gefallen für das Vaterland“ heisst die Formel, und dass er nicht gelitten habe. Eingetragen sind Datum und Ort, sonst nichts.",
+        "standard": "Ein Umschlag mit schwarzem Rand liegt auf dem Tisch. Die Kompanie meldet einen Todesfall in deiner Familie. Auf dem Blatt stehen Ort und Tag.",
         "varianten": [
           {
-            "text": "Der Umschlag hat einen schwarzen Rand, und dein Name steht mit Maschine darauf. „Gefallen für das Vaterland“ heisst die Formel, und dass er nicht gelitten habe. Eingetragen sind Datum und Ort, sonst nichts. Auf der Rückseite steht, wo man den Witwenantrag stellt.",
+            "merkmal": "vater_im_feld",
             "abJahr": 1914,
-            "merkmal": "ehemann_im_feld"
+            "text": "Die Kompanie schreibt, dass dein Vater gefallen ist. Auf dem Blatt stehen Ort und Tag. Die Jüngste fragt, ob er zu Weihnachten kommt."
           },
           {
-            "text": "Der Umschlag hat einen schwarzen Rand und liegt seit dem Mittag auf dem Tisch. „Gefallen für das Vaterland“ heisst die Formel, und dass er nicht gelitten habe. Eingetragen sind Datum und Ort, sonst nichts. Die Jüngste fragt, ob er zu Weihnachten kommt.",
+            "merkmal": "vater_im_feld",
+            "abJahr": 1917,
+            "text": "Die Kompanie schreibt, dass dein Vater gefallen ist. In eurer Straße hängt der dritte schwarze Streifen in diesem Monat. Die Jüngste fragt, ob er zu Weihnachten kommt."
+          },
+          {
+            "merkmal": "vater_im_feld",
+            "abJahr": 1918,
+            "text": "Die Kompanie schreibt, dass dein Vater gefallen ist. Sechs Wochen hat der Brief bis zu euch gebraucht. Die Jüngste fragt, ob er zu Weihnachten kommt."
+          },
+          {
+            "merkmal": "ehemann_im_feld",
             "abJahr": 1914,
-            "merkmal": "vater_im_feld"
+            "text": "Die Kompanie schreibt, dass dein Mann gefallen ist. Auf dem Blatt stehen Ort und Tag. Auf der Rückseite steht, wo du den Witwenantrag stellen kannst."
           },
           {
-            "text": "Der Umschlag mit dem schwarzen Rand ist an die Mutter gerichtet, und sie kann ihn nicht öffnen. „Gefallen für das Vaterland“ heisst die Formel, und dass er nicht gelitten habe. Eingetragen sind Datum und Ort, sonst nichts. Du liest ihn vor, zweimal.",
+            "merkmal": "ehemann_im_feld",
+            "abJahr": 1917,
+            "text": "Die Kompanie schreibt, dass dein Mann gefallen ist. In eurer Straße hängt der dritte schwarze Streifen in diesem Monat. Auf der Rückseite steht, wo du den Witwenantrag stellen kannst."
+          },
+          {
+            "merkmal": "ehemann_im_feld",
+            "abJahr": 1918,
+            "text": "Die Kompanie schreibt, dass dein Mann gefallen ist. Sechs Wochen hat der Brief bis zu euch gebraucht. Auf der Rückseite steht, wo du den Witwenantrag stellen kannst."
+          },
+          {
+            "merkmal": "bruder_im_feld",
             "abJahr": 1914,
-            "merkmal": "bruder_im_feld"
+            "text": "Die Kompanie schreibt, dass dein Bruder gefallen ist. Auf dem Blatt stehen Ort und Tag. Deine Mutter legt dir den Brief hin. Du liest ihn ihr vor, zweimal."
           },
           {
-            "text": "Ein Brief mit schwarzem Rand liegt im Kasten, und das Papier ist steif. „Gefallen für das Vaterland“ heisst die Formel, und dass er nicht gelitten habe. Eingetragen sind Datum und Ort, sonst nichts.",
-            "abJahr": 1914
+            "merkmal": "bruder_im_feld",
+            "abJahr": 1917,
+            "text": "Die Kompanie schreibt, dass dein Bruder gefallen ist. In eurer Straße hängt der dritte schwarze Streifen in diesem Monat. Deine Mutter legt dir den Brief hin. Du liest ihn ihr vor, zweimal."
           },
           {
-            "text": "Ein Brief mit schwarzem Rand, und diesmal kennst du die Handschrift nicht. Gefallen bei einem Angriff, steht darin, mehr nicht. Das Papier ist dünn und an einer Stelle durchgedrückt. In eurer Straße hängt der dritte schwarze Streifen in diesem Monat.",
-            "abJahr": 1917
-          },
-          {
-            "text": "Der Brief mit dem schwarzen Rand kommt sechs Wochen zu spät. Die Kanten sind abgegriffen, als hätte ihn schon jemand gelesen. Gefallen im Juli, steht darin, bei einem Rückzug. Auf dem Tisch liegt ein zweiter Umschlag von der Behörde. Er fragt nach der Anschrift für die Rente der Hinterbliebenen, also der Angehörigen.",
-            "abJahr": 1918
+            "merkmal": "bruder_im_feld",
+            "abJahr": 1918,
+            "text": "Die Kompanie schreibt, dass dein Bruder gefallen ist. Sechs Wochen hat der Brief bis zu euch gebraucht. Deine Mutter legt dir den Brief hin. Du liest ihn ihr vor, zweimal."
           }
         ]
       },
       "optionen": [
         {
           "titel": "In Trauer gehen",
-          "beschreibung": "Schwarzes Kleid, geschlossene Vorhänge, drei Tage.",
+          "beschreibung": "Du trägst Schwarz und ziehst zu Hause die Vorhänge zu.",
           "ausgang": {
             "standard": "Du wirst Teil der stillen Reihe auf der Straße. Die Nachbarinnen bringen, was sie entbehren können.",
             "varianten": []
@@ -1951,7 +2000,7 @@
           "titel": "Den Brief verbrennen",
           "beschreibung": "Du willst das Papier nicht im Haus haben.",
           "ausgang": {
-            "standard": "Du sagst laut, wofür er gestorben sein soll. Im Treppenhaus wird es still, und jemand schließt eine Tür.",
+            "standard": "Der Umschlag rollt sich in der Ofenglut ein. Laut fragst du, wofür er sterben musste. Im Treppenhaus schließt jemand eine Tür.",
             "varianten": []
           },
           "hinweis": null,
@@ -1971,6 +2020,14 @@
         "voll": "Amtliche Gefallenenmeldungen (Vordrucke der Truppenteile und Bezirkskommandos 1914–1918); Deutsches Historisches Museum, LeMO, Kriegsalltag, sowie Museum für Kommunikation Berlin",
         "art": "brief",
         "einordnung": "Erhaltene Todesnachrichten zeigen, dass große Teile des Textes vorgedruckt waren und nur Name, Datum und Truppenteil eingesetzt wurden. Der Vordruck belegt die amtliche Form, nicht die Trauer im Haus danach."
+      },
+      "ersetztMerkmale": {
+        "vater_im_feld": "vater_gefallen",
+        "ehemann_im_feld": "ehemann_gefallen",
+        "bruder_im_feld": "bruder_gefallen"
+      },
+      "monatImJahr": {
+        "1918": 9
       }
     },
     {
@@ -2041,7 +2098,7 @@
         },
         {
           "titel": "Nichts sagen",
-          "beschreibung": "Du schließt die Tür und hältst dich heraus.",
+          "beschreibung": "Du sagst, dass du keine Angaben machen willst.",
           "ausgang": {
             "standard": "Der Schutzmann notiert, dass du keine Angaben machst. Nun wird über dich geredet. Wer nichts sagt, hat etwas zu verbergen, heißt es im Hof.",
             "varianten": []
@@ -2090,13 +2147,13 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Auf dem Tisch liegt das Brot der Woche, und es ist kleiner als der Teller. Seit Februar gilt die Brotkarte, und die Karte rechnet nicht mit Kindern, die wachsen. Du schneidest, und alle sehen zu. Für die Erwachsenen bleibt nichts, wenn die Kinder satt werden sollen.",
+        "standard": "Auf dem Tisch liegt das Mehl für euer Wochenbrot. Die Brotkarte bestimmt die Menge, auch wenn die Kinder wachsen. Neben der Schüssel steht ein Rest Kartoffelmehl. Beim Abwiegen siehst du, wie klein die Stücke werden.",
         "varianten": []
       },
       "optionen": [
         {
           "titel": "Deinen Anteil abgeben",
-          "beschreibung": "Du isst, was übrig bleibt.",
+          "beschreibung": "Du backst wie bisher. Beim Aufteilen bekommen die Kinder deinen Anteil.",
           "ausgang": {
             "standard": "Die Kleinen sind satt und schlafen durch. Dir wird beim Treppensteigen schwarz vor Augen, und du bleibst auf dem Absatz stehen. Es geht vorbei, jedes Mal.",
             "varianten": []
@@ -2135,6 +2192,9 @@
         "voll": "Einführung der Brotkarte in Berlin am 22. Februar 1915; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "darstellung",
         "einordnung": "Belegt sind Zeitpunkt und Verfahren der Rationierung, die im März 1915 auf das ganze Reich ausgedehnt wurde. Wie eine Familie die zugeteilte Menge untereinander aufteilte, regelte keine Verordnung."
+      },
+      "monatImJahr": {
+        "1915": 2
       }
     },
     {
@@ -2210,7 +2270,7 @@
           "titel": "Nebenher arbeiten",
           "beschreibung": "Heimarbeit am Abend, Nähen im Akkord.",
           "ausgang": {
-            "standard": "Es reicht knapp. Du schläfst vier Stunden und siehst deine Kinder nur noch schlafend.",
+            "standard": "Es reicht knapp. Nach der letzten Naht bleiben vier Stunden Schlaf. Wenn die anderen am Tisch sitzen, bist du noch bei der Arbeit.",
             "varianten": []
           },
           "hinweis": null,
@@ -2276,7 +2336,7 @@
             "abJahr": 1917
           },
           {
-            "text": "Die Bauern kennen die Gesichter aus der Stadt inzwischen. Für einen Sack Kartoffeln willst du Bettwäsche und zwei Löffel aus Silber geben. Im Zug sitzen mehr Kinder als Erwachsene, weil Kinder weniger kontrolliert werden. Deine Beine schlafen ein, so eng steht ihr.",
+            "text": "Am Bahnsteig wartet der Zug aufs Land. Für Kartoffeln hast du Bettwäsche und zwei silberne Löffel eingepackt. Aus den Abteilen drängen sich Kindergesichter an die Scheiben. Neben der Sperre steht ein Gendarm.",
             "abJahr": 1918
           }
         ]
@@ -2557,11 +2617,11 @@
             "abJahr": 1915
           },
           {
-            "text": "Am Güterbahnhof steht seit dem Morgen ein Lazarettzug. Es riecht nach Karbol und nach nassem Verbandstoff. Eine Schwester ruft nach Leuten, die Kaffee ausschenken. In den letzten Waggons liegen die, die nicht weitertransportiert werden.",
+            "text": "Am Güterbahnhof steht ein Lazarettzug. Es riecht nach nassem Verbandstoff. Eine Schwester reicht Kaffee durch ein Fenster. Ein Sanitäter ruft nach Leuten, die beim Tragen helfen.",
             "abJahr": 1917
           },
           {
-            "text": "Der Zug hält heute außerhalb, hinter dem Stellwerk. Man sagt, es sei wegen der Grippe, und niemand soll näher heran. Trotzdem stehen zwanzig Leute am Zaun und rufen Namen. Ein Sanitäter winkt ab und zieht sich ein Tuch vors Gesicht.",
+            "text": "Der Zug hält heute hinter dem Stellwerk. Wegen der Grippe sollen die Leute am Zaun warten. Ein Sanitäter bringt frische Tücher. „Wer beim Tragen hilft, kommt mit mir“, ruft er.",
             "abJahr": 1918
           }
         ]
@@ -2677,6 +2737,9 @@
         "voll": "Steckrübenwinter 1916/17; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "darstellung",
         "einordnung": "Belegt sind die verdorbene Kartoffelernte des Herbstes 1916 und die Zuteilung von Kohlrüben an ihrer Stelle. Wie viele Menschen nachts auf abgeerntete Felder gingen, ist nicht gezählt worden."
+      },
+      "monatImJahr": {
+        "1916": 11
       }
     },
     {
@@ -2760,6 +2823,9 @@
         "voll": "Errichtung des Kriegsernährungsamtes im Mai 1916; Deutsches Historisches Museum, LeMO, Kriegswirtschaft",
         "art": "darstellung",
         "einordnung": "Belegt sind Gründung und Auftrag, die Zuteilung im ganzen Reich zu ordnen. Ob sich damit vor Ort mehr änderte als die Zahl der Formulare, ist damit nicht gesagt."
+      },
+      "monatImJahr": {
+        "1916": 5
       }
     },
     {
@@ -2831,6 +2897,9 @@
         "voll": "Bekanntmachung über die Regelung des Verkehrs mit Kohle und Einrichtung des Reichskommissars für die Kohlenverteilung (1916/17), Reichsgesetzblatt; Deutsches Historisches Museum, LeMO, Kriegswirtschaft",
         "art": "zeitung",
         "einordnung": "Städtische Bekanntmachungen und Zeitungsberichte belegen ausbleibende Kohlenzüge, da Militärtransporte Vorrang hatten, sowie Kohlendiebstahl an Bahnhöfen. Sie zeigen die Knappheit, nicht die Kälte in den Wohnungen."
+      },
+      "monatImJahr": {
+        "1916": 12
       }
     },
     {
@@ -2857,7 +2926,7 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Der Brief von der Front liegt auf dem Küchentisch, und das Papier ist an drei Stellen dick vom Schwärzen. Du hältst ihn gegen das Fenster, und es hilft nichts. Was übrig bleibt, ergibt keinen Sinn. Im Hof heißt es, man dürfe darüber nicht sprechen.",
+        "standard": "Ein Nachbar schreibt von der Front. Sein Brief liegt auf dem Küchentisch. Das Papier ist an drei Stellen dick vom Schwärzen. Du hältst ihn gegen das Fenster, und es hilft nichts. Was übrig bleibt, ergibt keinen Sinn. Im Hof heißt es, man dürfe darüber nicht sprechen.",
         "varianten": []
       },
       "optionen": [
@@ -2962,7 +3031,7 @@
           "titel": "An der Maschine bleiben",
           "beschreibung": "Du bleibst stehen, als die anderen hinausgehen.",
           "ausgang": {
-            "standard": "Zwei Stunden lang bist du die Einzige, die arbeitet, und es ist sehr laut. Am Abend liegt Lohn in der Tüte. In der Umkleide spricht dich niemand mehr an.",
+            "standard": "Zwei Stunden lang läuft nur deine Maschine. Am Abend liegt Lohn in der Tüte. In der Umkleide spricht dich niemand an.",
             "varianten": []
           },
           "hinweis": null,
@@ -3084,18 +3153,18 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Nach acht Kilometern Marsch stehst du auf einer Dorfstraße, und es riecht nach Kuhstall. Zehn Tage Ruhequartier, sagt der Befehl, und dann geht es zurück. In der Scheune liegt Stroh, hinter dem Haus ist ein Teich. Der Feldwebel kündigt für morgen früh einen Appell an.",
+        "standard": "Nach acht Kilometern Marsch stehst du auf einer Dorfstraße, und es riecht nach Kuhstall. Zehn Tage Ruhequartier, sagt der Befehl, und dann geht es zurück. In der Scheune liegt Stroh, hinter dem Haus ist ein Teich. Der Feldwebel kündigt für morgen früh einen Appell an. Vom Dorfplatz klingt eine Ziehharmonika herüber.",
         "varianten": [
           {
-            "text": "Nach acht Kilometern Marsch stehst du auf einer Dorfstraße, und es riecht nach Kuhstall. Zehn Tage Ruhequartier, sagt der Befehl, und dann geht es zurück. In der Scheune liegt Stroh, hinter dem Haus ist ein Teich. Der Feldwebel kündigt für morgen früh einen Appell an.",
+            "text": "Nach acht Kilometern Marsch stehst du auf einer Dorfstraße, und es riecht nach Kuhstall. Zehn Tage Ruhequartier, sagt der Befehl, und dann geht es zurück. In der Scheune liegt Stroh, hinter dem Haus ist ein Teich. Der Feldwebel kündigt für morgen früh einen Appell an. Vom Dorfplatz klingt eine Ziehharmonika herüber.",
             "abJahr": 1915
           },
           {
-            "text": "Ablösung, aber nur für vier Tage. Das Dorf ist voll, ihr liegt in einer Scheune ohne Stroh. Es gibt heißes Wasser in der Badeanstalt und eine Kantine ohne Fleisch. Der Feldwebel hat für morgen einen Appell angesetzt.",
+            "text": "Ablösung, aber nur für vier Tage. Das Dorf ist voll, ihr liegt in einer Scheune ohne Stroh. Es gibt heißes Wasser in der Badeanstalt und eine Kantine ohne Fleisch. Der Feldwebel hat für morgen einen Appell angesetzt. Vom Dorfplatz klingt eine Ziehharmonika herüber.",
             "abJahr": 1917
           },
           {
-            "text": "Ablösung im Herbst, drei Tage in einem Dorf hinter der Front. Die Feldküche steht auf dem Kirchplatz und hat nur Rübensuppe. Im Quartier riecht es nach nassem Stroh und nach Karbol. Von zwanzig aus deiner Gruppe sind sieben noch dieselben wie im Frühjahr.",
+            "text": "Ablösung im Herbst, drei Tage in einem Dorf hinter der Front. Die Feldküche steht auf dem Kirchplatz und hat nur Rübensuppe. Im Quartier riecht es nach nassem Stroh und nach Karbol. Von zwanzig aus deiner Gruppe sind sieben noch dieselben wie im Frühjahr. Vom Dorfplatz klingt eine Ziehharmonika herüber.",
             "abJahr": 1918
           }
         ]
@@ -3103,7 +3172,7 @@
       "optionen": [
         {
           "titel": "Schlafen und schweigen",
-          "beschreibung": "Zehn Tage lang so wenig tun wie möglich.",
+          "beschreibung": "Die Tage bis zum Rückmarsch gehören dir.",
           "ausgang": {
             "standard": "Du schläfst zwölf Stunden am Stück. Beim Aufwachen weißt du einen Moment lang nicht, wo du bist. Es ist das erste Mal seit Monaten, dass dich nichts weckt.",
             "varianten": []
@@ -3143,6 +3212,9 @@
         "voll": "Stellungskrieg, Ablösung und Ruhequartiere hinter der Westfront; Deutsches Historisches Museum, LeMO, Kriegsalltag, sowie Sammlung Feldpost 1914–1918, Bibliothek für Zeitgeschichte Stuttgart",
         "art": "erinnerung",
         "einordnung": "Feldpostbriefe und Kriegstagebücher schildern den Wechsel zwischen vorderster Stellung und Ruhequartier. Sie zeigen einzelne Abschnitte, aber keine feste Regel, weil der Turnus je nach Frontlage stark schwankte."
+      },
+      "monatImJahr": {
+        "1918": 9
       }
     },
     {
@@ -3219,7 +3291,7 @@
           "titel": "Zu den Nachbarinnen gehen",
           "beschreibung": "Ein Nachmittag am Tisch, mit anderen.",
           "ausgang": {
-            "standard": "Der Kaffee ist dünn und heiß, und die Tassen passen nicht zusammen. Ihr redet über alles außer über den Krieg, und irgendwann doch über ihn. Es ist der erste Nachmittag seit langem, an dem gelacht wird.",
+            "standard": "Die Tassen auf dem Tisch passen nicht zusammen. Ihr redet über alles außer über den Krieg, und irgendwann doch über ihn. Zum ersten Mal seit Langem wird gelacht.",
             "varianten": []
           },
           "hinweis": null,
@@ -3239,6 +3311,9 @@
         "voll": "Tagebücher und Briefe zum zivilen Kriegsalltag 1914–1918; Deutsches Historisches Museum, LeMO, Kriegsalltag, sowie Deutsches Tagebucharchiv Emmendingen",
         "art": "erinnerung",
         "einordnung": "Private Tagebücher und Briefe lassen gelegentlich erkennen, wie Familien ruhige Sonntage ohne Anstehen erlebten. Gerade solche unauffälligen Tage wurden jedoch selten festgehalten, weil äußerlich nichts Besonderes geschah."
+      },
+      "monatImJahr": {
+        "1918": 9
       }
     },
     {
@@ -3271,7 +3346,7 @@
       "optionen": [
         {
           "titel": "Sich freiwillig melden",
-          "beschreibung": "Du stellst dich in die Reihe, bevor der Befehl kommt.",
+          "beschreibung": "Du trittst vor und nennst dem Schreiber deinen Namen.",
           "ausgang": {
             "standard": "Die Kommission arbeitet schnell und streng, und von zehn Freiwilligen wird nicht jeder genommen. Ein Schreiber trägt deinen Namen in eine Liste ein. Noch am selben Nachmittag stehst du in Unterhosen vor dem Arzt.",
             "varianten": []
@@ -3481,8 +3556,21 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "In der Halle ist es so laut, dass man sich anschreien muss. Auf die Wagen hat jemand mit Kreide geschrieben, wohin es angeblich geht. Es riecht nach Kohle und nach zu vielen Menschen. Dann pfeift es, und der Zug setzt sich in Bewegung.",
-        "varianten": []
+        "standard": "In der Bahnhofshalle ist es so laut, dass ihr euch kaum versteht. Am offenen Wagenfenster hebt jemand aus deiner Familie die Hand. Der Schaffner geht die Wagen ab. Gleich wird er pfeifen.",
+        "varianten": [
+          {
+            "merkmal": "vater_im_feld",
+            "text": "In der Bahnhofshalle ist es so laut, dass ihr euch kaum versteht. Am offenen Wagenfenster hebt dein Vater die Hand. Der Schaffner geht die Wagen ab. Gleich wird er pfeifen."
+          },
+          {
+            "merkmal": "ehemann_im_feld",
+            "text": "In der Bahnhofshalle ist es so laut, dass ihr euch kaum versteht. Am offenen Wagenfenster hebt dein Mann die Hand. Der Schaffner geht die Wagen ab. Gleich wird er pfeifen."
+          },
+          {
+            "merkmal": "bruder_im_feld",
+            "text": "In der Bahnhofshalle ist es so laut, dass ihr euch kaum versteht. Am offenen Wagenfenster hebt dein Bruder die Hand. Der Schaffner geht die Wagen ab. Gleich wird er pfeifen."
+          }
+        ]
       },
       "optionen": [
         {
@@ -3630,15 +3718,15 @@
         "kamerad_gedeckt"
       ],
       "text": {
-        "standard": "Ein Schreiber holt dich aus dem Unterstand in die Baracke des Stabes. Drinnen ist es warm, zum ersten Mal seit Wochen. Auf dem Tisch liegt eine Akte, die zwei Jahre alt ist. Wieder aufgemacht hat sie der Gerichtsherr, der Offizier mit der Macht zur Anklage. Ein Name ist aufgetaucht, und deiner steht daneben.",
+        "standard": "Der Schreiber legt dir zwei Blätter hin. Beim Appell hast du deinen Kameraden als abkommandiert gemeldet. Inzwischen hat der Stab geantwortet. Dort hat er sich nie gemeldet. „Wann hast du ihn zuletzt gesehen?“, fragt der Schreiber.",
         "varianten": []
       },
       "optionen": [
         {
-          "titel": "Die Akte bestätigen",
-          "beschreibung": "Du nickst zu dem, was der Schreiber dir vorliest.",
+          "titel": "Den letzten Abend schildern",
+          "beschreibung": "Du sagst, dass du ihn am Abend vor dem Appell noch gesehen hast.",
           "ausgang": {
-            "standard": "Der Gerichtsherr schließt die Mappe und lässt dich gehen. Zwei Wochen später kommt die Nachricht, dass ein Urteil ergangen ist. In deiner Gruppe weiß jeder, wer geholt wurde und zurückkam.",
+            "standard": "Der Schreiber fragt, wer noch im Unterstand war. Du nennst keinen Namen. Als du gehen darfst, wartet draußen schon der nächste Zeuge.",
             "varianten": []
           },
           "hinweis": null,
@@ -3652,10 +3740,10 @@
           "zufallsAusgaenge": []
         },
         {
-          "titel": "Nichts hinzufügen",
-          "beschreibung": "Du wiederholst Wort für Wort, was du damals gemeldet hast.",
+          "titel": "Bei der Meldung bleiben",
+          "beschreibung": "Du bestehst darauf, dass dein Kamerad zum Stab musste.",
           "ausgang": {
-            "standard": "Der Schreiber schreibt langsam mit, und du hörst die Feder kratzen. Vierzehn Tage verschärfter Arrest wegen widersprüchlicher Angaben. Danach steht dein Name in der Akte, aber nicht als Zeuge.",
+            "standard": "Der Schreiber legt die Antwort des Stabs auf deine Aussage. Wegen der falschen Meldung bekommst du vierzehn Tage Arrest. Die Männer deiner Gruppe wissen, dass du keinen von ihnen genannt hast.",
             "varianten": []
           },
           "hinweis": null,
@@ -3752,6 +3840,9 @@
         "voll": "Aprilstreiks in Berlin und Leipzig nach der Kürzung der Brotration, 16. bis 23. April 1917; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "zeitung",
         "einordnung": "Zeitungs- und Polizeiberichte dokumentieren die Massenstreiks im April 1917 nach der Kürzung der Brotration sowie die Forderungen der Arbeiterschaft. Sie nennen Teilnehmerzahlen, nicht aber die Abwägungen am einzelnen Werktor."
+      },
+      "monatImJahr": {
+        "1917": 4
       }
     },
     {
@@ -3773,7 +3864,9 @@
       "wiederholbar": false,
       "nurKette": false,
       "stimmung": null,
-      "braucht": [],
+      "braucht": [
+        "ruestung"
+      ],
       "brauchtEines": [
         "uk"
       ],
@@ -3790,7 +3883,7 @@
           "titel": "Den Wechsel beantragen",
           "beschreibung": "Im Werk nebenan zahlen sie mehr und haben eine Kantine.",
           "ausgang": {
-            "standard": "Der Ausschuss gibt dir den Abkehrschein nach drei Wochen. Im neuen Werk gibt es mittags eine warme Mahlzeit. Die Leute an deiner alten Bank grüßen dich seitdem knapp.",
+            "standard": "Nach drei Wochen hast du beide Bescheide. Du darfst das Werk wechseln und bleibst für die Rüstungsarbeit zurückgestellt. Im neuen Werk gibt es mittags eine warme Mahlzeit.",
             "varianten": []
           },
           "hinweis": null,
@@ -4031,7 +4124,7 @@
         },
         {
           "titel": "Ohne Anmeldung gehen",
-          "beschreibung": "Du faltest das Blatt zusammen und gehst nach Hause.",
+          "beschreibung": "Du nimmst dein Kind an die Hand und gehst nach Hause.",
           "ausgang": {
             "standard": "Mittags isst dein Kind, was du morgens abgezweigt hast. Niemand im Haus weiß, wie knapp es steht. Abends fragt es nicht mehr nach der Suppe.",
             "varianten": []
@@ -4080,14 +4173,14 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Du sitzt auf einem Munitionskasten und hältst das Kochgeschirr auf den Knien. Darin schwimmt Dörrgemüse, also getrocknetes Gemüse aus der Fabrik. Dazu liegen Stücke Kohlrübe in der Brühe, sonst Futter für das Vieh. Der Mann neben dir kaut lange und sagt: „Riecht wie der Stall zu Hause.“",
+        "standard": "An der Feldküche stellt der Koch zwei volle Kübel auf die Erde. Er braucht jemanden, der sie mit ihm zur Gruppe trägt. Auf deiner Brotscheibe liegt Reif. Der jüngste Rekrut steht neben dir und sieht auf das Brot.",
         "varianten": [
           {
-            "text": "Du sitzt auf einem Munitionskasten und hältst das Kochgeschirr auf den Knien. Darin schwimmt Dörrgemüse, also getrocknetes Gemüse aus der Fabrik. Dazu liegen Stücke Kohlrübe in der Brühe, sonst Futter für das Vieh. Der Mann neben dir kaut lange und sagt: „Riecht wie der Stall zu Hause.“",
+            "text": "An der Feldküche stellt der Koch zwei volle Kübel auf die Erde. Er braucht jemanden, der sie mit ihm zur Gruppe trägt. Auf deiner Brotscheibe liegt Reif. Der jüngste Rekrut steht neben dir und sieht auf das Brot.",
             "abJahr": 1917
           },
           {
-            "text": "Du stehst in der Schlange und hältst das kalte Kochgeschirr fest. Vor dir wartet ein Junge, der im Frühjahr achtzehn geworden ist. Der Koch schöpft Dörrgemüse, also getrocknetes Gemüse aus der Fabrik. Dein Riemen sitzt zwei Löcher enger als im Sommer. Der Alte hinter dir sagt: „Drahtverhau, so nennen wir das seit zwei Jahren.“",
+            "text": "An der Feldküche schöpft der Koch Dörrgemüse in die Kübel. Er braucht Hilfe beim Tragen. Du bekommst eine Kelle für dein Kochgeschirr und ein Stück Brot. Der Junge neben dir hat seines schon gegessen.",
             "abJahr": 1918
           }
         ]
@@ -4113,7 +4206,7 @@
         },
         {
           "titel": "Das Brot abgeben",
-          "beschreibung": "Du schiebst deine Scheibe dem Jüngsten hin und behältst die Brühe.",
+          "beschreibung": "Du reichst dem Jüngsten dein Brot, während die anderen die Kübel nehmen.",
           "ausgang": {
             "standard": "Er isst die Scheibe in drei Bissen und nickt dir zu. Dein Magen knurrt bis in die Nacht. Am Morgen rückt er im Unterstand für dich zur Seite.",
             "varianten": []
@@ -4211,6 +4304,9 @@
         "voll": "Feldpostbriefe und Stimmungsberichte der Briefprüfstellen zur Russischen Revolution 1917; Bibliothek für Zeitgeschichte Stuttgart und Deutsches Historisches Museum, LeMO",
         "art": "brief",
         "einordnung": "Erhaltene Feldpostbriefe aus dem Jahr 1917 zeigen, wie Nachrichten und Gerüchte über Umsturz und Waffenruhe im Osten die Hoffnung auf Frieden weckten. Ein einzelner Brief belegt jedoch nicht, wie verbreitet diese Haltung war."
+      },
+      "monatImJahr": {
+        "1917": 3
       }
     },
     {
@@ -4298,6 +4394,10 @@
         "voll": "Feldpostbriefe aus dem Stellungskrieg 1916–1918; Museum für Kommunikation Berlin, Feldpost-Archiv, sowie Bibliothek für Zeitgeschichte Stuttgart",
         "art": "brief",
         "einordnung": "Soldatenbriefe aus den Kriegswintern schildern Kälte, Nässe und fehlendes Brennholz in den Unterständen. Solche Selbstzeugnisse geben einen unmittelbaren Eindruck des Alltags, zeigen aber stets nur einen einzelnen Frontabschnitt."
+      },
+      "monatImJahr": {
+        "1917": 1,
+        "1918": 1
       }
     },
     {
@@ -4441,6 +4541,9 @@
         "voll": "Amtliche Bekanntmachung über die Wiederaufnahme des unbeschränkten U-Boot-Krieges ab 1. Februar 1917, Deutscher Reichsanzeiger; Deutsches Historisches Museum, LeMO",
         "art": "zeitung",
         "einordnung": "Tageszeitungen vom Februar 1917 druckten die amtliche Ankündigung des unbeschränkten U-Boot-Krieges und die Hoffnung auf ein rasches Kriegsende ab. Was die Lesenden wirklich glaubten, lässt sich aus zensierten Blättern nicht direkt ablesen."
+      },
+      "monatImJahr": {
+        "1917": 2
       }
     },
     {
@@ -4475,7 +4578,7 @@
             "abJahr": 1917
           },
           {
-            "text": "Der Ofen ist seit gestern aus, und die Wand ist feucht. Kohle gibt es nur noch gegen einen Schein vom Amt. Die Schule ist geschlossen, weil dort auch nicht geheizt wird. Aus dem Hof holt jemand nachts die letzten Latten vom Schuppen.",
+            "text": "Der Ofen ist seit gestern aus, und die Wand ist feucht. Kohle gibt es nur noch gegen einen Schein vom Amt. Die Schule ist geschlossen, weil dort auch nicht geheizt wird. Aus dem Hof holt jemand nachts die letzten Latten vom Schuppen. An der Straße fehlen schon Bretter im Bauzaun.",
             "abJahr": 1918
           }
         ]
@@ -4523,6 +4626,9 @@
         "voll": "Verordnungen des Reichskommissars für die Kohlenverteilung 1917/18 sowie zeitgenössische Stadtberichte zu Heizsperren und Schulschließungen; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "zeitung",
         "einordnung": "Bekanntmachungen und Zeitungsberichte aus den Wintern 1917 und 1918 belegen Kohlenkarten, Sperrstunden und geschlossene Schulen. Sie nennen Zuteilungsmengen, aber nicht das Frieren in ungeheizten Zimmern."
+      },
+      "monatImJahr": {
+        "1917": 1
       }
     },
     {
@@ -4557,7 +4663,7 @@
             "abJahr": 1917
           },
           {
-            "text": "Der Mann mit dem Handwagen kommt zum dritten Mal in diesem Jahr. Diesmal stehen auch Türklinken aus Messing auf der Liste. Er hat eine Bescheinigung dabei und einen Betrag, der nichts wert ist. Im Treppenhaus klappert der Wagen, weil kaum noch etwas darin liegt.",
+            "text": "Der Mann mit dem Handwagen kommt zum dritten Mal in diesem Jahr. Diesmal stehen auch Türklinken aus Messing auf der Liste. Er hat eine Bescheinigung dabei und einen Betrag, der nichts wert ist. Im Treppenhaus klappert der Wagen, weil kaum noch etwas darin liegt. Im Regal stehen noch der Kupferkessel und die beiden Leuchter.",
             "abJahr": 1918
           }
         ]
@@ -4906,6 +5012,9 @@
         "voll": "Rückzugs- und Räumungsbefehle der Obersten Heeresleitung und der Armeeoberkommandos, Herbst 1918; Bundesarchiv-Militärarchiv Freiburg, sowie Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Regiments- und Divisionsbefehle aus dem Herbst 1918 zeigen den schrittweisen Rückzug und das Zurücklassen schwerer Bestände. Sie nennen Fristen und Material, nicht die wachsende Kriegsmüdigkeit der Truppe."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -4983,6 +5092,9 @@
         "voll": "Novemberrevolution 1918 und Bildung von Arbeiter- und Soldatenräten; Deutsches Historisches Museum, LeMO, Novemberrevolution",
         "art": "darstellung",
         "einordnung": "Belegt ist, dass sich im November 1918 in vielen Städten Arbeiter- und Soldatenräte bildeten. Wer in einem einzelnen Betrieb gewählt wurde, steht in keiner Übersicht."
+      },
+      "monatImJahr": {
+        "1918": 11
       }
     },
     {
@@ -5059,6 +5171,9 @@
         "voll": "Spanische Grippe 1918/19 im Deutschen Reich; Deutsches Historisches Museum, LeMO, Kriegsalltag, sowie Veröffentlichungen des Reichsgesundheitsamtes 1918/19",
         "art": "zeitung",
         "einordnung": "Zeitungsberichte und Bekanntmachungen vom Herbst 1918 belegen die rasche Ausbreitung der schweren Grippewelle und städtische Gegenmaßnahmen. Sie nennen Todesfälle und Verbote, erfassen aber nicht die Pflege in überfüllten Wohnungen."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -5136,6 +5251,9 @@
         "voll": "Sanitätsbericht über das Deutsche Heer 1914/1918, Band III, Berlin 1934 (Abschnitt Grippe 1918), sowie Erinnerungen von Pflegepersonal des Roten Kreuzes",
         "art": "erinnerung",
         "einordnung": "Sanitätsberichte und Aufzeichnungen von Schwestern belegen die Überlastung der Lazarette während der Grippewelle im Herbst 1918. Ein einzelner Bericht zeigt Erschöpfung und Hilflosigkeit, nicht die Gesamtzahl der Erkrankten im Reich."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -5208,6 +5326,9 @@
         "voll": "Deutsche Frühjahrsoffensive (Unternehmen Michael) ab 21. März 1918; Deutsches Historisches Museum, LeMO, Der Erste Weltkrieg",
         "art": "darstellung",
         "einordnung": "Belegt sind Beginn und Verlauf der deutschen Angriffe des Frühjahrs 1918 sowie die Rolle der Sturmtruppen. Wie der einzelne Mann diese Tage erlebte, steht in keiner Übersicht."
+      },
+      "monatImJahr": {
+        "1918": 3
       }
     },
     {
@@ -5280,6 +5401,9 @@
         "voll": "Matrosenaufstand in Kiel und Ausbreitung der Revolution im November 1918; Deutsches Historisches Museum, LeMO, Novemberrevolution",
         "art": "darstellung",
         "einordnung": "Belegt ist, dass Matrosen ab Anfang November mit der Bahn durch das Reich fuhren und Räte bildeten. Wie einzelne Soldaten an den Bahnhöfen darauf reagierten, ist daraus nicht abzulesen."
+      },
+      "monatImJahr": {
+        "1918": 11
       }
     },
     {
@@ -5353,7 +5477,11 @@
         "voll": "Waffenstillstandsabkommen von Compiègne, 11. November 1918",
         "art": "darstellung",
         "einordnung": "Belegt sind der Tag und die Stunde, zu der die Kampfhandlungen eingestellt wurden. Was in den Gräben in dieser Stunde gesprochen wurde, ist daraus nicht abzulesen."
-      }
+      },
+      "monatImJahr": {
+        "1918": 11
+      },
+      "nurAlsLetzteStation": true
     },
     {
       "id": "heimat_1918_januarstreik",
@@ -5379,16 +5507,26 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Am Montagmorgen bleibt die Halle kalt, und niemand legt die Hand an. Draußen stehen sie zu Hunderten und rufen nach Brot und nach Frieden. Die Zeitung von morgen wird von Kohlenmangel schreiben. Ein Aufseher schreibt auf, wer nicht am Platz steht.",
-        "varianten": []
+        "standard": "Auf deinem Weg durch den Ort kommst du am Werktor vorbei. Arbeiterinnen stehen draußen und rufen nach Brot und Frieden. Eine Nachbarin winkt dir zu. „Bleib bei uns!“ Am Tor schreibt ein Aufseher Namen auf.",
+        "varianten": [
+          {
+            "merkmal": "ruestung",
+            "text": "Am Montagmorgen bleibt die Halle kalt, und niemand legt die Hand an. Draußen stehen sie zu Hunderten und rufen nach Brot und nach Frieden. Die Zeitung von morgen wird von Kohlenmangel schreiben. Ein Aufseher schreibt auf, wer nicht am Platz steht."
+          }
+        ]
       },
       "optionen": [
         {
-          "titel": "Vor das Tor gehen",
-          "beschreibung": "Du legst die Feile hin und gehst zu den anderen hinaus.",
+          "titel": "Sich dem Streik anschließen",
+          "beschreibung": "Du stellst dich zu denen vor dem Tor.",
           "ausgang": {
-            "standard": "Draußen ist es kalt, und ihr steht bis zum Mittag. Am dritten Tag wird der Betrieb unter militärische Aufsicht gestellt. Zwei aus deiner Kolonne bekommen den Gestellungsbefehl.",
-            "varianten": []
+            "standard": "Du bleibst bis Mittag bei deiner Nachbarin. Den ganzen Vormittag bleibt deine eigene Arbeit liegen. Als du abends nach Hause kommst, steht sie mit einem Teller Suppe vor deiner Tür.",
+            "varianten": [
+              {
+                "merkmal": "ruestung",
+                "text": "Draußen ist es kalt, und ihr steht bis zum Mittag. Am dritten Tag wird der Betrieb unter militärische Aufsicht gestellt. Zwei aus deiner Kolonne bekommen den Gestellungsbefehl."
+              }
+            ]
           },
           "hinweis": "kann Einberufung bedeuten",
           "wirkung": {
@@ -5402,11 +5540,16 @@
           "zufallsAusgaenge": []
         },
         {
-          "titel": "Am Platz bleiben",
-          "beschreibung": "Du arbeitest weiter und siehst nicht zum Fenster.",
+          "titel": "Der eigenen Arbeit nachgehen",
+          "beschreibung": "Du hältst dich aus dem Streik heraus.",
           "ausgang": {
-            "standard": "Bis Freitag gehörst du zu den wenigen mit vollem Lohn. In der Kantine ist der Tisch neben dir frei. Der Meister nickt dir zu, wenn er vorbeigeht.",
-            "varianten": []
+            "standard": "Du schaffst an diesem Tag, was du dir vorgenommen hast. Abends im Hof verstummen zwei Frauen, als du an ihnen vorbeigehst. Du hörst noch lange die Rufe vom Morgen.",
+            "varianten": [
+              {
+                "merkmal": "ruestung",
+                "text": "Bis Freitag gehörst du zu den wenigen mit vollem Lohn. In der Kantine ist der Tisch neben dir frei. Der Meister nickt dir zu, wenn er vorbeigeht."
+              }
+            ]
           },
           "hinweis": null,
           "wirkung": {
@@ -5425,6 +5568,9 @@
         "voll": "Januarstreik 1918 (28. Januar bis 3. Februar 1918); Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "darstellung",
         "einordnung": "Belegt sind der Zeitraum des Streiks Ende Januar 1918 und die Forderungen nach Brot und Frieden. Wie ein einzelner Betrieb reagierte, steht in keiner Übersicht."
+      },
+      "monatImJahr": {
+        "1918": 1
       }
     },
     {
@@ -5496,6 +5642,9 @@
         "voll": "Veröffentlichungen des Kaiserlichen bzw. Reichsgesundheitsamtes und kommunale Amtsblätter zur Grippewelle 1918 (Schul- und Veranstaltungsschließungen); Deutsches Historisches Museum, LeMO",
         "art": "zeitung",
         "einordnung": "Amtsblätter und Zeitungsanschläge vom Herbst 1918 dokumentieren Schulschließungen, Besuchsverbote und Warnungen der Gesundheitsbehörden. Sie nennen amtliche Maßnahmen, nicht die Hausmittel, zu denen Familien aus Ratlosigkeit griffen."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -5522,7 +5671,7 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Am Bahnhof steigen Matrosen aus, die niemand hierher bestellt hat. Sie tragen rote Bänder und reden mit jedem, der stehen bleibt. Ein Wachtmeister sieht zu und greift nicht ein. Zwei stellen einen Tisch auf und legen eine Liste darauf. Der Wind reißt an dem Papier, und jemand beschwert es mit einem Stein.",
+        "standard": "Am Bahnhof steigen Matrosen mit roten Bändern aus. Zwei stellen einen Tisch auf. „Wer hier einen Arbeiter- und Soldatenrat will, unterschreibt bei uns“, ruft einer. Er legt einen Bleistift neben die Liste. Ein Wachtmeister hört es und bleibt stehen.",
         "varianten": []
       },
       "optionen": [
@@ -5568,6 +5717,9 @@
         "voll": "Kieler Matrosenaufstand (ab 3. November 1918) und Ausbreitung der Rätebewegung im Reich; Deutsches Historisches Museum, LeMO, Novemberrevolution",
         "art": "darstellung",
         "einordnung": "Belegt ist, dass Matrosen ab dem 4. November in viele Städte fuhren und dort Räte gründeten. Wie die Einwohner an einem einzelnen Bahnhof reagierten, steht in keiner Übersicht."
+      },
+      "monatImJahr": {
+        "1918": 11
       }
     },
     {
@@ -5594,13 +5746,13 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Am Rathaus klebt eine Bekanntmachung über der alten, und der Kleister ist noch feucht. Die alte trug den Namen des Landrats. Auf der neuen steht ein Name, den du nicht kennst. Beide fordern Ruhe und Ordnung, gedruckt auf demselben Papier. Ein Mann im Mantel liest lange und geht dann rückwärts weg.",
+        "standard": "Am Rathaus überklebt ein Bote die Bekanntmachung des Landrats. Jetzt steht der Name eines Rates darunter. Vor der Sparkasse drängen sich die Leute. „Ob wir morgen noch an unser Geld kommen?“, fragt jemand.",
         "varianten": []
       },
       "optionen": [
         {
           "titel": "Zur Sparkasse gehen",
-          "beschreibung": "Du willst abheben, was von den Kriegsanleihen noch flüssig ist.",
+          "beschreibung": "Du willst einen Teil eurer Ersparnisse vom Konto abheben.",
           "ausgang": {
             "standard": "Am Schalter stehen zwanzig Leute mit demselben Gedanken. Du bekommst die Hälfte in bar und den Rest als Zusage. Auf dem Heimweg kaufst du Mehl zu einem Preis, den du sonst nie zahlst.",
             "varianten": []
@@ -5640,6 +5792,9 @@
         "voll": "Aufruf des Rates der Volksbeauftragten vom 12. November 1918 und kommunale Anschläge der Novembertage 1918; Deutsches Historisches Museum, LeMO, Novemberrevolution",
         "art": "akte",
         "einordnung": "Erhaltene Maueranschläge und Bekanntmachungen aus dem November 1918 zeigen die rasche Folge neuer Verfügungen von Behörden und Räten. Sie dokumentieren den Anspruch auf Ordnung, nicht aber, wer den Aufrufen noch folgte."
+      },
+      "monatImJahr": {
+        "1918": 11
       }
     },
     {
@@ -5711,7 +5866,11 @@
         "voll": "Kriegs-Etappen-Ordnung (K.E.O.) vom 12. März 1914 (Aufbau der Etappeninspektionen, Kommandanturen und Magazine), Berlin 1914",
         "art": "akte",
         "einordnung": "Die Kriegs-Etappen-Ordnung von 1914 und Kriegstagebücher von Etappenkommandanturen zeigen den Aufbau der Dienststellen hinter der Front. Sie nennen Aufgaben und Zuständigkeiten, nicht aber den rauen Umgangston im Alltag."
-      }
+      },
+      "monatImJahr": {
+        "1914": 8
+      },
+      "nurAlsErsteStation": true
     },
     {
       "id": "etappe_bahnhofsdienst",
@@ -5741,28 +5900,28 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Der Zug aus dem Reich steht seit einer Stunde am Bahnsteig. Du zählst die Wagen und trägst die Zahl in ein Buch. Aus einem Wagen ruft jemand nach Wasser. Der Bahnhofsoffizier sagt, der Zug fahre in zehn Minuten weiter. Der Eimer steht am anderen Ende des Bahnsteigs.",
+        "standard": "Der Zug aus dem Reich soll in zehn Minuten weiter. Aus dem letzten Wagen ruft jemand nach Wasser. Der Eimer steht am anderen Ende des Bahnsteigs. Der Bahnhofsoffizier hält dir die Uhr hin und wartet auf dein Zeichen.",
         "varianten": [
           {
-            "text": "Der Zug aus dem Reich steht seit einer Stunde am Bahnsteig. Du zählst die Wagen und trägst die Zahl in ein Buch. Aus einem Wagen ruft jemand nach Wasser. Der Bahnhofsoffizier sagt, der Zug fahre in zehn Minuten weiter. Der Eimer steht am anderen Ende des Bahnsteigs.",
+            "text": "Der Zug aus dem Reich soll in zehn Minuten weiter. Aus dem letzten Wagen ruft jemand nach Wasser. Der Eimer steht am anderen Ende des Bahnsteigs. Der Bahnhofsoffizier hält dir die Uhr hin und wartet auf dein Zeichen.",
             "abJahr": 1914
           },
           {
-            "text": "Der Bahnsteig ist seit dem Morgen belegt, und zwei Züge warten auf Gleis drei. Auf dem einen liegen Verwundete, auf dem anderen steht Munition. Der Fahrplan sagt, die Munition hat Vorfahrt. Ein Sanitäter fragt dich, wie lange es noch dauert. Du riechst den Wagen, bevor du ihn siehst.",
+            "text": "Auf Gleis drei wartet ein Munitionszug auf die Abfahrt. Daneben steht ein Verwundetenzug. Ein Sanitäter bittet dich um Wasser für die Männer am Fenster. Der Eimer steht am Ende des Bahnsteigs. Gibst du jetzt das Zeichen zur Abfahrt, musst du am Gleis bleiben.",
             "abJahr": 1916
           },
           {
-            "text": "Am Bahnsteig stehen mehr Leute als Plätze im Zug. Die Hälfte hat keinen Marschbefehl und will trotzdem mitfahren. Einer hat das runde Abzeichen von der Mütze getrennt. Er fragt nicht, er steigt ein. In deinem Buch bleibt die Spalte für die Namen leer.",
+            "text": "Die Leute drängen in den Zug. Am letzten Wagen bittet eine Frau um Wasser für ihren fiebernden Sohn. Der Eimer steht am anderen Ende des Bahnsteigs. Der Bahnhofsoffizier wartet auf dein Zeichen zur Abfahrt.",
             "abJahr": 1918
           }
         ]
       },
       "optionen": [
         {
-          "titel": "Den Fahrplan halten",
-          "beschreibung": "Du fertigst ab, was auf dem Papier zuerst steht.",
+          "titel": "Die Abfahrt melden",
+          "beschreibung": "Du bleibst auf deinem Posten und gibst das Zeichen.",
           "ausgang": {
-            "standard": "Der Zug rollt pünktlich aus der Halle, und deine Zahl stimmt. Hinter dir wird weiter gerufen, bis auch der zweite fährt. Am Abend hast du keine Beanstandung und einen steifen Rücken.",
+            "standard": "Der Zug fährt pünktlich. Noch beim Eintragen der Uhrzeit hörst du den Ruf nach Wasser.",
             "varianten": []
           },
           "hinweis": null,
@@ -5777,10 +5936,10 @@
           "zufallsAusgaenge": []
         },
         {
-          "titel": "Erst den anderen Wagen",
-          "beschreibung": "Du lässt zuerst versorgen, was nicht warten kann.",
+          "titel": "Zuerst Wasser holen",
+          "beschreibung": "Du lässt den Zug warten und läufst mit dem Eimer zum Brunnen.",
           "ausgang": {
-            "standard": "Es dauert zwanzig Minuten, und die Meldung geht verspätet hinaus. Zwei Leute vom Bahnsteig bedanken sich, einer schreibt deinen Namen auf. Du gehst als Letzter vom Gleis, und deine Stiefel sind nass.",
+            "standard": "Am Fenster reichen Hände den Becher weiter. Der Zug fährt später ab. Der Bahnhofsoffizier schreibt deinen Namen neben die Abfahrtszeit.",
             "varianten": []
           },
           "hinweis": null,
@@ -5836,7 +5995,7 @@
             "abJahr": 1914
           },
           {
-            "text": "Vor dem Magazin ist die Schlange kürzer, weil weniger Kolonnen fahren. Es riecht nach Rüben, seit die Kisten hinten stehen. Auf dem Zettel steht Brot, im Regal liegt Brot, in das Rüben gemahlen sind. Ein Fahrer sagt, vorn nähmen sie es nicht mehr an. Du hast nichts anderes.",
+            "text": "Im Magazin liegt Brot, in dessen Teig Rüben gemahlen sind. Auf dem Zettel ist nun für jeden Wagen ein Laib weniger vorgesehen. Ein Fahrer fragt, ob du seiner Kolonne den fehlenden Laib trotzdem mitgeben kannst.",
             "abJahr": 1916
           },
           {
@@ -5954,7 +6113,7 @@
         },
         {
           "titel": "Bei dem Letzten bleiben",
-          "beschreibung": "Einer aus der letzten Reihe fragt nach einer Anschrift.",
+          "beschreibung": "Einer aus der letzten Reihe bittet dich, seiner Familie zu schreiben.",
           "ausgang": {
             "standard": "Du schreibst Namen und Straße auf ein Stück Packpapier, und der Bleistift bricht zweimal ab. Die Bahren tragen andere weiter, und die Liste bleibt unvollständig. Der Feldwebel sagt am Morgen nichts und macht einen Strich.",
             "varianten": []
@@ -6346,7 +6505,7 @@
             "abJahr": 1914
           },
           {
-            "text": "Im Stall ist es still, weil zu wenig Hafer da ist. Die Pferde bekommen kurz geschnittenes Stroh und Laub, und man sieht die Rippen. Drei sind in dieser Woche eingegangen und liegen hinter dem Stall. Der Tierarzt sagt, mit halbem Futter halten sie den Winter nicht. Auf dem Zettel steht dieselbe Zahl an Fahrten wie im Sommer.",
+            "text": "Im Stall ist es still, weil zu wenig Hafer da ist. Die Pferde bekommen kurz geschnittenes Stroh und Laub, und man sieht die Rippen. Drei sind in dieser Woche eingegangen und liegen hinter dem Stall. Der Tierarzt sagt, mit halbem Futter halten sie den Winter nicht. Auf dem Zettel steht dieselbe Zahl an Fahrten wie im Sommer. Vor dir steht ein Pferd, das kaum noch den Kopf hebt.",
             "abJahr": 1916
           }
         ]
@@ -6356,7 +6515,7 @@
           "titel": "Das Pferd einspannen",
           "beschreibung": "Du meldest es fahrbereit, damit die Kolonne rollt.",
           "ausgang": {
-            "standard": "Die Kolonne fährt ab, und die Fracht ist am Abend vorn. Auf halbem Weg bleibt das Tier stehen und geht nicht weiter. Der Fahrer kommt zu Fuß zurück und sieht dich nicht an.",
+            "standard": "Auf halbem Weg bleibt das Tier stehen. Ein anderer Wagen übernimmt die Fracht. Der Fahrer führt das Pferd am Zügel zurück und sieht dich nicht an.",
             "varianten": []
           },
           "hinweis": null,
@@ -6730,10 +6889,10 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Zwanzig Gefangene laden Schwellen von einem Waggon, und du führst die Liste. Die Vorschrift verbietet Arbeit, die dem Krieg dient. Der Bauleiter sagt, ein Bahndamm sei kein Krieg. Es ist heiß, und seit dem Morgen gab es einmal Wasser. Einer setzt sich hin, und der Posten sieht zu dir herüber.",
+        "standard": "Zwanzig Gefangene laden Bahnschwellen ab. Der Posten bringt zwölf Portionen Brot für die Mittagspause. „Mehr war im Magazin für uns nicht vorgesehen“, sagt er. Im Vorratskasten deiner Kolonne liegen noch acht. Du hast den Schlüssel.",
         "varianten": [
           {
-            "text": "Zwanzig Gefangene laden Schwellen von einem Waggon, und du führst die Liste. Die Vorschrift verbietet Arbeit, die dem Krieg dient. Der Bauleiter sagt, ein Bahndamm sei kein Krieg. Es ist heiß, und seit dem Morgen gab es einmal Wasser. Einer setzt sich hin, und der Posten sieht zu dir herüber.",
+            "text": "Zwanzig Gefangene laden Bahnschwellen ab. Der Posten bringt zwölf Portionen Brot für die Mittagspause. „Mehr war im Magazin für uns nicht vorgesehen“, sagt er. Im Vorratskasten deiner Kolonne liegen noch acht. Du hast den Schlüssel.",
             "abJahr": 1915
           },
           {
@@ -6745,7 +6904,7 @@
       "optionen": [
         {
           "titel": "Etwas dazugeben",
-          "beschreibung": "Du nimmst aus dem eigenen Bestand, was fehlt.",
+          "beschreibung": "Du holst die fehlenden Portionen aus dem Vorrat deiner Kolonne.",
           "ausgang": {
             "standard": "Es reicht für alle, wenn niemand nachzählt. In deinem Buch steht am Abend eine Zahl, die nicht stimmt. Der Posten sagt nichts und sieht auch nicht weg.",
             "varianten": []
@@ -6812,24 +6971,24 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Auf dem Marktplatz stehen die Männer des Ortes in Reihen, und es schneit. Ein Offizier liest eine Verordnung vor: Wer keine Arbeit nachweist, wird zur Arbeit gebracht. Die Wagen für den Abtransport stehen schon am Bahnhof. Du hältst die Liste und hakst ab, wer aufgerufen wird. Eine Frau am Rand ruft einen Namen, und der Mann dreht sich nicht um.",
+        "standard": "Auf dem Marktplatz stehen die Männer des Ortes in Reihen, und es schneit. Ein Offizier liest eine Verordnung vor: Wer keine Arbeit nachweist, wird zur Arbeit gebracht. Die Wagen für den Abtransport stehen schon am Bahnhof. Du hältst die Liste und hakst ab, wer aufgerufen wird. Eine Frau am Rand ruft einen Namen, und der Mann dreht sich nicht um. Auf dem Bogen ist neben jedem Namen Platz für Bemerkungen. Die Frau hält ein Arbeitszeugnis hoch.",
         "varianten": [
           {
-            "text": "Auf dem Marktplatz stehen die Männer des Ortes in Reihen, und es schneit. Ein Offizier liest eine Verordnung vor: Wer keine Arbeit nachweist, wird zur Arbeit gebracht. Die Wagen für den Abtransport stehen schon am Bahnhof. Du hältst die Liste und hakst ab, wer aufgerufen wird. Eine Frau am Rand ruft einen Namen, und der Mann dreht sich nicht um.",
+            "text": "Auf dem Marktplatz stehen die Männer des Ortes in Reihen, und es schneit. Ein Offizier liest eine Verordnung vor: Wer keine Arbeit nachweist, wird zur Arbeit gebracht. Die Wagen für den Abtransport stehen schon am Bahnhof. Du hältst die Liste und hakst ab, wer aufgerufen wird. Eine Frau am Rand ruft einen Namen, und der Mann dreht sich nicht um. Auf dem Bogen ist neben jedem Namen Platz für Bemerkungen. Die Frau hält ein Arbeitszeugnis hoch.",
             "abJahr": 1916
           },
           {
-            "text": "Die Verordnung gilt seit dem Winter nicht mehr, und die ersten kommen zurück. Am Bahnsteig steigen Männer aus, die vor vier Monaten von hier weggefahren sind. Zwei von ihnen kannst du auf deiner Liste nicht finden. Der Beamte sagt, dann seien sie eben nicht gefahren. Draußen wartet jemand, der seit dem Morgen jeden Zug ansieht.",
+            "text": "Die Verordnung gilt seit dem Winter nicht mehr, und die ersten kommen zurück. Am Bahnsteig steigen Männer aus, die vor vier Monaten von hier weggefahren sind. Zwei von ihnen kannst du auf deiner Liste nicht finden. Der Beamte sagt, dann seien sie eben nicht gefahren. Draußen wartet jemand, der seit dem Morgen jeden Zug ansieht. Am Rand ist Platz für eine Bemerkung über die beiden.",
             "abJahr": 1917
           }
         ]
       },
       "optionen": [
         {
-          "titel": "Die Liste ändern",
-          "beschreibung": "Du schreibst etwas hinein, was nicht auf dem Bogen steht.",
+          "titel": "Einen Vermerk hinzufügen",
+          "beschreibung": "Du hältst am Rand fest, was in der amtlichen Liste fehlt.",
           "ausgang": {
-            "standard": "Der Bogen geht ab, und die Zahl stimmt trotzdem. Zwei Wochen später nimmt ihn jemand noch einmal zur Hand und liest langsam. Du weißt bis heute nicht, ob es geholfen hat.",
+            "standard": "Deine Zeile steht unter der letzten Unterschrift. Der Beamte holt dich zurück und fragt, wer das bezeugen kann. Du erzählst, was du gesehen hast.",
             "varianten": []
           },
           "hinweis": "der Bogen wird noch einmal gelesen",
@@ -6844,7 +7003,7 @@
         },
         {
           "titel": "Den Bogen so lassen",
-          "beschreibung": "Du trägst ein, was du siehst, und gibst ihn ab.",
+          "beschreibung": "Du gibst nur die vorgedruckten Angaben weiter.",
           "ausgang": {
             "standard": "Am Abend ist der Bogen abgezeichnet und liegt in der Mappe. Draußen steht niemand mehr, und es ist dunkel geworden. Deine Hand ist kalt bis in das Gelenk.",
             "varianten": []
@@ -6867,6 +7026,10 @@
         "art": "gesetz",
         "einordnung": "Artikel 52 erlaubt Dienste der Einwohner nur für das Besatzungsheer. Der Einsatz gegen das eigene Land ist verboten.",
         "vertiefung": "Zwischen Herbst 1916 und Februar 1917 wurden dennoch rund sechzigtausend Menschen aus Belgien nach Deutschland gebracht. Die Akten nennen Zahlen und Verordnungen, nicht die Plätze, auf denen aufgerufen wurde."
+      },
+      "monatImJahr": {
+        "1916": 11,
+        "1917": 4
       }
     },
     {
@@ -6903,7 +7066,7 @@
             "abJahr": 1914
           },
           {
-            "text": "Im Dorf ist der dritte Bogen in diesem Jahr abzuarbeiten. Diesmal geht es um Kupfer: Kessel, Türklinken, die Glocke der Kirche. Eine alte Frau hat ihren Topf in den Brunnen gehängt. Der Dolmetscher sagt es dir und sieht dabei zur Seite. Auf deiner Liste fehlen noch elf Kilo.",
+            "text": "Im Dorf ist der dritte Bogen in diesem Jahr abzuarbeiten. Diesmal geht es um Kupfer: Kessel, Türklinken, die Glocke der Kirche. Eine alte Frau hat ihren Topf im Brunnen versteckt. Der Dolmetscher sagt es dir und sieht dabei zur Seite. Auf deiner Liste fehlen noch elf Kilo.",
             "abJahr": 1916
           }
         ]
@@ -6914,7 +7077,12 @@
           "beschreibung": "Du holst, was fehlt, damit die Zahl stimmt.",
           "ausgang": {
             "standard": "Am Abend ist der Wagen voll und der Bogen abgezeichnet. Im Dorf spricht niemand mehr mit dir, sondern nur noch mit dem Dolmetscher. Auf dem Rückweg trägst du den Geruch des Stalls in der Jacke.",
-            "varianten": []
+            "varianten": [
+              {
+                "abJahr": 1916,
+                "text": "Der Topf kommt auf den Wagen, der Dolmetscher zählt das Gewicht zusammen. Die alte Frau steht am Brunnen, bis ihr abgefahren seid."
+              }
+            ]
           },
           "hinweis": null,
           "wirkung": {
@@ -7021,6 +7189,9 @@
         "voll": "Sanitätsbericht über das Deutsche Heer 1914/1918, Band III, Berlin 1934 (Krankenzahlen der Grippewelle Sommer/Herbst 1918 in Feld- und Etappenlazaretten)",
         "art": "statistik",
         "einordnung": "Der amtliche Sanitätsbericht dokumentiert sprunghaft steigende Krankenzahlen in Etappen- und Feldlazaretten im Sommer und Herbst 1918. Die Statistik zeigt das Ausmaß der Welle, nicht die Belastung der Pflegekräfte bei Nacht."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -7093,6 +7264,9 @@
         "voll": "Räumungsbefehle der Etappeninspektionen im Westen, Oktober/November 1918; Bundesarchiv-Militärarchiv Freiburg, sowie Waffenstillstandsabkommen von Compiègne, 11. November 1918",
         "art": "akte",
         "einordnung": "Räumungsbefehle und Kriegstagebücher von Etappenstellen aus den letzten Kriegswochen nennen knappe Abzugsfristen und zurückgelassene Lager. Was in der Hektik vor den Magazintoren geschah, berichten sie kaum."
+      },
+      "monatImJahr": {
+        "1918": 10
       }
     },
     {
@@ -7394,7 +7568,8 @@
         "voll": "Demobilmachung und Rückführung des Feldheeres, November 1918 bis Frühjahr 1919; Deutsches Historisches Museum, LeMO, Weimarer Republik",
         "art": "erinnerung",
         "einordnung": "Erinnerungen von Heimkehrern schildern die Rückkehr auf vertraute Straßen, die doch fremd geworden waren. Sie zeigen einzelne Ankünfte, nicht die gewaltige Organisation, mit der Millionen Männer in wenigen Wochen zurückkehrten."
-      }
+      },
+      "nurAlsErsteStation": true
     },
     {
       "id": "epilog_1919_rueckkehrer",
@@ -7416,19 +7591,36 @@
       "nurKette": false,
       "stimmung": null,
       "braucht": [],
-      "brauchtEines": [],
+      "brauchtEines": [
+        "vater_im_feld",
+        "ehemann_im_feld",
+        "bruder_im_feld"
+      ],
       "verbietet": [],
       "knuepftAn": [],
       "text": {
         "standard": "Er steht seit einer Stunde in der Küche, und es riecht nach nassem Mantel. Vier Jahre lang war sein Platz am Tisch der Platz für die Näharbeit. Du hast in dieser Zeit gelernt, wo das Geld herkommt. Jetzt fragt er, wo seine Papiere liegen, und du weißt es besser als er.",
-        "varianten": []
+        "varianten": [
+          {
+            "merkmal": "bruder_im_feld",
+            "text": "Dein Bruder steht seit einer Stunde in der Küche, und es riecht nach nassem Mantel. Vier Jahre lang war sein Platz am Tisch der Platz für die Näharbeit. Du hast in dieser Zeit gelernt, wo das Geld herkommt. Jetzt fragt er, wo seine Papiere liegen, und du weißt es besser als er."
+          },
+          {
+            "merkmal": "vater_im_feld",
+            "text": "Dein Vater steht seit einer Stunde in der Küche, und es riecht nach nassem Mantel. Vier Jahre lang war sein Platz am Tisch der Platz für die Näharbeit. Du hast in dieser Zeit gelernt, wo das Geld herkommt. Jetzt fragt er, wo seine Papiere liegen, und du weißt es besser als er."
+          },
+          {
+            "merkmal": "ehemann_im_feld",
+            "text": "Dein Mann steht seit einer Stunde in der Küche, und es riecht nach nassem Mantel. Vier Jahre lang war sein Platz am Tisch der Platz für die Näharbeit. Du hast in dieser Zeit gelernt, wo das Geld herkommt. Jetzt fragt er, wo seine Papiere liegen, und du weißt es besser als er."
+          }
+        ]
       },
       "optionen": [
         {
           "titel": "Ihm den Platz räumen",
           "beschreibung": "Du legst die Näharbeit auf die Fensterbank.",
           "ausgang": {
-            "standard": "Er setzt sich, und es sieht aus wie früher. Die Näharbeit machst du abends auf den Knien, und es geht langsamer. Im Werk fragen sie nächste Woche, ob du weniger Stunden nimmst.",
+            "standard": "Er setzt sich, und es sieht aus wie früher. Die Näharbeit machst du abends auf den Knien. Du brauchst doppelt so lange für die Naht am Ärmel.",
             "varianten": []
           },
           "hinweis": null,
@@ -7493,7 +7685,12 @@
       "knuepftAn": [],
       "text": {
         "standard": "Im Flur des Versorgungsamts riecht es nach nassen Mänteln. Auf zwei Bänken sitzen dreißig Leute, und der Beamte ruft Nummern auf. Vor dir hat einer einen leeren Ärmel und einen Bogen in der Hand. Auf deinem Bogen steht, um wie viel deine Arbeitskraft gemindert sei. Die Antwort entscheidet über die Rente.",
-        "varianten": []
+        "varianten": [
+          {
+            "pfad": "heimat",
+            "text": "Du begleitest einen Bekannten zum Versorgungsamt. Seit seiner Rückkehr aus dem Krieg zittert seine Hand. Du füllst für ihn den Antrag aus. „Die Narbe sehen sie“, sagt er. „Soll ich von den Nächten erzählen?“"
+          }
+        ]
       },
       "optionen": [
         {
@@ -7501,7 +7698,12 @@
           "beschreibung": "Du schreibst auch das auf, was man nicht sieht.",
           "ausgang": {
             "standard": "Der Beamte liest, hebt den Kopf und liest noch einmal. Er schreibt ein Wort dazu und ein Fragezeichen. Der Bescheid kommt nach vier Monaten und nennt eine Nachuntersuchung in einem Jahr.",
-            "varianten": []
+            "varianten": [
+              {
+                "pfad": "heimat",
+                "text": "Er erzählt, wie oft ihn nachts jemand wecken muss. Gemeinsam schreibt ihr es auf. Der Beamte liest den Bogen zweimal. Vier Monate später zeigt dir dein Bekannter den Termin für die Nachuntersuchung."
+              }
+            ]
           },
           "hinweis": null,
           "wirkung": {
@@ -7519,7 +7721,12 @@
           "beschreibung": "Du nennst, was ein Arzt in fünf Minuten findet.",
           "ausgang": {
             "standard": "Der Bogen geht ohne Rückfrage durch, und der Bescheid kommt im Juni. Der Satz ist niedrig und dafür sicher. Was nicht darin steht, fragt später niemand mehr.",
-            "varianten": []
+            "varianten": [
+              {
+                "pfad": "heimat",
+                "text": "Du trägst die Narbe ein. Der Bescheid kommt ohne Rückfrage. Als dein Bekannter ihn dir zeigt, steht darin nur die Verletzung am Arm."
+              }
+            ]
           },
           "hinweis": null,
           "wirkung": {
@@ -7565,15 +7772,15 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Am Werktor hängen seit dem Morgen zwei Listen, und das Papier ist klamm. Auf der einen stehen die Namen derer, die wieder eingestellt werden. Auf der anderen stehen die, die gehen sollen. Es sind fast nur Frauennamen. Hinter dir sagt jemand: „Die haben doch vier Jahre gehalten.“",
+        "standard": "Vor dem Werk hängen zwei Listen. Die eine nennt Leute, die das Werk wieder einstellt. Auf der anderen stehen die Entlassungen, fast nur Frauennamen. Eine Nachbarin sucht ihre Zeile. Neben den Listen steht der Meister. „Vier Jahre habe ich hier gearbeitet“, sagt sie.",
         "varianten": []
       },
       "optionen": [
         {
           "titel": "Den Namen nennen",
-          "beschreibung": "Du sagst laut, wer vier Jahre die Halle getragen hat.",
+          "beschreibung": "Du sprichst den Meister an und stellst dich hinter die Arbeiterin.",
           "ausgang": {
-            "standard": "Zwei drehen sich um, einer nickt. Der Meister sagt, er mache die Listen nicht. Am Freitag steht ein Name mehr auf der linken Liste, und es ist nicht deiner.",
+            "standard": "Du nennst ihren Namen und fragst den Meister, warum sie gehen soll. Zwei drehen sich um. Der Meister sagt, er mache die Listen nicht. Die Frau drückt dir im Vorbeigehen die Hand.",
             "varianten": []
           },
           "hinweis": null,
@@ -7588,16 +7795,16 @@
           "zufallsAusgaenge": []
         },
         {
-          "titel": "Die eigene Zeile suchen",
-          "beschreibung": "Du gehst näher heran und liest von oben nach unten.",
+          "titel": "Mit ihr die Zeile suchen",
+          "beschreibung": "Du gehst mit ihr näher heran und liest die Namen.",
           "ausgang": {
-            "standard": "Du findest dich auf der Liste, auf der du stehen wolltest. Neben dir liest jemand die andere und geht ohne ein Wort. Zu Hause sagst du, es sei geregelt worden.",
+            "standard": "Ihr Finger bleibt auf der Liste der Entlassungen liegen. Du bleibst neben ihr, bis die anderen weitergehen. Auf dem Heimweg redet ihr darüber, wo es Arbeit gibt.",
             "varianten": []
           },
           "hinweis": null,
           "wirkung": {
-            "versorgung": 1,
-            "rueckhalt": -2
+            "belastung": 1,
+            "rueckhalt": 1
           },
           "merkmale": [],
           "stimmung": null,
@@ -7638,7 +7845,7 @@
       "verbietet": [],
       "knuepftAn": [],
       "text": {
-        "standard": "Im Schulhaus stehen Tische mit Urnen, und es riecht nach Kreide. Zum ersten Mal steht auf der Liste auch der Name deiner Nachbarin. Ein alter Mann erklärt jedem, wo der Zettel hineingefaltet wird. Vor dir zählt eine Frau die Kästchen zweimal durch. „Ich will nichts falsch machen“, sagt sie.",
+        "standard": "Vor dem Schulhaus drängen sich die Leute zur Wahl der Nationalversammlung. Durch die offene Tür siehst du die Urne. Deine Nachbarin wartet auf ihren ersten Stimmzettel. „Ich will nichts falsch machen“, sagt sie. An der Ecke öffnet gerade der Kohlenhändler.",
         "varianten": []
       },
       "optionen": [
@@ -7656,7 +7863,13 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "nachklang": {
+            "jahr": 1919,
+            "monat": 1,
+            "datum": "19. Januar 1919",
+            "text": "Du hast bei der Wahl zur Nationalversammlung deine Stimme abgegeben."
+          }
         },
         {
           "titel": "Nicht hingehen",
@@ -7673,7 +7886,13 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "nachklang": {
+            "jahr": 1919,
+            "monat": 1,
+            "datum": "19. Januar 1919",
+            "text": "Am Wahltag hast du Kohlen geholt. Als die Nachbarin fragte, hast du den Gang zur Wahl nur vorgegeben."
+          }
         }
       ],
       "quelle": {
@@ -7681,6 +7900,9 @@
         "voll": "Verordnung über die Wahlen zur verfassunggebenden deutschen Nationalversammlung (Reichswahlgesetz) vom 30. November 1918, Reichsgesetzblatt 1918; Statistisches Reichsamt, Wahlstatistik 1919",
         "art": "statistik",
         "einordnung": "Die amtliche Wahlstatistik vom 19. Januar 1919 belegt die erstmals mögliche und hohe Wahlbeteiligung von Frauen und Männern. Sie nennt Stimmenanteile und Bezirke, nicht aber die Hoffnungen und Zweifel in der Wahlkabine."
+      },
+      "monatImJahr": {
+        "1919": 1
       }
     },
     {
@@ -7753,6 +7975,9 @@
         "voll": "Aufrechterhaltung der alliierten Seeblockade bis zur Unterzeichnung des Friedensvertrages (Aufhebung am 12. Juli 1919); Deutsches Historisches Museum, LeMO, Weimarer Republik",
         "art": "statistik",
         "einordnung": "Statistiken zur Ernährungslage im ersten Halbjahr 1919 belegen, dass Mangel und Hunger auch nach dem Waffenstillstand anhielten, bis die Blockade im Juli aufgehoben wurde. Sie zeigen Zuteilungen und Sterblichkeit, nicht die leeren Regale im Viertel."
+      },
+      "monatImJahr": {
+        "1919": 2
       }
     },
     {
@@ -7824,6 +8049,9 @@
         "voll": "Friedensvertrag von Versailles (Übergabe der Bedingungen am 7. Mai 1919, Unterzeichnung am 28. Juni 1919), Reichsgesetzblatt 1919; Deutsches Historisches Museum, LeMO",
         "art": "zeitung",
         "einordnung": "Tageszeitungen vom Mai und Juni 1919 zeigen die breite Empörung über die Bedingungen des Friedensvertrages quer durch fast alle politischen Lager. Sie spiegeln die öffentliche Debatte, nicht jede einzelne Stimme am Arbeitsplatz."
+      },
+      "monatImJahr": {
+        "1919": 5
       }
     },
     {
@@ -7960,7 +8188,7 @@
           "titel": "Schweigen",
           "beschreibung": "Du trinkst aus und sagst nichts.",
           "ausgang": {
-            "standard": "Du siehst auf den Tisch, bis jemand anderes weiterredet. Der Fremde nimmt das für Zustimmung und wird lauter. Auf dem Heimweg fällt dir ein, was du hättest sagen können. Du sagst es der leeren Straße, zweimal. Am nächsten Tag weiß niemand, dass du dabei warst.",
+            "standard": "Der Fremde nimmt dein Schweigen für Zustimmung und wird lauter. Auf dem Heimweg fällt dir ein, was du hättest sagen können. Du sagst es der leeren Straße, zweimal.",
             "varianten": []
           },
           "hinweis": null,
@@ -8105,7 +8333,7 @@
           },
           {
             "pfad": "heimat",
-            "text": "Der Brief an die Front liegt seit gestern Abend auf dem Tisch. Du hast vom langen Anstehen und den leeren Regalen geschrieben. In der Zeitung stand gestern, Klagen aus der Heimat schwächten die Truppe. Um sechs wird der Kasten geleert."
+            "text": "Ein Nachbar an der Front hat nach Neuigkeiten aus der Straße gefragt. Dein Brief erzählt von langen Schlangen und leeren Regalen. Die Zeitung nennt solche Klagen schlecht für die Truppe. Um sechs wird der Kasten geleert."
           }
         ]
       },
@@ -8203,7 +8431,7 @@
       "optionen": [
         {
           "titel": "Gerecht teilen",
-          "beschreibung": "Jeder bekommt gleich viel, und du nimmst dir die kleinste Ecke.",
+          "beschreibung": "Du bemisst die Stücke nach Augenmaß und gibst die größere Ecke weiter.",
           "ausgang": {
             "standard": "Niemand murrt, und am Abend rückt man am Ofen näher zusammen. Dein Magen knurrt schon vor Mitternacht wieder. Dafür teilt am nächsten Tag jemand seinen letzten Schluck warmen Kaffee mit dir.",
             "varianten": []
