@@ -199,7 +199,7 @@ fun KapitelAbschlussScreen(
                                     verticalArrangement = Arrangement.spacedBy(12.dp),
                                 ) {
                                     BogenHinweisNotiz(
-                                        titel = "Historische Leitfrage",
+                                        titel = "Dein Ziel in diesem Jahr",
                                         text = abschlussUi.leitfrage,
                                         hervorgehoben = false,
                                     )

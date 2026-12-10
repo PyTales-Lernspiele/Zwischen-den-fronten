@@ -87,6 +87,10 @@ class EventDrawingAndChainsTest {
         s = engine.starteKapitel(s)
         val gezogen1916 = assertIs<GamePhase.EreignisAnzeige>(s.phase)
         assertEquals("front_nachfrage", gezogen1916.ereignis.id)
+        assertTrue(gezogen1916.aufgeloesterText.contains(kamerad.optionen[0].erinnerung))
+        assertFalse(gezogen1916.aufgeloesterText.contains(kamerad.optionen[1].erinnerung))
+        val danach = engine.waehleOption(s, 1)
+        assertEquals(gezogen1916.aufgeloesterText, assertIs<GamePhase.EreignisAusgang>(danach.phase).szenenText)
         assertTrue(s.vorgemerkteKetten.isEmpty())
     }
 

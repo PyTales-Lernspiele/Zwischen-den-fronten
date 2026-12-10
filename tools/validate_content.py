@@ -267,6 +267,7 @@ def main(argv: list[str] | None = None) -> int:
             if m not in known_merkmale:
                 errors.append(f"[{eid}] Unbekanntes Merkmal '{m}' in gewichtBonus")
 
+        spieltexte.append((f"{eid}.anlass", ev.get("anlass", "")))
         # TextFassung pruefen
         tf = ev["text"]
         if not tf.get("standard"):
@@ -290,6 +291,7 @@ def main(argv: list[str] | None = None) -> int:
             continue
 
         for oidx, opt in enumerate(opts):
+            spieltexte.append((f"{eid}.opt{oidx}.erinnerung", opt.get("erinnerung", "")))
             if not opt.get("titel") or not opt.get("beschreibung"):
                 errors.append(f"[{eid}] Option {oidx} ohne Titel oder Beschreibung.")
             spieltexte.append((f"{eid}.opt{oidx}.beschreibung", opt.get("beschreibung", "")))

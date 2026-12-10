@@ -413,6 +413,7 @@ class GameEngine(
                 ausgangsText = ausgangsText,
                 wertaenderungen = aktualisiert.letzteAenderungen,
                 neueMerkmale = neuVergeben,
+                szenenText = phase.aufgeloesterText,
                 istEinstieg = phase.istEinstieg,
                 istFinale = phase.istFinale,
             )
@@ -855,6 +856,15 @@ class GameEngine(
             merkmale = state.merkmale,
             textPrioritaet = content.merkmale.textPrioritaet,
         )
+        // Nur an tatsächlich gespielte Entscheidungen zum aktuellen Konflikt erinnern.
+        val erinnerung = state.protokoll.asReversed().firstNotNullOfOrNull { eintrag ->
+            val frueher = content.ereignisById[eintrag.ereignisId] ?: return@firstNotNullOfOrNull null
+            if (!(istFinale || (ereignis.thema.isNotEmpty() && frueher.thema == ereignis.thema))) {
+                return@firstNotNullOfOrNull null
+            }
+            frueher.optionen.find { it.titel == eintrag.wahl }?.erinnerung?.takeIf { it.isNotBlank() }
+        }
+        val einstimmung = listOfNotNull(erinnerung, ereignis.anlass.takeIf { it.isNotBlank() }).joinToString(" ")
         val neueGespielte = if (ereignisId in state.gespielteEreignisse) {
             state.gespielteEreignisse
         } else {
@@ -865,7 +875,7 @@ class GameEngine(
             stimmungUeberschreibung = ereignis.stimmung,
             phase = GamePhase.EreignisAnzeige(
                 ereignis = ereignis,
-                aufgeloesterText = text,
+                aufgeloesterText = listOf(einstimmung, text).filter { it.isNotBlank() }.joinToString("\n\n"),
                 istEinstieg = istEinstieg,
                 istFinale = istFinale,
             ),

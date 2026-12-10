@@ -24,7 +24,7 @@
       "wirkungText": null,
       "bogen": {
         "front": {
-          "frage": "Wie weit gehst du mit, solange alle mitgehen?",
+          "frage": "Finde deinen Platz in der Gruppe. Auf dem Marsch musst du herausfinden, auf wen du dich verlassen kannst.",
           "kippt": "Aus dem Feldzug von wenigen Monaten ist ein Krieg ohne Bewegung geworden.",
           "traeger": [
             "front_1914_marsch",
@@ -32,14 +32,14 @@
           ]
         },
         "etappe": {
-          "frage": "Wie weit gehst du mit, solange alle mitgehen?",
+          "frage": "Finde heraus, wer auf die Lieferungen aus deinem Depot angewiesen ist und wo du selbst helfen kannst.",
           "kippt": "Du bist Teil des Heeres geworden, ohne je im Graben gelegen zu haben.",
           "traeger": [
             "front_feldpost"
           ]
         },
         "heimat": {
-          "frage": "Wie weit gehst du mit, solange alle mitgehen?",
+          "frage": "Halte den Haushalt zusammen, während Männer aus deiner Umgebung eingezogen werden.",
           "kippt": "Wer fort ist, ist fort. Der Haushalt rechnet ab jetzt ohne ihn.",
           "traeger": [
             "heimat_brotschlange",
@@ -72,7 +72,7 @@
       "wirkungText": "Die Rationen werden kleiner, und der Krieg wird länger, als alle gerechnet haben.",
       "bogen": {
         "front": {
-          "frage": "Was tust du, wenn das erste Mal etwas fehlt?",
+          "frage": "Der schnelle Vormarsch ist vorbei. Sorge dafür, dass du und deine Gruppe den Alltag in der Stellung durchstehen.",
           "kippt": "Der Krieg hat eine Waffe bekommen, gegen die Mut nichts hilft.",
           "traeger": [
             "front_gas",
@@ -80,7 +80,7 @@
           ]
         },
         "etappe": {
-          "frage": "Was tust du, wenn das erste Mal etwas fehlt?",
+          "frage": "Die Front bewegt sich kaum noch. Halte die Versorgung in Gang, auch wenn die Lieferlisten nicht stimmen.",
           "kippt": "Du siehst, was vorn ankommt, und was vorher unterwegs verschwindet.",
           "traeger": [
             "front_feldpost",
@@ -88,7 +88,7 @@
           ]
         },
         "heimat": {
-          "frage": "Was tust du, wenn das erste Mal etwas fehlt?",
+          "frage": "Bring den Haushalt durch die Woche. Zum ersten Mal bestimmt eine Karte, wie viel Brot du kaufen darfst.",
           "kippt": "Über das Essen entscheidet ab jetzt die Karte, nicht das Geld.",
           "traeger": [
             "heimat_1915_brotkarte",
@@ -123,7 +123,7 @@
       "wirkungText": "Zwei Materialschlachten und ein Rüstungsprogramm, das Menschen, Kohle und Kartoffeln verbraucht.",
       "bogen": {
         "front": {
-          "frage": "Wem gehört dein Leben - dir oder der Stellung?",
+          "frage": "Achte darauf, wie viel Kraft dir und den Männern neben dir noch bleibt. Ersatz und Verpflegung kommen immer seltener rechtzeitig.",
           "kippt": "Der Krieg zählt keine Männer mehr, sondern Material und Meter.",
           "traeger": [
             "front_1916_verdun",
@@ -131,7 +131,7 @@
           ]
         },
         "etappe": {
-          "frage": "Wem gehört deine Arbeit - dir oder der Verwaltung?",
+          "frage": "Finde heraus, wer für fehlenden Nachschub bezahlt. Deine Einträge können auch die Menschen im besetzten Gebiet treffen.",
           "kippt": "Was du aufschreibst, gilt. Was du weglässt, hat es nicht gegeben.",
           "traeger": [
             "front_1916_zaehlung",
@@ -139,7 +139,7 @@
           ]
         },
         "heimat": {
-          "frage": "Wem gehört deine Arbeit - dir oder der Verwaltung?",
+          "frage": "Sichere Essen und Wärme für zu Hause. Selbst mit Geld bekommst du längst nicht mehr alles.",
           "kippt": "Die Kartoffelernte fällt aus. Der Winter, der kommt, hat schon einen Namen.",
           "traeger": [
             "heimat_1916_rueben",
@@ -183,7 +183,7 @@
       "wirkungText": "Der Steckrübenwinter, gekürzte Rationen und ein Belagerungszustand, der genauer hinsieht.",
       "bogen": {
         "front": {
-          "frage": "Woher nimmst du, was du brauchst, wenn nichts mehr da ist?",
+          "frage": "Hilf deiner Gruppe durch den nächsten Dienst. Viele, mit denen du angefangen hast, fehlen inzwischen.",
           "kippt": "Aus dem Osten kommen Truppen. Alle wissen, wofür sie gebraucht werden.",
           "traeger": [
             "front_1917_steckruebe",
@@ -191,7 +191,7 @@
           ]
         },
         "etappe": {
-          "frage": "Woher nimmst du, was du brauchst, wenn nichts mehr da ist?",
+          "frage": "Verteile die knappen Vorräte. Jede zusätzliche Portion für einen Menschen fehlt auf dem Papier an anderer Stelle.",
           "kippt": "Die Etappe verwaltet den Mangel, statt den Nachschub zu verteilen.",
           "traeger": [
             "etappe_1917_nachschubstockung",
@@ -199,7 +199,7 @@
           ]
         },
         "heimat": {
-          "frage": "Woher nimmst du, was du brauchst, wenn nichts mehr da ist?",
+          "frage": "Finde Menschen, mit denen du Essen oder Arbeit teilen kannst. Allein kommst du mit den Zuteilungen kaum noch aus.",
           "kippt": "Zum ersten Mal legen Hunderttausende die Arbeit nieder, und es geht ums Brot.",
           "traeger": [
             "heimat_1917_kohlennot",
@@ -243,7 +243,7 @@
       "wirkungText": "Kohlenmangel, Grippe und ein Frühjahr, das noch einmal alles verlangt.",
       "bogen": {
         "front": {
-          "frage": "Was gilt noch, wenn die Ordnung selbst ins Rutschen kommt?",
+          "frage": "Bring dich und die Männer neben dir durch die letzten Einsätze. Immer öfter ist unklar, wessen Befehl noch gilt.",
           "kippt": "Der letzte Angriff ist verbraucht. Ab jetzt geht es zurück.",
           "traeger": [
             "front_1918_offensive",
@@ -251,7 +251,7 @@
           ]
         },
         "etappe": {
-          "frage": "Was gilt noch, wenn die Ordnung selbst ins Rutschen kommt?",
+          "frage": "Sorge dafür, dass Menschen und Vorräte ihren Bestimmungsort erreichen. Beim Rückzug geraten die alten Pläne durcheinander.",
           "kippt": "Die Formation löst sich auf, bevor ein Befehl dazu eintrifft.",
           "traeger": [
             "etappe_1918_raeumung",
@@ -259,7 +259,7 @@
           ]
         },
         "heimat": {
-          "frage": "Was gilt noch, wenn die Ordnung selbst ins Rutschen kommt?",
+          "frage": "Sorge zu Hause für das Nötigste, während Krankheit und politische Unruhe den Alltag verändern.",
           "kippt": "Am 9. November ist der Kaiser fort, und niemand hält ihn.",
           "traeger": [
             "heimat_1918_januarstreik",
@@ -303,7 +303,7 @@
       "wirkungText": "Der Krieg ist vorbei. Das Jahr danach ist es nicht.",
       "bogen": {
         "front": {
-          "frage": "Wie erzählst du das, was war?",
+          "frage": "Finde zu Hause wieder Anschluss. Was willst du von deinem Dienst erzählen, wenn andere über den Krieg urteilen?",
           "kippt": "Was du gesehen hast, passt nicht zu dem, was erzählt wird.",
           "traeger": [
             "epilog_1919_heimkehr",
@@ -311,7 +311,7 @@
           ]
         },
         "etappe": {
-          "frage": "Wie erzählst du das, was war?",
+          "frage": "Finde deinen Platz im Frieden. Wer zu Hause blieb, weiß wenig von deiner Arbeit hinter der Front.",
           "kippt": "Du warst dabei und wirst gefragt, ob du wirklich dabei warst.",
           "traeger": [
             "epilog_1919_papiere",
@@ -319,7 +319,7 @@
           ]
         },
         "heimat": {
-          "frage": "Wie erzählst du das, was war?",
+          "frage": "Richte den Haushalt für das Leben nach dem Krieg ein. Welche Veränderungen aus den Kriegsjahren willst du beibehalten?",
           "kippt": "Die Waffen schweigen. Auf dem Tisch ändert das zunächst nichts.",
           "traeger": [
             "epilog_1919_rueckkehrer",

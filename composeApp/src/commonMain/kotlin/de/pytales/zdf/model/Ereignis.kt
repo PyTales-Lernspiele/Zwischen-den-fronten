@@ -35,6 +35,8 @@ data class Ereignis(
     val monatImJahr: Map<Int, Int> = emptyMap(),
     val nurAlsErsteStation: Boolean = false,
     val nurAlsLetzteStation: Boolean = false,
+    val thema: String = "",
+    val anlass: String = "",
     val ersetztMerkmale: Map<String, String> = emptyMap(),
 )
 
@@ -57,6 +59,7 @@ data class EreignisOption(
     val titel: String,
     val beschreibung: String,
     val ausgang: TextFassung,
+    val erinnerung: String = "",
     val hinweis: String? = null,
     val wirkung: Map<WertSchluessel, Int> = emptyMap(),
     val merkmale: List<String> = emptyList(),

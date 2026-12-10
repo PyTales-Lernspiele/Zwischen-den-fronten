@@ -38,7 +38,6 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
 import de.pytales.zdf.engine.GameEngine
 import de.pytales.zdf.engine.GamePhase
-import de.pytales.zdf.engine.TextResolver
 import de.pytales.zdf.model.WertSchluessel
 import de.pytales.zdf.ui.components.AktionsLeiste
 import de.pytales.zdf.ui.components.EntscheidungsKarte
@@ -88,13 +87,7 @@ fun EreignisScreen(
     val aufgeloesterText = remember(phase, gameState.jahr, gameState.pfad, gameState.merkmale) {
         when (phase) {
             is GamePhase.EreignisAnzeige -> phase.aufgeloesterText
-            is GamePhase.EreignisAusgang -> TextResolver.aufloesen(
-                fassung = phase.ereignis.text,
-                jahr = gameState.jahr,
-                pfad = gameState.pfad,
-                merkmale = gameState.merkmale,
-                textPrioritaet = engine.content.merkmale.textPrioritaet,
-            )
+            is GamePhase.EreignisAusgang -> phase.szenenText
 
             else -> ereignis.text.standard
         }

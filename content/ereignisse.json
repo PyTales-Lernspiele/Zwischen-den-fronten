@@ -46,7 +46,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Vorräte am Straßenrand zurückgelassen."
         },
         {
           "titel": "Alles weitertragen",
@@ -62,7 +63,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das ganze Gepäck bis ins Quartier getragen."
         }
       ],
       "quelle": {
@@ -73,7 +75,9 @@
       },
       "monatImJahr": {
         "1914": 8
-      }
+      },
+      "thema": "marsch",
+      "anlass": "Du sollst mit deiner Einheit bis zum Abend das nächste Quartier erreichen."
     },
     {
       "id": "front_1914_dorf",
@@ -119,7 +123,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast aus dem verlassenen Keller Essen für deine Gruppe mitgenommen."
         },
         {
           "titel": "Bei der Kommandantur melden",
@@ -136,7 +141,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast der Kommandantur die Vorräte im Keller gemeldet."
         }
       ],
       "quelle": {
@@ -147,7 +153,9 @@
       },
       "monatImJahr": {
         "1914": 9
-      }
+      },
+      "thema": "brot",
+      "anlass": "Beim Halt im verlassenen Dorf sucht deine Gruppe etwas zu essen."
     },
     {
       "id": "front_1914_erster_toter",
@@ -192,7 +200,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast am Wegrand etwas von dem toten Kameraden mitgenommen."
         },
         {
           "titel": "Im Glied bleiben",
@@ -209,7 +218,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist mit der Kolonne an dem Toten vorbeigegangen."
         }
       ],
       "quelle": {
@@ -220,7 +230,9 @@
       },
       "monatImJahr": {
         "1914": 8
-      }
+      },
+      "thema": "zeugnis",
+      "anlass": "Eure Kolonne darf auch dann nicht anhalten, wenn einer aus der Gruppe fehlt."
     },
     {
       "id": "front_1914_schanzen",
@@ -272,7 +284,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Graben trotz der Kälte vertieft."
         },
         {
           "titel": "Nur das Nötigste",
@@ -289,7 +302,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deine Kräfte beim Graben geschont."
         }
       ],
       "quelle": {
@@ -300,7 +314,9 @@
       },
       "monatImJahr": {
         "1914": 11
-      }
+      },
+      "thema": "schutz",
+      "anlass": "An diesem Stück Front müsst ihr länger bleiben. Was ihr heute baut, ist nachts euer einziger Schutz."
     },
     {
       "id": "front_1914_weihnachten",
@@ -353,7 +369,8 @@
             "id": "front_1917_verbruederung_nachhall",
             "abJahr": 3
           },
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist an Weihnachten einem Mann von der Gegenseite entgegengegangen."
         },
         {
           "titel": "Im Graben bleiben",
@@ -369,7 +386,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist an Weihnachten hinter der Brustwehr geblieben."
         }
       ],
       "quelle": {
@@ -380,7 +398,9 @@
       },
       "monatImJahr": {
         "1914": 12
-      }
+      },
+      "thema": "gegner",
+      "anlass": "Am Heiligabend hört ihr die Männer gegenüber so gut, dass ihr einzelne Stimmen unterscheiden könnt."
     },
     {
       "id": "front_trommelfeuer",
@@ -466,7 +486,8 @@
           "merkmale": [],
           "stimmung": "angst",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast während des Beschusses hinter der Deckung ausgeharrt."
         },
         {
           "titel": "Einen Brief schreiben",
@@ -483,7 +504,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast im Graben versucht, einen Brief zu schreiben."
         }
       ],
       "quelle": {
@@ -491,7 +513,9 @@
         "voll": "Materialschlachten und Trommelfeuer 1915–1918; Deutsches Historisches Museum, LeMO, sowie Sammlung Feldpost 1914–1918, Bibliothek für Zeitgeschichte Stuttgart",
         "art": "erinnerung",
         "einordnung": "Feldpostbriefe und Tagebücher überliefern, wie Soldaten stundenlangen Dauerbeschuss erlebten. Sie zeigen Angst und Lärm aus persönlicher Sicht, nennen aber keine zuverlässigen Zahlen über die verschossene Munition."
-      }
+      },
+      "thema": "schutz",
+      "anlass": "Deine Gruppe muss während des Beschusses in der Stellung ausharren."
     },
     {
       "id": "front_feldpost",
@@ -563,7 +587,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast in deiner Feldpost von deinem wirklichen Alltag erzählt."
         },
         {
           "titel": "Sie beruhigen",
@@ -580,7 +605,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deine Sorgen in der Feldpost für dich behalten."
         }
       ],
       "quelle": {
@@ -588,7 +614,9 @@
         "voll": "Deutsche Feldpost im Ersten Weltkrieg; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "statistik",
         "einordnung": "Die Zahl zeigt, wie dicht der Postverkehr zwischen Front und Heimat war und dass die Zensur nur stichprobenweise arbeiten konnte. Was in den Briefen stand und was weggelassen wurde, sagt sie nicht."
-      }
+      },
+      "thema": "post",
+      "anlass": "Eine Nachricht von zu Hause gibt dir endlich Gelegenheit zu antworten."
     },
     {
       "id": "front_kamerad",
@@ -651,7 +679,8 @@
             "id": "front_nachfrage",
             "abJahr": 1
           },
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deinen Kameraden beim Appell gedeckt."
         },
         {
           "titel": "Ihn melden",
@@ -671,7 +700,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Vorgesetzten von den Plänen deines Kameraden erzählt."
         }
       ],
       "quelle": {
@@ -679,7 +709,9 @@
         "voll": "Militärstrafgesetzbuch für das Deutsche Reich vom 20. Juni 1872 (§§ 64–78: Unerlaubte Entfernung und Fahnenflucht), Reichsgesetzblatt 1872",
         "art": "akte",
         "einordnung": "Gesetzestext und Kriegsgerichtsakten zeigen, wie streng unerlaubte Entfernung und Fahnenflucht verfolgt und bestraft wurden. Ob Kameraden einen Mann zuvor gedeckt oder gemeldet haben, steht selten in den Urteilen."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Beim nächsten Appell wird jeder fehlende Mann auffallen. Dein Kamerad zählt darauf, dass du für ihn sprichst."
     },
     {
       "id": "front_nachfrage",
@@ -741,7 +773,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist bei deiner Aussage über den fehlenden Kameraden geblieben."
         },
         {
           "titel": "Die Lücke in der Aussage zugeben",
@@ -759,7 +792,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast zugegeben, dass deine erste Aussage eine Lücke hatte."
         }
       ],
       "quelle": {
@@ -767,7 +801,9 @@
         "voll": "Militärstrafgerichtsordnung vom 1. Dezember 1898 (§§ 12–37 und §§ 156–170: Gerichtsherr und Ermittlungsverfahren), Reichsgesetzblatt 1898",
         "art": "akte",
         "einordnung": "Die Militärstrafgerichtsordnung legte den Ablauf von der Vernehmung bis zum Vermerk in der Hand des Gerichtsherrn fest. Was die Befragten nach der Vernehmung noch einander sagen konnten, hält keine Akte fest."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Wegen des verschwundenen Kameraden wirst du zur Befragung bestellt."
     },
     {
       "id": "front_gas",
@@ -812,7 +848,8 @@
           "merkmale": [],
           "stimmung": "angst",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Beim Gasalarm hast du zum Atemschutz gegriffen."
         },
         {
           "titel": "Auf die Böschung steigen",
@@ -841,7 +878,8 @@
               "wirkung": {},
               "sprungEnde": "ende_gefallen"
             }
-          ]
+          ],
+          "erinnerung": "Beim Gasalarm hast du auf der Böschung Schutz gesucht."
         }
       ],
       "quelle": {
@@ -852,7 +890,9 @@
       },
       "monatImJahr": {
         "1915": 4
-      }
+      },
+      "thema": "schutz",
+      "anlass": "Für den Gasalarm habt ihr geübt. Heute muss das Gelernte mitten in der Stellung reichen."
     },
     {
       "id": "front_laeuse",
@@ -913,7 +953,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Wegen der Läuse hast du dich krankgemeldet."
         },
         {
           "titel": "Die Nähte absengen",
@@ -931,7 +972,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast versucht, die Läuse in den Nähten loszuwerden."
         }
       ],
       "quelle": {
@@ -939,7 +981,9 @@
         "voll": "Sanitätsbericht über das Deutsche Heer (Deutsches Feld- und Besatzungsheer) im Weltkriege 1914/1918, Band III, Berlin 1934 (Abschnitt Fünftagefieber / Wolhynisches Fieber und Entlausung)",
         "art": "darstellung",
         "einordnung": "Der amtliche Sanitätsbericht belegt die Verbreitung von Kleiderläusen und des Wolhynischen Fiebers im Stellungskrieg. Er nennt Krankenzahlen und Übertragungswege, aber nicht, wie oft Erkrankte trotzdem als dienstfähig galten."
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Die Nächte im Graben lassen dir selbst dann keine Ruhe, wenn die Geschütze schweigen."
     },
     {
       "id": "front_beute",
@@ -1001,7 +1045,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei einem gefallenen Gegner nach Brauchbarem gesucht."
         },
         {
           "titel": "Ihn zuschütten",
@@ -1019,7 +1064,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen gefallenen Gegner mit Erde bedeckt."
         }
       ],
       "quelle": {
@@ -1027,7 +1073,9 @@
         "voll": "Militärstrafgesetzbuch für das Deutsche Reich vom 20. Juni 1872 (§ 134: Wegnahme von Sachen Gefallener auf dem Kampfplatz), Reichsgesetzblatt 1872",
         "art": "gesetz",
         "einordnung": "Paragraph 134 des Militärstrafgesetzbuchs stellte die Wegnahme von Gegenständen Gefallener unter harte Strafe. Der Gesetzestext zeigt das Verbot, sagt aber nichts darüber, wie oft im Trichter dagegen verstoßen wurde."
-      }
+      },
+      "thema": "gegner",
+      "anlass": "Draußen zwischen den Stellungen findest du die Spuren des letzten Gefechts."
     },
     {
       "id": "front_stosstrupp",
@@ -1097,7 +1145,8 @@
               "wirkung": {},
               "sprungEnde": "ende_gefallen"
             }
-          ]
+          ],
+          "erinnerung": "Du hast dich für einen zusätzlichen Einsatz gemeldet."
         },
         {
           "titel": "Im Graben bleiben",
@@ -1114,7 +1163,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den freiwilligen Einsatz anderen überlassen."
         }
       ],
       "quelle": {
@@ -1122,7 +1172,9 @@
         "voll": "Ausbildungsvorschrift für die Fußtruppen im Kriege (AVF), Berlin 1917/1918, Abschnitt Stoßtruppverfahren, sowie Akten der Infanteriedivisionen im Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Divisionsbefehle und Ausbildungsvorschriften belegen Patrouillen im Niemandsland sowie versprochene Auszeichnungen und Sonderurlaub für Freiwillige. Sie halten die Zusagen fest, nicht aber das Risiko jedes einzelnen Einsatzes."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Für einen zusätzlichen Einsatz sucht der Leutnant Männer aus deiner Gruppe."
     },
     {
       "id": "front_urlaub",
@@ -1189,7 +1241,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast zu Hause von deinen Erlebnissen erzählt."
         },
         {
           "titel": "Ihnen recht geben",
@@ -1206,7 +1259,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Zeitungsberichte beim Heimaturlaub unwidersprochen gelassen."
         }
       ],
       "quelle": {
@@ -1214,7 +1268,9 @@
         "voll": "Fronturlaub und Entfremdung zwischen Front und Heimat; Museum für Kommunikation Berlin, Feldpost-Archiv 1914–1918, sowie Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "erinnerung",
         "einordnung": "Feldpostbriefe und Nachkriegserinnerungen zeigen, wie schwer es Urlaubern fiel, daheim über den Graben zu sprechen. Erinnerungen entstanden oft Jahre später und blicken bereits mit dem Wissen um das Kriegsende zurück."
-      }
+      },
+      "thema": "post",
+      "anlass": "Für ein paar Tage darfst du heim. Jetzt sitzen dir die Menschen gegenüber, die sonst nur deine Briefe kennen."
     },
     {
       "id": "front_1916_verdun",
@@ -1260,7 +1316,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Bei Verdun bist du zunächst in Deckung geblieben."
         },
         {
           "titel": "Mit vorgehen",
@@ -1290,7 +1347,8 @@
               "wirkung": {},
               "sprungEnde": "ende_gefallen"
             }
-          ]
+          ],
+          "erinnerung": "Bei Verdun bist du mit deiner Gruppe vorgegangen."
         }
       ],
       "quelle": {
@@ -1301,7 +1359,9 @@
       },
       "monatImJahr": {
         "1916": 2
-      }
+      },
+      "thema": "schutz",
+      "anlass": "Die Gruppe vor euch ist bereits vorgerückt. Jetzt erreicht der Befehl auch deinen Graben."
     },
     {
       "id": "front_1916_hunger",
@@ -1348,7 +1408,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Für etwas Essen hast du die Stellung verlassen."
         },
         {
           "titel": "In der Stellung bleiben",
@@ -1365,7 +1426,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Trotz Hunger bist du in der Stellung geblieben."
         }
       ],
       "quelle": {
@@ -1373,7 +1435,9 @@
         "voll": "Kriegsverpflegungsvorschrift sowie Verpflegungsnachweisungen des Feldheeres 1916; Deutsches Historisches Museum, LeMO, Kriegsalltag, und Bundesarchiv-Militärarchiv Freiburg",
         "art": "statistik",
         "einordnung": "Verpflegungsnachweisungen belegen, wie die amtlichen Rationen des Feldheeres ab 1916 schrittweise gekürzt wurden. Sie nennen die rechnerisch zugeteilte Menge, nicht aber das, was kalt oder verdorben im Graben ankam."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Deine Gruppe braucht dringend etwas zu essen. Vor der Stellung liegt noch Verpflegung."
     },
     {
       "id": "front_1916_gefangener",
@@ -1418,7 +1482,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen unbewaffneten Gefangenen zurückbegleitet."
         },
         {
           "titel": "Ihn stehen lassen",
@@ -1435,7 +1500,8 @@
           "merkmale": [],
           "stimmung": "erschoepft",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den unbewaffneten Gefangenen stehen lassen."
         }
       ],
       "quelle": {
@@ -1446,7 +1512,9 @@
       },
       "monatImJahr": {
         "1916": 7
-      }
+      },
+      "thema": "gegner",
+      "anlass": "Bei der Durchsuchung des Grabens begegnest du einem Mann, der sich ergeben will."
     },
     {
       "id": "front_1916_zaehlung",
@@ -1500,7 +1568,8 @@
             "id": "front_1918_liste",
             "abJahr": 2
           },
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die vom Ministerium verlangte Liste ausgefüllt."
         },
         {
           "titel": "Die Bearbeitung verschleppen",
@@ -1517,7 +1586,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die diskriminierende Zählung verzögert."
         }
       ],
       "quelle": {
@@ -1528,7 +1598,9 @@
       },
       "monatImJahr": {
         "1916": 10
-      }
+      },
+      "thema": "liste",
+      "anlass": "Du bist zum Schreibdienst eingeteilt. Ein neuer Auftrag richtet sich ausdrücklich gegen jüdische Soldaten."
     },
     {
       "id": "heimat_brotschlange",
@@ -1611,7 +1683,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Brot im Hinterhof gekauft."
         },
         {
           "titel": "In der Schlange bleiben",
@@ -1628,7 +1701,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast beim Bäcker auf deine Reihe gewartet."
         }
       ],
       "quelle": {
@@ -1636,7 +1710,9 @@
         "voll": "Gesetz, betreffend Höchstpreise vom 4. August 1914, Reichsgesetzblatt 1914, sowie Bundesratsverordnung gegen übermäßige Preissteigerung vom 23. Juli 1915, Reichsgesetzblatt 1915",
         "art": "gesetz",
         "einordnung": "Höchstpreisgesetz und Preissteigerungsverordnung legten amtliche Preise fest und stellten Kettenhandel unter Strafe. Warum Ware trotzdem gegen Aufpreis im Hinterhof zu haben war, erklären die Gesetzestexte nicht."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Du brauchst Brot für den Haushalt. Geld allein sichert dir beim Bäcker noch keinen Laib."
     },
     {
       "id": "heimat_1914_post",
@@ -1700,7 +1776,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist dem Hinweis auf eine Nachricht aus dem Feld nachgegangen."
         },
         {
           "titel": "Im Lazarett aushelfen",
@@ -1718,7 +1795,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast während des Wartens im Lazarett geholfen."
         }
       ],
       "quelle": {
@@ -1726,7 +1804,9 @@
         "voll": "Nachweisenbüros für Vermisste des Roten Kreuzes und zeitgenössische Polizeiverordnungen gegen gewerbsmäßige Wahrsagerei 1914–1918; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "zeitung",
         "einordnung": "Zeitungsanzeigen und Polizeiberichte belegen das Geschäft mit Kartenlegerinnen, die Angehörigen von Vermissten gegen Geld Auskunft versprachen. Sie zeigen das Angebot, nicht die Verzweiflung der Suchenden."
-      }
+      },
+      "thema": "post",
+      "anlass": "Seit der Einberufung wartest du zu Hause auf ein Lebenszeichen."
     },
     {
       "id": "heimat_1914_liebesgaben",
@@ -1771,7 +1851,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast gute Wollsachen für die Soldaten abgegeben."
         },
         {
           "titel": "Etwas Altes hergeben",
@@ -1788,7 +1869,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die guten Wollsachen im Haushalt behalten."
         }
       ],
       "quelle": {
@@ -1796,7 +1878,9 @@
         "voll": "Vaterländischer Frauenverein vom Roten Kreuz: Aufrufe zu Liebesgabensammlungen 1914/15; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "zeitung",
         "einordnung": "Sammelaufrufe und gedruckte Dankeslisten aus Lokalzeitungen des Winters 1914 zeigen den öffentlichen Erwartungsdruck auf Haushalte. Wie kalt die Wohnungen nach den Abgaben blieben, vermerkten die Listen nicht."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Auf dem Weg zur Sammelstelle überlegst du, was ihr im Winter selbst brauchen werdet."
     },
     {
       "id": "heimat_kriegsanleihe",
@@ -1870,7 +1954,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Reich einen Teil deiner Ersparnisse geliehen."
         },
         {
           "titel": "Nicht zeichnen",
@@ -1887,7 +1972,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deine Ersparnisse behalten."
         }
       ],
       "quelle": {
@@ -1895,7 +1981,9 @@
         "voll": "Deutsche Kriegsanleihen 1914 bis 1918; Deutsches Historisches Museum, LeMO, Kriegsfinanzierung",
         "art": "statistik",
         "einordnung": "Belegt sind die neun Zeichnungsfristen und die Werbung, mit der öffentlich um Beteiligung geworben wurde. Wie stark der Druck im Hausflur und im Betrieb war, steht in keiner Zeichnungsliste."
-      }
+      },
+      "thema": "geld",
+      "anlass": "Das Reich will sich bei den Familien Geld für den Krieg leihen. Auch du wirst angesprochen."
     },
     {
       "id": "heimat_todesnachricht",
@@ -1994,7 +2082,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deine Trauer nach außen gezeigt."
         },
         {
           "titel": "Den Brief verbrennen",
@@ -2012,7 +2101,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Brief mit der Todesnachricht verbrannt."
         }
       ],
       "quelle": {
@@ -2028,7 +2118,9 @@
       },
       "monatImJahr": {
         "1918": 9
-      }
+      },
+      "thema": "post",
+      "anlass": "Diesmal kommt die Nachricht aus dem Feld von der Kompanie selbst."
     },
     {
       "id": "heimat_denunziation",
@@ -2094,7 +2186,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Aussage über gehortetes Mehl bestätigt."
         },
         {
           "titel": "Nichts sagen",
@@ -2111,7 +2204,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Schutzmann keine Auskunft gegeben."
         }
       ],
       "quelle": {
@@ -2119,7 +2213,9 @@
         "voll": "Bundesratsverordnungen gegen das Hamstern und zur Vorratskontrolle (1915–1918) sowie kommunale Polizeiakten zur Kriegsernährungswirtschaft; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "akte",
         "einordnung": "Städtische Polizeiakten überliefern zahlreiche Anzeigen aus der Nachbarschaft wegen zurückgehaltener Lebensmittel. Die Akte hält den Vorwurf und die Kontrolle fest, nicht aber das Misstrauen, das danach im Haus blieb."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Die Kontrolle der Vorräte erreicht euren Hof. Jetzt sollst du über Menschen aussagen, mit denen du Tür an Tür lebst."
     },
     {
       "id": "heimat_1915_brotkarte",
@@ -2167,7 +2263,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast von deinem eigenen Anteil abgegeben."
         },
         {
           "titel": "Das Brot strecken",
@@ -2184,7 +2281,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast versucht, das Wochenbrot zu strecken."
         }
       ],
       "quelle": {
@@ -2195,7 +2293,9 @@
       },
       "monatImJahr": {
         "1915": 2
-      }
+      },
+      "thema": "brot",
+      "anlass": "Du musst ausrechnen, wie euer Brot bis zur nächsten Zuteilung reicht."
     },
     {
       "id": "heimat_unterstuetzung",
@@ -2264,7 +2364,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast gegen den Bescheid der Gemeinde Widerspruch eingelegt."
         },
         {
           "titel": "Nebenher arbeiten",
@@ -2282,7 +2383,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen Nebenverdienst gesucht."
         }
       ],
       "quelle": {
@@ -2290,7 +2392,9 @@
         "voll": "Gesetz, betreffend die Unterstützung von Familien in den Dienst eingetretener Mannschaften vom 28. Februar 1888 in der Fassung vom 4. August 1914, Reichsgesetzblatt 1914",
         "art": "akte",
         "einordnung": "Gesetz und Gemeindeakten regeln die Mindestsätze und die Prüfung der Bedürftigkeit für Angehörige eingezogener Männer. Sie zeigen die amtliche Einstufung, aber nicht, ob der Betrag bei steigenden Preisen zum Leben reichte."
-      }
+      },
+      "thema": "geld",
+      "anlass": "Seit jemand aus deiner Familie eingezogen wurde, fehlt sein Verdienst im Haushalt."
     },
     {
       "id": "heimat_hamsterfahrt",
@@ -2363,7 +2467,8 @@
             "id": "heimat_verfahren",
             "abJahr": 1
           },
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist für Lebensmittel aufs Land gefahren."
         },
         {
           "titel": "Zu Hause bleiben",
@@ -2380,7 +2485,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast auf die Fahrt zum Lebensmitteleinkauf verzichtet."
         }
       ],
       "quelle": {
@@ -2388,7 +2494,9 @@
         "voll": "Stadtarchiv Solingen, Bergische Arbeiterstimme 1917, Berichte über Hamsterfahrten und Beschlagnahmen",
         "art": "zeitung",
         "einordnung": "Belegt sind das Verbot der Ausfuhr bewirtschafteter Lebensmittel aus dem Landkreis und die Kontrollen an Bahnhöfen. Wie viele Fahrten unentdeckt blieben, steht in keiner Statistik."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Eure Zuteilung reicht kaum. Am Bahnhof siehst du, wo andere Familien noch Essen bekommen."
     },
     {
       "id": "heimat_verfahren",
@@ -2454,7 +2562,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor Gericht Namen genannt."
         },
         {
           "titel": "Nichts sagen",
@@ -2472,7 +2581,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor Gericht die Namen der anderen für dich behalten."
         }
       ],
       "quelle": {
@@ -2480,7 +2590,9 @@
         "voll": "Gesetz, betreffend Höchstpreise vom 4. August 1914 (Strafbestimmungen § 6) und Bundesratsverordnung vom 23. März 1916 über Geldstrafen und Ersatzhaft, Reichsgesetzblatt 1914/1916",
         "art": "akte",
         "einordnung": "Gerichtsakten zu Höchstpreisverfahren dokumentieren Geldstrafen, Einziehungen und Ersatzhaft bei Verstößen im Alltag. Sie halten das Urteil fest, aber nicht, wie Nachbarn und Kundschaft danach miteinander umgingen."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Der Einkauf außerhalb der Zuteilung beschäftigt inzwischen das Gericht. Es fragt nach den Leuten, die aufs Land fahren."
     },
     {
       "id": "heimat_fabrik",
@@ -2547,7 +2659,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast in der Fabrik auf Stücklohn gearbeitet."
         },
         {
           "titel": "Sich Pausen nehmen",
@@ -2564,7 +2677,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dir während der Schicht Pausen genommen."
         }
       ],
       "quelle": {
@@ -2572,7 +2686,9 @@
         "voll": "Jahresberichte der Gewerbeaufsichtsbeamten 1914–1918 sowie Verordnungen über Schwerarbeiterzulagen in der Rüstungsindustrie; Deutsches Historisches Museum, LeMO, Kriegswirtschaft",
         "art": "akte",
         "einordnung": "Lohnlisten und Gewerbeaufsichtsberichte aus Munitionsfabriken belegen lange Schichten, Akkordlöhne und Zulagen für Schwerarbeit. Welche gesundheitlichen Folgen der Umgang mit Sprengstoffen hatte, taucht darin nur am Rand auf."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Für den Haushalt zählt jeder Lohn. In der Fabrik hängt dein Verdienst an der Stückzahl."
     },
     {
       "id": "heimat_lazarettzug",
@@ -2642,7 +2758,8 @@
           "merkmale": [],
           "stimmung": "erschoepft",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast am Lazarettzug mit angefasst."
         },
         {
           "titel": "Am Zaun vorbeigehen",
@@ -2658,7 +2775,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist am Zaun des Lazarettzugs vorbeigegangen."
         }
       ],
       "quelle": {
@@ -2666,7 +2784,9 @@
         "voll": "Kriegs-Sanitätsordnung vom 27. Januar 1907 (Abschnitt Vereinslazarettzüge) sowie Bildsammlung des Deutschen Roten Kreuzes und Deutsches Historisches Museum, LeMO",
         "art": "bild",
         "einordnung": "Zeitgenössische Fotografien und Berichte dokumentieren das Entladen von Lazarettzügen und den Einsatz freiwilliger Helferinnen am Bahnhof. Pressebilder zeigten meist den Bahnsteig, selten das Innere der Waggons."
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Die Verwundeten von der Front werden mit der Bahn in die Lazarette gebracht. Am Bahnhof fehlen Hände."
     },
     {
       "id": "heimat_1916_rueben",
@@ -2712,7 +2832,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast auf dem Feld nach Essen gesucht."
         },
         {
           "titel": "Zur Ausgabestelle gehen",
@@ -2729,7 +2850,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast auf die amtliche Ausgabe gewartet."
         }
       ],
       "quelle": {
@@ -2740,7 +2862,9 @@
       },
       "monatImJahr": {
         "1916": 11
-      }
+      },
+      "thema": "brot",
+      "anlass": "Nach der schlechten Ernte suchst du einen Ersatz für die Kartoffeln im Kochtopf."
     },
     {
       "id": "heimat_1916_ernaehrungsamt",
@@ -2798,7 +2922,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die verfügbaren Zuteilungen beantragt."
         },
         {
           "titel": "Es lassen",
@@ -2815,7 +2940,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Antrag auf zusätzliche Zuteilung liegen lassen."
         }
       ],
       "quelle": {
@@ -2826,7 +2952,9 @@
       },
       "monatImJahr": {
         "1916": 5
-      }
+      },
+      "thema": "liste",
+      "anlass": "Du gehst ins Bezirksamt, weil an den neuen Formularen eure nächste Zuteilung hängt."
     },
     {
       "id": "heimat_1916_kohle",
@@ -2871,7 +2999,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Ihr seid zum Heizen in einem Zimmer zusammengerückt."
         },
         {
           "titel": "Vom Güterbahnhof holen",
@@ -2889,7 +3018,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast am Güterbahnhof nach Kohle gesucht."
         }
       ],
       "quelle": {
@@ -2900,7 +3030,9 @@
       },
       "monatImJahr": {
         "1916": 12
-      }
+      },
+      "thema": "waerme",
+      "anlass": "Zu Hause musst du entscheiden, wie ihr mit dem letzten Brennstoff auskommt."
     },
     {
       "id": "heimat_1916_zensur",
@@ -2946,7 +3078,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast im Hof über den zensierten Brief gesprochen."
         },
         {
           "titel": "Den Brief wegschließen",
@@ -2962,7 +3095,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Brief weggeschlossen."
         }
       ],
       "quelle": {
@@ -2970,7 +3104,9 @@
         "voll": "Militärische Briefzensur im Ersten Weltkrieg; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "darstellung",
         "einordnung": "Belegt sind die stichprobenweise Prüfung der Post und die Berichte, die aus dem Gelesenen entstanden. Was in den geschwärzten Zeilen gestanden hat, ist gerade nicht überliefert."
-      }
+      },
+      "thema": "post",
+      "anlass": "Am Brief eines Nachbarn kannst du erkennen, was zwischen Front und Heimat verloren geht."
     },
     {
       "id": "heimat_1916_arbeitsniederlegung",
@@ -3025,7 +3161,8 @@
             "id": "heimat_1917_aprilstreik",
             "abJahr": 1
           },
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast in der Werkhalle für die anderen gesprochen."
         },
         {
           "titel": "An der Maschine bleiben",
@@ -3043,7 +3180,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist während der Arbeitsniederlegung an deiner Maschine geblieben."
         }
       ],
       "quelle": {
@@ -3051,7 +3189,9 @@
         "voll": "Gesetz über den Belagerungszustand vom 4. Juni 1851, Preußische Gesetz-Sammlung 1851",
         "art": "gesetz",
         "einordnung": "Das Gesetz überträgt die vollziehende Gewalt an die Militärbefehlshaber und ist die Grundlage für Schutzhaft und Betriebsaufsicht im Krieg. Es benennt die Befugnis und nicht, wie oft davon Gebrauch gemacht wurde."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Mit dem Lohn aus der Fabrik wird der Einkauf immer schwieriger. In der Pause suchen die anderen jemanden, der das anspricht."
     },
     {
       "id": "heimat_1916_kinderarbeit",
@@ -3099,7 +3239,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dein Kind zum Arbeiten geschickt."
         },
         {
           "titel": "In der Schule lassen",
@@ -3116,7 +3257,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dein Kind weiter zur Schule geschickt."
         }
       ],
       "quelle": {
@@ -3124,7 +3266,9 @@
         "voll": "Gesetz, betreffend Ausnahmen von Beschäftigungsbeschränkungen gewerblicher Arbeiter vom 4. August 1914, Reichsgesetzblatt 1914, sowie Berichte der Gewerbeaufsichtsbeamten 1914–1918",
         "art": "akte",
         "einordnung": "Das Ausnahmegesetz vom August 1914 lockerte den Arbeitsschutz für Jugendliche und ermöglichte Nacht- und Überstunden in kriegswichtigen Betrieben. Akten nennen Zahlen und Löhne, nicht die Notlage, die Familien zu dieser Entscheidung trieb."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Bei euch fehlt Geld. Ein Angebot am Werktor würde auch für dein Kind den Alltag verändern."
     },
     {
       "id": "front_ruhequartier",
@@ -3186,7 +3330,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Zeit im Ruhequartier zum Schlafen genutzt."
         },
         {
           "titel": "Zum Dorffest gehen",
@@ -3204,7 +3349,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist im Ruhequartier zum Dorffest gegangen."
         }
       ],
       "quelle": {
@@ -3215,7 +3361,9 @@
       },
       "monatImJahr": {
         "1918": 9
-      }
+      },
+      "thema": "ruhe",
+      "anlass": "Die Einheit wird für einige Tage aus der Stellung genommen. Im Dorf darfst du wieder selbst über einen Abend bestimmen."
     },
     {
       "id": "heimat_sonntag",
@@ -3285,7 +3433,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den freien Sonntag für dich verbracht."
         },
         {
           "titel": "Zu den Nachbarinnen gehen",
@@ -3303,7 +3452,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast am Sonntag die Nachbarinnen besucht."
         }
       ],
       "quelle": {
@@ -3314,7 +3464,9 @@
       },
       "monatImJahr": {
         "1918": 9
-      }
+      },
+      "thema": "ruhe",
+      "anlass": "Heute ruht die Arbeit. Zum ersten Mal seit Tagen kannst du jemanden besuchen, ohne dabei eine Besorgung erledigen zu müssen."
     },
     {
       "id": "einstieg_meldung",
@@ -3361,7 +3513,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich freiwillig zum Militärdienst gemeldet."
         },
         {
           "titel": "Den Einberufungsbefehl abwarten",
@@ -3377,7 +3530,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast auf den Einberufungsbefehl gewartet."
         }
       ],
       "quelle": {
@@ -3386,7 +3540,9 @@
         "art": "darstellung",
         "einordnung": "Im August 1914 meldeten sich weit mehr Männer, als die Kommissionen nehmen konnten. Wie begeistert sie wirklich waren, ist bis heute umstritten.",
         "vertiefung": "Die große Mehrheit ging trotzdem den regulären Weg über den Einberufungsbefehl. Auf den Befehl zu warten war der Normalfall und kein Zeichen von Unwillen."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "August 1914. Seit der Mobilmachung musst du damit rechnen, zum Heer gerufen zu werden. Auf dem Platz kannst du dieser Entscheidung zuvorkommen."
     },
     {
       "id": "einstieg_offizier",
@@ -3435,7 +3591,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich um die Ausbildung zum Offizier beworben."
         },
         {
           "titel": "Als Mannschaft einrücken",
@@ -3451,7 +3608,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist als einfacher Soldat eingerückt."
         }
       ],
       "quelle": {
@@ -3460,7 +3618,9 @@
         "art": "gesetz",
         "einordnung": "Der einjährig-freiwillige Dienst setzte einen höheren Schulabschluss voraus. Ausrüstung und Uniform bezahlte der Bewerber selbst.",
         "vertiefung": "Damit stand die Offizierslaufbahn faktisch nur denen offen, deren Familie beides aufbringen konnte. Sicher war der Weg zum Offizier deshalb noch lange nicht."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Beim Ersatztruppenteil wird entschieden, welche Ausbildung du im Heer erhältst."
     },
     {
       "id": "einstieg_etappe",
@@ -3506,7 +3666,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich für den Dienst im Lazarett gemeldet."
         },
         {
           "titel": "In der Heimat bleiben",
@@ -3522,7 +3683,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich für das Leben in der Heimat entschieden."
         }
       ],
       "quelle": {
@@ -3530,7 +3692,9 @@
         "voll": "Freiwillige Krankenpflege im Kriege (Kriegs-Sanitätsordnung vom 27. Januar 1907) und Erinnerungsberichte von Rotkreuz-Schwestern in Etappenlazaretten; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "erinnerung",
         "einordnung": "Berichte von Schwestern des Roten Kreuzes und der Frauenvereine schildern den Weg in Etappenlazarette hinter der Front. Sie zeigen persönliche Beweggründe und Eindrücke, geben aber keinen vollständigen Überblick über alle Helferinnen."
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Die Lazarette suchen Hilfe. Eine Meldung würde dich aus deinem bisherigen Alltag hinter die Front führen."
     },
     {
       "id": "einstieg_abschied",
@@ -3588,7 +3752,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist bis zur Abfahrt am Zug geblieben."
         },
         {
           "titel": "Vorher gehen",
@@ -3604,7 +3769,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich vor der Abfahrt vom Bahnsteig gelöst."
         }
       ],
       "quelle": {
@@ -3612,7 +3778,9 @@
         "voll": "Mobilmachung und Truppentransporte im August 1914; Bildarchiv des Deutschen Historischen Museums, LeMO, Kriegsbeginn",
         "art": "bild",
         "einordnung": "Fotografien von Bahnhöfen im August 1914 zeigen geschmückte Züge und winkende Angehörige. Viele dieser Aufnahmen entstanden für die Presse und stellten den öffentlichen Jubel deutlicher heraus als Sorge und stillen Abschied."
-      }
+      },
+      "thema": "post",
+      "anlass": "Die Mobilmachung trennt eure Familie. Heute kannst du noch mit zum Zug gehen. Danach bleiben euch Briefe."
     },
     {
       "id": "front_1917_verbruederung_nachhall",
@@ -3662,7 +3830,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast nachts über den Graben hinweg gerufen."
         },
         {
           "titel": "Den Befehl weitergeben",
@@ -3680,7 +3849,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das Verbot der Verständigung weitergegeben."
         }
       ],
       "quelle": {
@@ -3688,7 +3858,9 @@
         "voll": "Armee- und Divisionsbefehle gegen Verbrüderung an der West- und Ostfront 1915–1917; Bundesarchiv-Militärarchiv Freiburg, sowie Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Wiederholte Divisionsbefehle verboten jede Verständigung mit feindlichen Soldaten unter Androhung von Kriegsgerichtsverfahren. Ein Befehl beweist, was verboten war, zeigt aber auch indirekt, dass stille Absprachen weiter vorkamen."
-      }
+      },
+      "thema": "gegner",
+      "anlass": "Die Begegnung zwischen den Gräben beschäftigt jetzt auch die Vorgesetzten."
     },
     {
       "id": "front_1917_gerichtsherr",
@@ -3737,7 +3909,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Schreiber von dem letzten gemeinsamen Abend erzählt."
         },
         {
           "titel": "Bei der Meldung bleiben",
@@ -3756,7 +3929,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Schreiber nur die offizielle Meldung bestätigt."
         }
       ],
       "quelle": {
@@ -3764,7 +3938,9 @@
         "voll": "Militärstrafgesetzbuch (§§ 64–68) und Militärstrafgerichtsordnung vom 1. Dezember 1898, Reichsgesetzblatt; Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Kriegsgerichtsakten zur unerlaubten Entfernung dokumentieren Anklage, Vernehmung und Strafmaß. Was zwischen Vorgesetzten und Soldaten vor der Anzeige besprochen wurde, erscheint in den Akten meist nicht."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Deine Erklärung beim Appell steht inzwischen in einer Akte. Der Schreiber will wissen, was vor dem Verschwinden geschah."
     },
     {
       "id": "heimat_1917_aprilstreik",
@@ -3814,7 +3990,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist beim Streik wieder vorangegangen."
         },
         {
           "titel": "An der Maschine bleiben",
@@ -3832,7 +4009,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast beim Aprilstreik weitergearbeitet."
         }
       ],
       "quelle": {
@@ -3843,7 +4021,9 @@
       },
       "monatImJahr": {
         "1917": 4
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Als die Brotration sinkt, erinnern sich die anderen in der Fabrik daran, wer schon einmal für sie gesprochen hat."
     },
     {
       "id": "heimat_1917_hilfsdienst",
@@ -3895,7 +4075,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen Wechsel des Betriebs beantragt."
         },
         {
           "titel": "Im Betrieb bleiben",
@@ -3913,7 +4094,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist im bisherigen Betrieb geblieben."
         }
       ],
       "quelle": {
@@ -3921,7 +4103,9 @@
         "voll": "Gesetz über den vaterländischen Hilfsdienst vom 5. Dezember 1916, Reichsgesetzblatt 1916",
         "art": "gesetz",
         "einordnung": "Das Gesetz verpflichtet Männer zwischen 17 und 60 zur Arbeit, wenn sie nicht Soldat sind. Wie ein einzelner Betrieb den Abkehrschein handhabte, steht darin nicht."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Du willst wissen, ob du deine Arbeitsstelle noch selbst wechseln kannst."
     },
     {
       "id": "heimat_1917_ablieferung",
@@ -3971,7 +4155,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast der Kommission die Säcke gezeigt."
         },
         {
           "titel": "Die Säcke liegen lassen",
@@ -3988,7 +4173,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen Teil des Vorrats liegen lassen."
         }
       ],
       "quelle": {
@@ -3996,7 +4182,9 @@
         "voll": "Reichsgetreideordnung für die Ernte 1917 vom 21. Juni 1917, Reichsgesetzblatt 1917, sowie Verordnungen des Kriegsernährungsamtes über Beschlagnahme und Eigenbedarf",
         "art": "gesetz",
         "einordnung": "Die Reichsgetreideordnung regelte die Pflichtablieferung von Getreide und Kartoffeln sowie die knappen Sätze für den Eigenbedarf der Höfe. Wie viel tatsächlich zurückgehalten oder schwarz getauscht wurde, steht in keiner Verordnung."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Vom Ertrag des Hofes sollen sowohl eure Familie als auch die öffentliche Ausgabe leben. Nun werden die Vorräte geprüft."
     },
     {
       "id": "heimat_1917_akkord",
@@ -4045,7 +4233,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die neue Stückzahl zu erreichen versucht."
         },
         {
           "titel": "Das Tempo halten",
@@ -4063,7 +4252,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dein bisheriges Arbeitstempo gehalten."
         }
       ],
       "quelle": {
@@ -4071,7 +4261,9 @@
         "voll": "Frauenarbeit in der Munitions- und Rüstungsindustrie 1915–1918; Deutsches Historisches Museum, LeMO, Kriegswirtschaft, sowie Jahresberichte der Gewerbeaufsichtsbeamten",
         "art": "darstellung",
         "einordnung": "Historische Darstellungen und Gewerbeaufsichtsberichte belegen den raschen Anstieg der Frauenarbeit im Akkord sowie Lohndifferenzen gegenüber Männern. Sie nennen Löhne und Stückzahlen, erfassen aber kaum die dauerhafte körperliche Erschöpfung."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "In der Fabrik soll dieselbe Schicht plötzlich mehr schaffen. Dein bisheriges Arbeitstempo wird zur Streitfrage."
     },
     {
       "id": "heimat_1917_schulspeisung",
@@ -4120,7 +4312,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dein Kind zur Schulspeisung angemeldet."
         },
         {
           "titel": "Ohne Anmeldung gehen",
@@ -4138,7 +4331,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist ohne Anmeldung von der Schule weggegangen."
         }
       ],
       "quelle": {
@@ -4146,7 +4340,9 @@
         "voll": "Kriegsküchen und kommunale Massenspeisung in deutschen Städten 1916–1918; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "akte",
         "einordnung": "Städtische Akten zu Kriegsküchen und Schulspeisungen belegen Ausgabezeiten, Markenabgabe und Portionsgrößen. Sie zeigen die Organisation der Hilfe, aber nicht die Scham, die viele Familien vor dem Gang dorthin empfanden."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Auf der Suche nach einem Mittagessen für dein Kind führt dich der Weg diesmal zur Schule."
     },
     {
       "id": "front_1917_steckruebe",
@@ -4202,7 +4398,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast geholfen, das Essen zur Gruppe zu tragen."
         },
         {
           "titel": "Das Brot abgeben",
@@ -4219,7 +4416,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast von deinem Brot abgegeben."
         }
       ],
       "quelle": {
@@ -4227,7 +4425,9 @@
         "voll": "Verpflegungserlasse des Kriegsministeriums und Verpflegungslisten der Feldküchen 1917/18; Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "akte",
         "einordnung": "Verpflegungslisten aus den Jahren 1917 und 1918 zeigen den wachsenden Anteil von Dörrgemüse und Steckrüben in den Feldküchen. Sie nennen Gewicht und Zusammensetzung, nicht aber Geschmack und Sättigung im Kochgeschirr."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Beim Essenfassen fehlt der Feldküche ein Träger. Wer hilft, muss das eigene Brot aus der Hand legen."
     },
     {
       "id": "front_1917_geruecht_osten",
@@ -4278,7 +4478,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Nachricht aus Russland weitererzählt."
         },
         {
           "titel": "Den Satz behalten",
@@ -4296,7 +4497,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Nachricht aus Russland für dich behalten."
         }
       ],
       "quelle": {
@@ -4307,7 +4509,9 @@
       },
       "monatImJahr": {
         "1917": 3
-      }
+      },
+      "thema": "post",
+      "anlass": "Nachrichten von einer anderen Front erreichen euch mit den Männern, die neu zur Einheit kommen."
     },
     {
       "id": "front_1917_winterstellung",
@@ -4368,7 +4572,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Holz für die kalte Stellung geholt."
         },
         {
           "titel": "Ohne Feuer bleiben",
@@ -4386,7 +4591,8 @@
           "merkmale": [],
           "stimmung": "erschoepft",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist in der Stellung ohne Feuer geblieben."
         }
       ],
       "quelle": {
@@ -4398,7 +4604,9 @@
       "monatImJahr": {
         "1917": 1,
         "1918": 1
-      }
+      },
+      "thema": "waerme",
+      "anlass": "Du musst die Nacht in der Stellung durchstehen. Ein Feuer würde euch wärmen, könnte euch aber verraten."
     },
     {
       "id": "front_1917_ablosung",
@@ -4444,7 +4652,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Fragen der neuen Männer beantwortet."
         },
         {
           "titel": "Nichts dazu sagen",
@@ -4461,7 +4670,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor den neuen Männern geschwiegen."
         }
       ],
       "quelle": {
@@ -4469,7 +4679,9 @@
         "voll": "Gesetz, betreffend die Änderung der Wehrpflicht (Heranziehung des Landsturms und jüngerer Jahrgänge 1915–1918), Reichsgesetzblatt; Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Kriegstagebücher und Ersatzlisten von 1917 belegen, wie zunehmend jüngste Jahrgänge und ältere Landsturmmänner an die Front nachrückten. Sie nennen Zahlen und Altersgruppen, aber nicht die Gespräche zwischen den Generationen im Graben."
-      }
+      },
+      "thema": "zeugnis",
+      "anlass": "Die neuen Männer sollen euch ablösen. Für sie bist du jetzt der Mensch, der weiß, was sie hier erwartet."
     },
     {
       "id": "heimat_1917_unterseeboot",
@@ -4515,7 +4727,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Meldung über den U-Boot-Krieg weitererzählt."
         },
         {
           "titel": "Laut daran zweifeln",
@@ -4533,7 +4746,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Versprechungen öffentlich widersprochen."
         }
       ],
       "quelle": {
@@ -4544,7 +4758,9 @@
       },
       "monatImJahr": {
         "1917": 2
-      }
+      },
+      "thema": "post",
+      "anlass": "Beim Warten auf Lebensmittel hört ihr, was die Zeitung von einem baldigen Ende des Hungers verspricht."
     },
     {
       "id": "heimat_1917_kohlennot",
@@ -4600,7 +4816,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Holz vom Zaun zum Heizen geholt."
         },
         {
           "titel": "In ein Zimmer ziehen",
@@ -4618,7 +4835,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Ihr seid zum Wärmen in ein Zimmer gezogen."
         }
       ],
       "quelle": {
@@ -4629,7 +4847,9 @@
       },
       "monatImJahr": {
         "1917": 1
-      }
+      },
+      "thema": "waerme",
+      "anlass": "Du gehst zur Kohlenhandlung, weil sich eure Wohnung kaum noch heizen lässt."
     },
     {
       "id": "heimat_1917_metallsammlung",
@@ -4685,7 +4905,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das verlangte Metall vollständig abgegeben."
         },
         {
           "titel": "Den Kessel behalten",
@@ -4703,7 +4924,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Kessel für den Haushalt behalten."
         }
       ],
       "quelle": {
@@ -4711,7 +4933,9 @@
         "voll": "Bekanntmachung über die Beschlagnahme und Enteignung von Kupfer, Messing, Zinn und Kirchenglocken vom 1. März 1917; Deutsches Historisches Museum, LeMO, Kriegswirtschaft",
         "art": "akte",
         "einordnung": "Gemeindeakten und Bekanntmachungen von 1917 belegen die verpflichtende Abgabe von Kupferkesseln, Messinggriffen und Kirchenglocken für die Rüstung. Sie nennen Gewichte und Entschädigungen, nicht das, was heimlich im Haus blieb."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Das Heer fordert inzwischen selbst Metall aus den Küchen. An deiner Tür wird aus dem Aufruf eine persönliche Entscheidung."
     },
     {
       "id": "front_1918_abrechnung",
@@ -4760,7 +4984,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast zugegeben, dass du zum Leutnant gegangen bist."
         },
         {
           "titel": "Bei nichts bleiben",
@@ -4777,7 +5002,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem früheren Kameraden deine Meldung verschwiegen."
         }
       ],
       "quelle": {
@@ -4785,7 +5011,9 @@
         "voll": "Erlass des Preußischen Kriegsministeriums über Feldstrafgefangenenabteilungen (1916–1918); Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Militärische Vorschriften und Akten belegen den Einsatz verurteilter Soldaten in Feldstrafgefangenenabteilungen unter strenger Bewachung nahe der Front. Sie nennen Vorschriften und Zahlen, aber nicht die Haltung der früheren Kameraden."
-      }
+      },
+      "thema": "aussage",
+      "anlass": "Ein früherer Kamerad will wissen, wer damals einen Mann aus dem zweiten Zug gemeldet hat."
     },
     {
       "id": "front_1918_liste",
@@ -4836,7 +5064,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Angaben zu den Rückkehrern eingetragen."
         },
         {
           "titel": "Die Spalten leer lassen",
@@ -4854,7 +5083,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Spalten in der Rückkehrerliste freigelassen."
         }
       ],
       "quelle": {
@@ -4862,7 +5092,9 @@
         "voll": "Friedensvertrag von Brest-Litowsk vom 3. März 1918 (Bestimmungen über den Gefangenenaustausch) sowie Akten der Heimkehrer- und Durchgangslager; Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Nach dem Frieden von Brest-Litowsk wurden tausende Rückkehrer aus russischer Gefangenschaft in Lagern politisch überprüft, bevor sie erneut eingesetzt werden sollten. Erhebungsbögen zeigen die Fragen der Behörden, nicht das Misstrauen der Befragten."
-      }
+      },
+      "thema": "liste",
+      "anlass": "Wieder wird deine Unterschrift unter einer Liste verlangt. Diesmal betrifft sie Männer, die aus Gefangenschaft heimkehren."
     },
     {
       "id": "front_1918_freiwillig_von_1914",
@@ -4911,7 +5143,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast von deiner Meldung 1914 erzählt."
         },
         {
           "titel": "Nichts davon erzählen",
@@ -4928,7 +5161,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deine Gründe von damals für dich behalten."
         }
       ],
       "quelle": {
@@ -4936,7 +5170,9 @@
         "voll": "Sanitätsbericht über das Deutsche Heer 1914/1918, Band III, Berlin 1934 (Verluststatistik), sowie Deutsches Historisches Museum, LeMO, Kriegsbeginn und Kriegsverlauf",
         "art": "statistik",
         "einordnung": "Verluststatistiken und Regimentsgeschichten belegen die außergewöhnlich hohen Verluste der Jahrgänge und Freiwilligen von 1914 bis ins letzte Kriegsjahr. Sie halten Zahlen fest, aber nicht die Lücken in den einzelnen Gruppen."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Beim Appell triffst du einen der wenigen, die deine ersten Tage als Freiwilliger noch selbst erlebt haben."
     },
     {
       "id": "front_1918_befehl",
@@ -4986,7 +5222,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Räumungsbefehl wörtlich weitergegeben."
         },
         {
           "titel": "Zeit dazugeben",
@@ -5004,7 +5241,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast der Gruppe bei der Räumung mehr Zeit eingeräumt."
         }
       ],
       "quelle": {
@@ -5015,7 +5253,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Beim Rückzug bist du dafür verantwortlich, dass der Räumungsbefehl die Gruppe erreicht."
     },
     {
       "id": "heimat_1918_rat",
@@ -5066,7 +5306,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich für den Rat zur Wahl gestellt."
         },
         {
           "titel": "Nach Hause gehen",
@@ -5084,7 +5325,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Wahlversammlung verlassen."
         }
       ],
       "quelle": {
@@ -5095,7 +5337,9 @@
       },
       "monatImJahr": {
         "1918": 11
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "In der Werkhalle suchen die Beschäftigten jemanden, der sie im neuen Rat vertritt."
     },
     {
       "id": "heimat_1918_grippe",
@@ -5145,7 +5389,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist trotz der Krankheit im Haus zur Ausgabe gegangen."
         },
         {
           "titel": "Im Haus bleiben",
@@ -5163,7 +5408,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist bei den Kranken im Haus geblieben."
         }
       ],
       "quelle": {
@@ -5174,7 +5420,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Im Haushalt braucht jemand Pflege. Gleichzeitig verfällt die Gelegenheit, eure Zuteilung abzuholen."
     },
     {
       "id": "lazarett_1918_grippestation",
@@ -5226,7 +5474,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast eine zusätzliche Nacht auf der Grippestation übernommen."
         },
         {
           "titel": "Die Nacht abgeben",
@@ -5243,7 +5492,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Nachtwache abgegeben."
         }
       ],
       "quelle": {
@@ -5254,7 +5504,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Im Lazarett fehlen inzwischen auch Menschen, die nachts bei den Kranken bleiben können."
     },
     {
       "id": "front_1918_offensive",
@@ -5300,7 +5552,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist mit den ersten Männern vorgegangen."
         },
         {
           "titel": "Hinter der Welle bleiben",
@@ -5318,7 +5571,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist hinter der ersten Welle geblieben."
         }
       ],
       "quelle": {
@@ -5329,7 +5583,9 @@
       },
       "monatImJahr": {
         "1918": 3
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Im Frühjahr setzt die Heeresleitung auf einen neuen Vormarsch. Für deine Gruppe beginnt er vor diesem Graben."
     },
     {
       "id": "front_1918_kokarde",
@@ -5375,7 +5631,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast am Bahnhof mit den angekommenen Männern gesprochen."
         },
         {
           "titel": "Zum Wagen weitergehen",
@@ -5393,7 +5650,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist zu deinem Wagen weitergegangen."
         }
       ],
       "quelle": {
@@ -5404,7 +5662,9 @@
       },
       "monatImJahr": {
         "1918": 11
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Auf der Fahrt durch die Etappe begegnest du Soldaten, die ihren Vorgesetzten nicht mehr folgen."
     },
     {
       "id": "front_1918_waffenstillstand",
@@ -5451,7 +5711,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast beim Waffenstillstand das Gewehr abgegeben."
         },
         {
           "titel": "Es behalten",
@@ -5469,7 +5730,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das Gewehr zunächst behalten."
         }
       ],
       "quelle": {
@@ -5481,7 +5743,9 @@
       "monatImJahr": {
         "1918": 11
       },
-      "nurAlsLetzteStation": true
+      "nurAlsLetzteStation": true,
+      "thema": "dienst",
+      "anlass": "Am Morgen des 11. November erreicht euch die Nachricht vom Waffenstillstand. Noch gilt in eurer Stellung der alte Dienstplan."
     },
     {
       "id": "heimat_1918_januarstreik",
@@ -5537,7 +5801,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich dem Januarstreik angeschlossen."
         },
         {
           "titel": "Der eigenen Arbeit nachgehen",
@@ -5560,7 +5825,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist während des Januarstreiks zur Arbeit gegangen."
         }
       ],
       "quelle": {
@@ -5571,7 +5837,9 @@
       },
       "monatImJahr": {
         "1918": 1
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Auf dem Weg zur Arbeit triffst du Menschen, die wegen der Versorgung und des Kriegs ihre Schicht verlassen haben."
     },
     {
       "id": "heimat_1918_grippewelle",
@@ -5616,7 +5884,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor der Apotheke gewartet."
         },
         {
           "titel": "Die Wohnung nicht verlassen",
@@ -5634,7 +5903,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist während der Grippewelle in der Wohnung geblieben."
         }
       ],
       "quelle": {
@@ -5645,7 +5915,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "In deinem Viertel verändert die Grippe selbst einfache Besorgungen. Vor der Apotheke kommen viele Menschen zusammen."
     },
     {
       "id": "heimat_1918_matrosen",
@@ -5691,7 +5963,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich am Tisch der Matrosen eingetragen."
         },
         {
           "titel": "Zusehen und gehen",
@@ -5709,7 +5982,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist vom Tisch der Matrosen weggegangen."
         }
       ],
       "quelle": {
@@ -5720,7 +5994,9 @@
       },
       "monatImJahr": {
         "1918": 11
-      }
+      },
+      "thema": "rat",
+      "anlass": "Die Nachrichten vom Aufstand erreichen euren Bahnhof mit den Matrosen selbst."
     },
     {
       "id": "heimat_1918_bekanntmachung",
@@ -5766,7 +6042,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich nach deinem Geld bei der Sparkasse erkundigt."
         },
         {
           "titel": "Nach Hause gehen",
@@ -5784,7 +6061,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist an der Schlange vor der Sparkasse vorbeigegangen."
         }
       ],
       "quelle": {
@@ -5795,7 +6073,9 @@
       },
       "monatImJahr": {
         "1918": 11
-      }
+      },
+      "thema": "geld",
+      "anlass": "Seit dem Umsturz ist unklar, wessen Bekanntmachungen noch gelten. Das betrifft auch dein Erspartes."
     },
     {
       "id": "etappe_1914_ankunft",
@@ -5841,7 +6121,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast nach einer Verwendung weiter vorn gefragt."
         },
         {
           "titel": "Den Schuppen ansehen",
@@ -5858,7 +6139,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dir die Arbeit im Schuppen angesehen."
         }
       ],
       "quelle": {
@@ -5870,7 +6152,9 @@
       "monatImJahr": {
         "1914": 8
       },
-      "nurAlsErsteStation": true
+      "nurAlsErsteStation": true,
+      "thema": "dienst",
+      "anlass": "Dein Dienst beginnt hinter der Front. Hier hängt das Leben anderer daran, was mit der Bahn ankommt und weitergeschickt wird."
     },
     {
       "id": "etappe_bahnhofsdienst",
@@ -5933,7 +6217,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Abfahrt ohne weiteren Halt gemeldet."
         },
         {
           "titel": "Zuerst Wasser holen",
@@ -5950,7 +6235,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor der Abfahrt Wasser für den Zug geholt."
         }
       ],
       "quelle": {
@@ -5958,7 +6244,9 @@
         "voll": "Militär-Eisenbahn-Ordnung und Kriegs-Etappen-Ordnung vom 12. März 1914 (Bestimmungen über Bahnhofskommandanturen und Militärfahrplan)",
         "art": "akte",
         "einordnung": "Militärfahrpläne und Dienstvorschriften der Bahnhofskommandanturen regeln die strikte Rangfolge von Truppen-, Munitions- und Lazarettzügen. Sie zeigen die Abläufe auf dem Papier, nicht die Menschen, die stundenlang warten mussten."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Dein Dienstplan verlangt eine pünktliche Abfahrt. Eine Bitte aus dem Zug hält dich auf."
     },
     {
       "id": "etappe_verpflegungsausgabe",
@@ -6020,7 +6308,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Laibe nach Ausgabeschein verteilt."
         },
         {
           "titel": "Einen Laib abschreiben",
@@ -6038,7 +6327,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast einen Laib außerhalb der Liste ausgegeben."
         }
       ],
       "quelle": {
@@ -6046,7 +6336,9 @@
         "voll": "Kriegsverpflegungsvorschrift und Kriegs-Etappen-Ordnung vom 12. März 1914 (Etappenmagazine und Verpflegungsnachweise); Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Ausgabelisten von Etappenmagazinen halten Sollmengen und tatsächliche Lieferungen für die Truppenteile fest. Sie dokumentieren Fehlbeträge und Buchführung, nicht aber die stillen Absprachen an der Laderampe."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Heute gibst du im Magazin Brot aus. Was du aufschreibst, muss bei der nächsten Zählung noch stimmen."
     },
     {
       "id": "etappe_verwundetenzug",
@@ -6109,7 +6401,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei den Bahren die vorgegebene Reihenfolge eingehalten."
         },
         {
           "titel": "Bei dem Letzten bleiben",
@@ -6126,7 +6419,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist bei einem der letzten Verwundeten geblieben."
         }
       ],
       "quelle": {
@@ -6134,7 +6428,9 @@
         "voll": "Kriegs-Sanitätsordnung vom 27. Januar 1907 (Verwundetensammelstellen und Krankentransportabteilungen) sowie Sanitätsbericht über das Deutsche Heer 1914/1918, Band I–III",
         "art": "akte",
         "einordnung": "Sanitätsordnung und Sanitätsberichte belegen die Sichtung Verwundeter und die Weiterleitung mit Lazarettzügen durch die Etappe. Sie nennen Transportzahlen und Wege, nicht aber die langen Nächte an der Verladerampe."
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Am Bahnsteig sollst du die Verwundeten vom Zug in die Sammelstelle bringen."
     },
     {
       "id": "etappe_listen",
@@ -6191,7 +6487,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die höhere Mannschaftszahl gemeldet."
         },
         {
           "titel": "Die niedrige Zahl melden",
@@ -6209,7 +6506,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die niedrigere Mannschaftszahl gemeldet."
         }
       ],
       "quelle": {
@@ -6217,7 +6515,9 @@
         "voll": "Kriegs-Etappen-Ordnung vom 12. März 1914 und Kriegsverpflegungsvorschrift (Stärke- und Verpflegungsmeldungen); Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Stärke- und Verpflegungsmeldungen von Etappeneinheiten zeigen die regelmäßig nach oben gemeldeten Kopfzahlen. Wie die Zahlen in der Schreibstube genau erhoben oder angepasst wurden, verraten die Tabellen nicht."
-      }
+      },
+      "thema": "liste",
+      "anlass": "Deine Zahlen aus der Schreibstube werden zur Grundlage der nächsten Meldung. Zwei Angaben passen nicht zusammen."
     },
     {
       "id": "etappe_fronturlauber",
@@ -6274,7 +6574,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist dem Blick des Fronturlaubers begegnet."
         },
         {
           "titel": "Den Bahnsteig verlassen",
@@ -6291,7 +6592,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Bahnsteig verlassen."
         }
       ],
       "quelle": {
@@ -6299,7 +6601,9 @@
         "voll": "Spannungen zwischen Fronttruppe und Etappe; Museum für Kommunikation Berlin, Feldpost-Archiv 1914–1918, sowie Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "erinnerung",
         "einordnung": "Feldpostbriefe und Erinnerungen überliefern die verächtliche Bezeichnung Etappenschwein und das Misstrauen vieler Frontsoldaten gegenüber rückwärtigen Diensten. Sie zeigen den Neid, blenden aber die dort geleistete Arbeit meist aus."
-      }
+      },
+      "thema": "zeugnis",
+      "anlass": "Dein Dienst führt dich zu Männern auf der Heimfahrt. An den Uniformen lässt sich ablesen, wo jeder eingesetzt war."
     },
     {
       "id": "etappe_feldbaeckerei",
@@ -6362,7 +6666,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast in der Feldbäckerei die Stückzahl gehalten."
         },
         {
           "titel": "Weniger und ganze Laibe",
@@ -6380,7 +6685,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast weniger, dafür vollständige Laibe ausgeben lassen."
         }
       ],
       "quelle": {
@@ -6388,7 +6694,9 @@
         "voll": "Kriegsverpflegungsvorschrift und Verordnungen zur Brotstreckung (Kartoffelmehl und Ersatzstoffe 1915–1918); Deutsches Historisches Museum, LeMO, Kriegsalltag",
         "art": "akte",
         "einordnung": "Backvorschriften und Mehlabrechnungen der Feldbäckereikolonnen belegen die zunehmende Streckung des Kommissbrots mit Ersatzmehl. Sie nennen Mischungsverhältnisse und Gewicht, nicht aber, in welchem Zustand das Brot vorn ankam."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Du hilfst heute dort, wo aus dem Mehl im Magazin die Tagesration der Truppen wird."
     },
     {
       "id": "etappe_munitionslager",
@@ -6445,7 +6753,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast beim Verladen auf die Papiere bestanden."
         },
         {
           "titel": "Ohne Papier laden",
@@ -6462,7 +6771,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast eine Ladung ohne die Papiere freigegeben."
         }
       ],
       "quelle": {
@@ -6470,7 +6780,9 @@
         "voll": "Kriegs-Etappen-Ordnung vom 12. März 1914 (Etappen-Munitionsverwaltung) sowie Ausgabebücher der Munitionskolonnen im Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Ausgabebücher von Munitionslagern dokumentieren Anforderungen, Mengen und Lieferfristen für die Kampfabschnitte. Sie zeigen die Bürokratie des Nachschubs, nicht den Konflikt um Vorrang und Dringlichkeit."
-      }
+      },
+      "thema": "liste",
+      "anlass": "Deine Unterschrift im Lager entscheidet darüber, ob eine wartende Kolonne heute weiterfahren kann."
     },
     {
       "id": "etappe_fuhrpark",
@@ -6526,7 +6838,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das erschöpfte Pferd einspannen lassen."
         },
         {
           "titel": "Es ausspannen lassen",
@@ -6544,7 +6857,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast das Pferd aus dem Gespann genommen."
         }
       ],
       "quelle": {
@@ -6552,7 +6866,9 @@
         "voll": "Veterinärbericht über das Deutsche Heer im Weltkriege 1914–1918 sowie Kriegs-Etappen-Ordnung (Pferdedepots und Fuhrparkkolonnen); Deutsches Historisches Museum, LeMO",
         "art": "statistik",
         "einordnung": "Heeresstatistiken belegen den enormen Bedarf an Zugpferden, die Kürzungen der Haferrationen und die hohen Tierverluste im Krieg. Sie zeigen Gesamtzahlen und Mengen, nicht den Zustand des einzelnen Tieres im Stall."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Für die nächste Fahrt musst du im Depot ein Gespann bereitstellen. Eines der Tiere ist erschöpft."
     },
     {
       "id": "etappe_1917_nachschubstockung",
@@ -6597,7 +6913,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Lieferung vor der Ausgabe zählen lassen."
         },
         {
           "titel": "Vor der Aufnahme ausgeben",
@@ -6615,7 +6932,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast schon vor der Bestandsaufnahme ausgegeben."
         }
       ],
       "quelle": {
@@ -6623,7 +6941,9 @@
         "voll": "Berichte der Etappeninspektionen über Transport- und Rohstoffengpässe 1917; Bundesarchiv-Militärarchiv Freiburg, sowie Deutsches Historisches Museum, LeMO, Kriegswirtschaft",
         "art": "akte",
         "einordnung": "Akten der Etappeninspektionen von 1917 dokumentieren schwindende Lagerbestände und verspätete Güterzüge im Eisenbahnnetz. Sie nennen Mengen und Ausfalltage, nicht die Truppen und Lazarette, die darauf warten mussten."
-      }
+      },
+      "thema": "brot",
+      "anlass": "Die Wagen, die von deinem Depot aus die Truppe versorgen, warten auf Nachschub."
     },
     {
       "id": "etappe_zensurstelle",
@@ -6680,7 +7000,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast im Brief die beanstandete Stelle gestrichen."
         },
         {
           "titel": "Die Meldung schreiben",
@@ -6698,7 +7019,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast wegen eines Briefs Meldung gemacht."
         }
       ],
       "quelle": {
@@ -6706,7 +7028,9 @@
         "voll": "Militärische Briefprüfstellen und Postüberwachung im Etappengebiet (ab 1916); Deutsches Historisches Museum, LeMO, Kriegsalltag, sowie Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Stimmungsberichte der Briefprüfstellen halten ausgewählte Briefauszüge und gestrichene Stellen fest. Sie zeigen, was die Zensur als bedenklich einstufte, aber nicht die Haltung der Prüferinnen und Prüfer an den Tischen."
-      }
+      },
+      "thema": "post",
+      "anlass": "Heute liest du dienstlich, was andere ihren Familien anvertrauen. Bei einem Brief reicht ein Strich womöglich nicht aus."
     },
     {
       "id": "etappe_brief_von_daheim",
@@ -6764,7 +7088,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast ein Päckchen nach Hause geschickt."
         },
         {
           "titel": "Es dabei belassen",
@@ -6781,7 +7106,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast kein Päckchen aus dem Quartier geschickt."
         }
       ],
       "quelle": {
@@ -6789,7 +7115,9 @@
         "voll": "Feldpost zwischen Heimat und Etappe 1914–1918; Museum für Kommunikation Berlin, Feldpost-Archiv, sowie Bibliothek für Zeitgeschichte Stuttgart",
         "art": "brief",
         "einordnung": "Briefe aus der Heimat an Angehörige im Etappendienst belegen Bitten um Pakete und die Hoffnung, der Empfänger sei dort in Sicherheit. Sie zeigen die Erwartungen der Familie, nicht die tatsächliche Lage vor Ort."
-      }
+      },
+      "thema": "post",
+      "anlass": "Von deiner Arbeit im Nachschub ist zu Hause vor allem eines angekommen. Deine Familie glaubt, dass du an Vorräte herankommst."
     },
     {
       "id": "etappe_1914_gefangenenlager",
@@ -6835,7 +7163,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Wasser für die Gefangenen holen lassen."
         },
         {
           "titel": "Bei der Zahl bleiben",
@@ -6852,7 +7181,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich bei der Aufnahme auf das Zählen beschränkt."
         }
       ],
       "quelle": {
@@ -6860,7 +7190,9 @@
         "voll": "Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs vom 18. Oktober 1907 (Art. 4–20) sowie Akten über Kriegsgefangenenlager 1914/15; Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Lagerakten und Berichte aus dem Herbst 1914 zeigen, wie rasch die Belegungszahlen die ersten provisorischen Lager überforderten. Sie nennen Zahlen und Baufortschritt, nicht die kalten Wochen vor Fertigstellung der Baracken."
-      }
+      },
+      "thema": "gegner",
+      "anlass": "Der Nachschubdienst am Bahnhof versorgt jetzt auch ein Lager für Gefangene."
     },
     {
       "id": "etappe_gefangenenarbeit",
@@ -6918,7 +7250,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Gefangenen etwas dazugegeben."
         },
         {
           "titel": "Nach Liste verfahren",
@@ -6936,7 +7269,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Gefangenen nach Liste versorgt."
         }
       ],
       "quelle": {
@@ -6944,7 +7278,9 @@
         "voll": "Abkommen betreffend die Gesetze und Gebräuche des Landkriegs, Den Haag 1907, Anlage, Artikel 6",
         "art": "gesetz",
         "einordnung": "Die Ordnung erlaubt es, Kriegsgefangene arbeiten zu lassen, verbietet aber jede Arbeit für die Kriegführung. Was als Arbeit für den Krieg galt, legte in der Etappe der aus, der die Arbeit brauchte."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Du sollst Essen für ein Arbeitskommando ausgeben. Die Zahl der Portionen passt nicht zu der Zahl der Männer."
     },
     {
       "id": "etappe_1916_verschleppt",
@@ -6999,7 +7335,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Liste der Verschleppten um einen Vermerk ergänzt."
         },
         {
           "titel": "Den Bogen so lassen",
@@ -7017,7 +7354,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Bogen über die Verschleppten unverändert abgegeben."
         }
       ],
       "quelle": {
@@ -7030,7 +7368,9 @@
       "monatImJahr": {
         "1916": 11,
         "1917": 4
-      }
+      },
+      "thema": "liste",
+      "anlass": "Auf dem besetzten Marktplatz sollst du festhalten, wen das Militär zur Arbeit zwingt."
     },
     {
       "id": "etappe_requisition",
@@ -7092,7 +7432,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die geforderte Menge vom Hof eingetragen."
         },
         {
           "titel": "Weniger aufschreiben",
@@ -7111,7 +7452,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Hof einen Teil der Vorräte gelassen."
         }
       ],
       "quelle": {
@@ -7119,7 +7461,9 @@
         "voll": "Abkommen betreffend die Gesetze und Gebräuche des Landkriegs, Den Haag 1907, Anlage, Artikel 52 und 53",
         "art": "gesetz",
         "einordnung": "Die Ordnung erlaubt Requisitionen für das Besatzungsheer und verlangt, sie bar zu zahlen oder zu bescheinigen. Was ein solcher Schein nach dem Krieg wert war, steht in keinem Artikel."
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Für den Nachschub musst du Vorräte von einem Hof im besetzten Gebiet anfordern. Davon lebt auch die Familie auf dem Hof."
     },
     {
       "id": "etappe_1918_grippe",
@@ -7164,7 +7508,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Nachtwache im Etappenlazarett übernommen."
         },
         {
           "titel": "In die Unterkunft gehen",
@@ -7181,7 +7526,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dich nach der Schicht in die Unterkunft zurückgezogen."
         }
       ],
       "quelle": {
@@ -7192,7 +7538,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Im Lazarett sind so viele Helfer erkrankt, dass selbst die nächste Nachtschicht offen ist."
     },
     {
       "id": "etappe_1918_raeumung",
@@ -7238,7 +7586,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei der Räumung den Befehl ausgeführt."
         },
         {
           "titel": "Das Tor öffnen",
@@ -7256,7 +7605,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei der Räumung das Magazintor geöffnet."
         }
       ],
       "quelle": {
@@ -7267,7 +7617,9 @@
       },
       "monatImJahr": {
         "1918": 10
-      }
+      },
+      "thema": "teilen",
+      "anlass": "Beim Rückzug sollst du das Magazin räumen. Für die Vorräte, die zurückbleiben, trägst du bis zum Abend die Verantwortung."
     },
     {
       "id": "etappe_innendienst",
@@ -7316,7 +7668,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Woche im Innendienst angenommen."
         },
         {
           "titel": "Draußen bleiben",
@@ -7333,7 +7686,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist beim Dienst draußen geblieben."
         }
       ],
       "quelle": {
@@ -7341,7 +7695,9 @@
         "voll": "Kriegs-Sanitätsordnung vom 27. Januar 1907 (Dienstverteilung im Etappensanitätsdienst) sowie Erinnerungen von Sanitätspersonal 1914–1918; Deutsches Historisches Museum, LeMO",
         "art": "erinnerung",
         "einordnung": "Erinnerungen von Sanitätspersonal schildern den Wechsel zwischen schwerem Bahnhofsdienst und Schonung im Innendienst. Sie zeigen einzelne Entscheidungen von Vorgesetzten, nicht aber eine verbindliche Regel dahinter."
-      }
+      },
+      "thema": "gesundheit",
+      "anlass": "Nach dem Dienst am Verwundetenzug sieht ein Vorgesetzter, wie viel Kraft dich das Tragen kostet."
     },
     {
       "id": "etappe_quartier",
@@ -7400,7 +7756,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die zugeteilte Kammer bezogen."
         },
         {
           "titel": "In der Scheune bleiben",
@@ -7417,7 +7774,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast der Familie die Kammer gelassen."
         }
       ],
       "quelle": {
@@ -7425,7 +7783,9 @@
         "voll": "Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs vom 18. Oktober 1907 (Art. 52) sowie Kriegs-Etappen-Ordnung (Einquartierung im besetzten Gebiet)",
         "art": "akte",
         "einordnung": "Quartierlisten und Beschwerden aus besetzten Orten halten fest, welche Häuser Soldaten oder Helferinnen aufnehmen mussten. Sie belegen die amtliche Zuweisung, nicht den erzwungenen Alltag auf engstem Raum."
-      }
+      },
+      "thema": "ruhe",
+      "anlass": "Nach der Schicht brauchst du einen Schlafplatz. Das Quartieramt teilt dir einen Raum zu, in dem bisher eine Familie gewohnt hat."
     },
     {
       "id": "etappe_abloesung",
@@ -7472,7 +7832,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Posten übergeben und bist gefahren."
         },
         {
           "titel": "Die Woche noch bleiben",
@@ -7489,7 +7850,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist für die Übergabe eine weitere Woche geblieben."
         }
       ],
       "quelle": {
@@ -7497,7 +7859,9 @@
         "voll": "Kriegs-Etappen-Ordnung vom 12. März 1914 sowie Kriegstagebücher der Etappenkommandanturen (Ablösung und Übergabe); Bundesarchiv-Militärarchiv Freiburg",
         "art": "akte",
         "einordnung": "Kriegstagebücher von Etappenstellen verzeichnen Termine für Ablösung, Dienstwechsel und Übergaben. Sie nennen Daten und Stärken, nicht aber die offenen Fälle, die beim Wechsel liegen blieben."
-      }
+      },
+      "thema": "dienst",
+      "anlass": "Nach Wochen des Wartens darfst du deinen Posten übergeben. Dein Nachfolger braucht noch Hilfe."
     },
     {
       "id": "epilog_1919_heimkehr",
@@ -7543,7 +7907,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei deiner Rückkehr vom Krieg erzählt."
         },
         {
           "titel": "Erst einmal nichts sagen",
@@ -7560,7 +7925,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast bei deiner Rückkehr zunächst geschwiegen."
         }
       ],
       "quelle": {
@@ -7569,7 +7935,9 @@
         "art": "erinnerung",
         "einordnung": "Erinnerungen von Heimkehrern schildern die Rückkehr auf vertraute Straßen, die doch fremd geworden waren. Sie zeigen einzelne Ankünfte, nicht die gewaltige Organisation, mit der Millionen Männer in wenigen Wochen zurückkehrten."
       },
-      "nurAlsErsteStation": true
+      "nurAlsErsteStation": true,
+      "thema": "zeugnis",
+      "anlass": "Der Militärdienst endet für dich mit der Heimfahrt. Zu Hause kennen sie die vergangenen Jahre aus einer anderen Perspektive."
     },
     {
       "id": "epilog_1919_rueckkehrer",
@@ -7631,7 +7999,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Heimkehrer den Platz am Tisch geräumt."
         },
         {
           "titel": "Den Tisch behalten",
@@ -7648,7 +8017,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast deinen Arbeitsplatz am Tisch behalten."
         }
       ],
       "quelle": {
@@ -7656,7 +8026,9 @@
         "voll": "Demobilmachungsverordnungen 1918/19 und Frauenarbeit in der Nachkriegszeit; Deutsches Historisches Museum, LeMO, Weimarer Republik",
         "art": "darstellung",
         "einordnung": "Historische Darstellungen und Verordnungen belegen die rasche Verdrängung vieler Frauen aus bezahlter Arbeit zugunsten zurückkehrender Soldaten. Sie nennen Zahlen und Erlasse, nicht die Auseinandersetzungen innerhalb der Familien."
-      }
+      },
+      "thema": "ruhe",
+      "anlass": "Während der Trennung hast du den Alltag zu Hause eingerichtet. Jetzt kommt jemand zurück und sucht seinen alten Platz."
     },
     {
       "id": "epilog_1919_versorgungsamt",
@@ -7714,7 +8086,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Versorgungsamt auch unsichtbare Beschwerden genannt."
         },
         {
           "titel": "Nur das Sichtbare angeben",
@@ -7736,7 +8109,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Amt nur die sichtbaren Beschwerden genannt."
         }
       ],
       "quelle": {
@@ -7744,7 +8118,9 @@
         "voll": "Mannschaftsversorgungsgesetz vom 31. Mai 1906 und Reichsversorgungsgesetz vom 12. Mai 1920, Reichsgesetzblatt; Deutsches Historisches Museum, LeMO, Kriegsfolgen",
         "art": "akte",
         "einordnung": "Rentenbescheide und ärztliche Gutachten der Versorgungsämter legten die Erwerbsminderung Kriegsbeschädigter in Prozentstufen fest. Solche Akten nennen einen Vomhundertsatz, nicht die Schmerzen und Einschränkungen im Alltag."
-      }
+      },
+      "thema": "geld",
+      "anlass": "Um Unterstützung für die Folgen des Krieges zu bekommen, musst du einem Fremden erklären, wie es dir geht."
     },
     {
       "id": "epilog_1919_werktor",
@@ -7792,7 +8168,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast vor dem Meister für die Arbeiterin gesprochen."
         },
         {
           "titel": "Mit ihr die Zeile suchen",
@@ -7809,7 +8186,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast gemeinsam mit der Frau ihre Zeile gesucht."
         }
       ],
       "quelle": {
@@ -7817,7 +8195,9 @@
         "voll": "Verordnung über die Freimachung von Arbeitsstellen während der Zeit der wirtschaftlichen Demobilmachung vom 28. März 1919, Reichsgesetzblatt 1919",
         "art": "gesetz",
         "einordnung": "Die Demobilmachungsverordnungen räumten heimkehrenden Soldaten gesetzlichen Vorrang auf Arbeitsplätze ein und führten zur Kündigung vieler Frauen. Die Texte regeln den Vorrang, sagen aber nichts über die wirtschaftliche Not der Entlassenen."
-      }
+      },
+      "thema": "arbeit",
+      "anlass": "Die Betriebe stellen auf Friedensproduktion um. Vor dem Werktor entscheidet eine Liste darüber, wer wieder Lohn bekommt."
     },
     {
       "id": "epilog_1919_wahl",
@@ -7869,7 +8249,8 @@
             "monat": 1,
             "datum": "19. Januar 1919",
             "text": "Du hast bei der Wahl zur Nationalversammlung deine Stimme abgegeben."
-          }
+          },
+          "erinnerung": "Du hast bei der Wahl zur Nationalversammlung deine Stimme abgegeben."
         },
         {
           "titel": "Nicht hingehen",
@@ -7892,7 +8273,8 @@
             "monat": 1,
             "datum": "19. Januar 1919",
             "text": "Am Wahltag hast du Kohlen geholt. Als die Nachbarin fragte, hast du den Gang zur Wahl nur vorgegeben."
-          }
+          },
+          "erinnerung": "Du hast am Wahltag Kohlen geholt."
         }
       ],
       "quelle": {
@@ -7903,7 +8285,9 @@
       },
       "monatImJahr": {
         "1919": 1
-      }
+      },
+      "thema": "rat",
+      "anlass": "Zum ersten Mal könnt ihr gemeinsam über die Nationalversammlung abstimmen. Im Haushalt wartet zugleich eine dringende Besorgung."
     },
     {
       "id": "epilog_1919_blockade",
@@ -7949,7 +8333,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast weiter auf die amtliche Zuteilung gewartet."
         },
         {
           "titel": "Zum Bauern hinausfahren",
@@ -7967,7 +8352,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist für Lebensmittel zum Bauern gefahren."
         }
       ],
       "quelle": {
@@ -7978,7 +8364,9 @@
       },
       "monatImJahr": {
         "1919": 2
-      }
+      },
+      "thema": "brot",
+      "anlass": "Der Waffenstillstand hat die Blockade noch nicht beendet. Für den nächsten Einkauf brauchst du weiterhin eine Zuteilung."
     },
     {
       "id": "epilog_1919_vertrag",
@@ -8025,7 +8413,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Friedensbedingungen bis zum Ende gelesen."
         },
         {
           "titel": "Weitergehen",
@@ -8041,7 +8430,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du bist am Aushang mit den Friedensbedingungen vorbeigegangen."
         }
       ],
       "quelle": {
@@ -8052,7 +8442,9 @@
       },
       "monatImJahr": {
         "1919": 5
-      }
+      },
+      "thema": "zeugnis",
+      "anlass": "Am Zeitungskasten kannst du nachlesen, welche Friedensbedingungen Deutschland im Mai vorgelegt wurden."
     },
     {
       "id": "epilog_1919_papiere",
@@ -8098,7 +8490,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den fehlenden Nachweis beschafft."
         },
         {
           "titel": "Ohne das Blatt abgeben",
@@ -8115,7 +8508,8 @@
           "merkmale": [],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Unterlagen unvollständig eingereicht."
         }
       ],
       "quelle": {
@@ -8123,7 +8517,9 @@
         "voll": "Entlassungsbestimmungen des Reichsamts für wirtschaftliche Demobilmachung (1918/19): Entlassungsschein, Meldepflicht und Arbeitsnachweis; Deutsches Historisches Museum, LeMO",
         "art": "akte",
         "einordnung": "Entlassungspapiere und kommunale Merkblätter von 1919 zeigen, welche Nachweise für Meldeamt, Bezugskarten und Arbeitsvermittlung vorzulegen waren. Sie nennen die Vorschriften, nicht die langen Wartezeiten auf den Ämtern."
-      }
+      },
+      "thema": "liste",
+      "anlass": "Dein Dienst ist vorbei. Bevor das Amt ihn anerkennt, sollst du belegen, wann und wo er endete."
     },
     {
       "id": "wirtshaus_wahl",
@@ -8182,7 +8578,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast der Behauptung im Wirtshaus widersprochen."
         },
         {
           "titel": "Schweigen",
@@ -8198,7 +8595,8 @@
           ],
           "stimmung": null,
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast die Behauptung im Wirtshaus unkommentiert gelassen."
         }
       ],
       "quelle": {
@@ -8206,7 +8604,9 @@
         "voll": "Untersuchungsausschuss der Verfassunggebenden Deutschen Nationalversammlung, Aussage Paul von Hindenburgs vom 18. November 1919 (Dolchstoßlegende); Deutsches Historisches Museum, LeMO",
         "art": "zeitung",
         "einordnung": "Zeitungen und Reden seit November 1918 sowie Hindenburgs Aussage von 1919 belegen, wie die militärische Führung die Niederlage auf die Heimat abwälzte. Sie zeigen die Urheber der Legende, nicht wie sie am Wirtshaustisch weitergetragen wurde."
-      }
+      },
+      "thema": "zeugnis",
+      "anlass": "Nach dem Krieg hörst du jemanden vor aller Öffentlichkeit erklären, wer an der Niederlage schuld sei. Du hast die Jahre selbst erlebt."
     },
     {
       "id": "front_tornister",
@@ -8264,7 +8664,8 @@
           ],
           "stimmung": "neutral",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Mantel am Straßenrand zurückgelassen."
         },
         {
           "titel": "Alles weitertragen",
@@ -8281,7 +8682,8 @@
           "merkmale": [],
           "stimmung": "erschoepft",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Mantel trotz seines Gewichts behalten."
         }
       ],
       "quelle": {
@@ -8291,7 +8693,9 @@
         "einordnung": "Belegt sind der Inhalt der eisernen Portion und das Verbot, sie ohne Befehl anzubrechen. Was Männer auf dem Vormarsch tatsächlich in den Straßengraben warfen, steht in keiner Vorschrift.",
         "vertiefung": "Auf dem Vormarsch im August 1914 lagen die Straßengräben in Belgien und Nordfrankreich voll mit weggeworfener Ausrüstung. Angebrochen werden durfte die eiserne Portion nur auf ausdrücklichen Befehl. Zur Etappe gehörten Magazine, Bäckereien, Werkstätten und Lazarette. Sie zog mit, wenn die Front sich verschob, und war dabei zugleich Nachschubweg und Baustelle."
       },
-      "kategorie": "alltag"
+      "kategorie": "alltag",
+      "thema": "marsch",
+      "anlass": "Auf dem Marsch kannst du das Tempo der Kolonne nicht bestimmen. Über den Inhalt deines Tornisters kannst du noch entscheiden."
     },
     {
       "id": "alltag_rotstift",
@@ -8355,7 +8759,8 @@
           ],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast Klagen vor dem Abschicken gestrichen."
         },
         {
           "titel": "Ehrlich abschicken",
@@ -8372,7 +8777,8 @@
           "merkmale": [],
           "stimmung": "angst",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Brief mit deinen eigenen Worten abgeschickt."
         }
       ],
       "quelle": {
@@ -8382,7 +8788,9 @@
         "einordnung": "Belegt sind der Umfang des Postverkehrs und die stichprobenweise Prüfung, bis 1916 durch den Vorgesetzten, danach durch eigene Zensurstellen. Welche Zeilen ein einzelner Prüfer strich, ist nur dort überliefert, wo der Bogen erhalten blieb.",
         "vertiefung": "Zwischen 1914 und 1918 waren es schätzungsweise 28,7 Milliarden Briefe und Karten. Bis 1916 prüfte der nächste Vorgesetzte, danach eigens eingerichtete Zensurstellen. Klagen über Essen und Vorgesetzte gingen meist durch und landeten in den Stimmungsberichten. Klagen über Hunger und Anstehen waren nicht verboten, galten aber als schädlich für die Stimmung der Truppe. Behörden und Zeitungen baten deshalb immer wieder darum, aufmunternd an die Front zu schreiben."
       },
-      "kategorie": "alltag"
+      "kategorie": "alltag",
+      "thema": "post",
+      "anlass": "Du willst, dass dein Brief ankommt. Noch kannst du über jede Zeile entscheiden."
     },
     {
       "id": "alltag_acht_striche",
@@ -8446,7 +8854,8 @@
           ],
           "stimmung": "hungrig",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Laib gleichmäßig geteilt."
         },
         {
           "titel": "Mehr für dich schneiden",
@@ -8463,7 +8872,8 @@
           "merkmale": [],
           "stimmung": "einsam",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast für dich ein größeres Stück abgeschnitten."
         }
       ],
       "quelle": {
@@ -8473,7 +8883,9 @@
         "einordnung": "Belegt sind die zugeteilten Mengen und ihr Rückgang bis zum Steckrübenwinter. Wie eine Gruppe oder eine Familie das Zugeteilte untereinander aufteilte, regelte keine Karte.",
         "vertiefung": "Was die Feldküche brachte, wurde im Graben aufgeteilt. Das Heer hatte bei der Zuteilung Vorrang vor der Zivilbevölkerung; Soldaten auf Urlaub waren deshalb oft besser genährt als ihre eigene Familie. Berlin gab am 22. Februar 1915 als erste deutsche Stadt Brotkarten aus, zunächst zwei Kilogramm Brot je Woche und Kopf. Ab dem 1. März 1915 galt die Rationierung im ganzen Reich, und die Mengen wurden bald gekürzt. Tausend Kilokalorien sind weniger als die Hälfte dessen, was ein erwachsener Mensch braucht."
       },
-      "kategorie": "alltag"
+      "kategorie": "alltag",
+      "thema": "teilen",
+      "anlass": "Ein Brot muss für mehrere Menschen reichen. Diesmal bestimmst du, wer welches Stück bekommt."
     },
     {
       "id": "epilog_versorgungsantrag",
@@ -8522,7 +8934,8 @@
           ],
           "stimmung": "hungrig",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast dem Wohlfahrtsamt alle Einkünfte angegeben."
         },
         {
           "titel": "Nebenverdienst weglassen",
@@ -8541,7 +8954,8 @@
           ],
           "stimmung": "angst",
           "folgeEreignis": null,
-          "zufallsAusgaenge": []
+          "zufallsAusgaenge": [],
+          "erinnerung": "Du hast den Nebenverdienst im Antrag ausgelassen."
         }
       ],
       "quelle": {
@@ -8550,7 +8964,9 @@
         "art": "gesetz",
         "einordnung": "Die Verordnung über die Erwerbslosenfürsorge vom November 1918 regelte Unterstützungsansprüche, Sätze und Bedürftigkeitsprüfung. Sie nennt die rechtlichen Bedingungen, nicht aber die strengen Fragen am Schalter der Fürsorgestelle."
       },
-      "kategorie": "alltag"
+      "kategorie": "alltag",
+      "thema": "geld",
+      "anlass": "Für die nächste Unterstützung verlangt das Amt Auskunft über alle Einkünfte deines Haushalts."
     }
   ]
 }

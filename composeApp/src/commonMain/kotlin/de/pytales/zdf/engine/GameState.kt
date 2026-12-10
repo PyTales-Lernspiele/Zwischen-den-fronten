@@ -112,6 +112,7 @@ sealed interface GamePhase {
         val ausgangsText: String,
         val wertaenderungen: Map<WertSchluessel, Int>,
         val neueMerkmale: List<String>,
+        val szenenText: String = ereignis.text.standard,
         val istEinstieg: Boolean = false,
         val istFinale: Boolean = false,
     ) : GamePhase
