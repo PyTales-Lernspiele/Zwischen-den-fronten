@@ -38,6 +38,9 @@ Die beiden Spalten geben die Titel der tatsächlich erreichbaren unterschiedlich
 | Prüfung | Beobachtung |
 | --- | --- |
 | Desktop-JVM und Android-Unit | 75 bzw. 73 bestandene Prüfungen. Darunter sind alle neun Rollen, die Verlegung ins Etappenlazarett sowie der reguläre Offizierseinstieg mit Musterung. |
+| Web, Chromium | Im gebauten Spiel als Marlene Bauer, Haushalt und Heimarbeit, beide Wege mit der Maus bis zur Endphase 1919 gespielt. In der Wasm-Fassung bittet Marlene Rosa um den ersten Besuch. Im JavaScript-Fallback schreibt sie beide Küchen in den Plan. Bei diesem Durchlauf nach Wahl der Straße neu geladen und anschließend den Kohlenhändler ausgewählt. |
+| Desktop-Einstieg | Das gebaute JVM-Spiel unter Linux mit X-Display gestartet. Ein Mausklick öffnete die Figurenwahl mit dem Feld für den Rufnamen. |
+| Android-Einstieg | Debug-APK gebaut. Im Manifest als Start-Activity `de.pytales.zdf.MainActivity` geprüft. Im Paket sind alle neun Rollendateien und die 18 neuen Bilder enthalten. Auf einem Android-Gerät wurde die App nicht gestartet. |
 | Rufname und Spielstand | „Jona“ erscheint beim Kennenlernen. Ein Kaltstart mit dem gespeicherten Stand erhält die Figur, Entscheidungen, geöffnete Szene und Einstellung für reduzierte Animationen. Bei „Lîse-Marie“ bleiben Sonderzeichen und Bindestrich erhalten. |
 | Versorgung im Haushalt | Beide Wege und beide Kontakte kombiniert. Nach Wahl des Weges neu geladen. Jede der vier Kombinationen führte zu ihrem eigenen Ergebnis. |
 | Erreichbarkeit | Für jede Kombination aus Herkunft, Geschlecht, Alter und angebotener Erwerbslage über die direkte Heimatwahl mindestens einen Weg bis 1919 gefunden. Bei 12.000 Durchläufen beider Modi kamen alle vorgesehenen persönlichen Enden der direkt gestarteten Rollen vor. |
