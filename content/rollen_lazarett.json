@@ -1,0 +1,175 @@
+{
+  "id": "lazarett",
+  "person": "Anton und seine Schwester Ida",
+  "frage": "Wer schreibt Ida, wenn Anton den Stift nicht halten kann?",
+  "ort": "Das Bett am Fenster und die grüne Postmappe",
+  "jahre": [
+    {
+      "titel": "Die linke Hand",
+      "text": "Am ersten Morgen im Lazarett liegt am Fenster ein Mann mit verbundenem rechten Arm. Mit der Linken hat er ein großes I auf eine Postkarte gemalt. Mehr passt kaum noch daneben. Anton heißt er, das I ist für seine Schwester Ida. »{name}, kannst du ihr schreiben, bis ich den Stift wieder halten kann? Sie soll hören, wenn ich verlegt werde.« Du sagst es ihm zu. Am Ende des Saals wartet schon jemand auf dich.",
+      "a": [
+        "Antons Satz nach Diktat schreiben",
+        "Du holst frisches Papier. Anton diktiert langsam, du liest jedes Wort zurück. Unter seinen Gruß schreibt er mit der Linken das große A.",
+        "Ida erkennt Antons großes A. In ihrer Antwort fragt sie ihren Bruder nach dem Garten zu Hause, genau wie früher."
+      ],
+      "b": [
+        "Eine Karte mit Rückadresse schicken",
+        "Du schiebst ihm eine Karte unter die linke Hand. Er macht sein A. Du setzt deinen Namen und die Anschrift des Lazaretts darunter. Ida soll gleich wissen, wohin sie antworten kann.",
+        "Ida hat deine Rückadresse aufgehoben. Ihre nächste Karte richtet sie an dich. Auf diese Weise hängt der Kontakt jetzt auch an deiner Post."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "ort": "Lazarett, am Fensterbett"
+    },
+    {
+      "titel": "Bett vier ist leer",
+      "text": "Beim Wäschewechsel findest du eine Postkarte unter der Matratze. Anton ist in ein anderes Lazarett gebracht worden. Idas Karte war unterwegs, während sein Bett schon neu bezogen wurde. Auf der Rückseite steht eine Frage an ihn. Die Schwester am Schreibtisch kann eine Nachsendung versuchen. Ob Anton schon angekommen ist, weiß sie noch nicht.",
+      "a": [
+        "Idas Karte nachsenden",
+        "Die Schwester steckt die ganze Karte in einen Umschlag. Du schreibst Ida auf einem eigenen Blatt, welchen Weg die Karte jetzt nimmt.",
+        "An Antons altes Bett kommt noch immer Post. Die Schwester prüft seit deiner Nachsendung bei jedem neuen Umschlag erst den Empfänger."
+      ],
+      "b": [
+        "Erst um Antons Anschrift bitten",
+        "Du legst die Karte in die grüne Mappe und fragst bei der anderen Station nach. Ida bekommt sofort Nachricht, dass ihre Karte bei dir liegt.",
+        "Ein breiter Abdruck vom Verschluss läuft quer über Idas Karte. So lange lag sie in der grünen Mappe, bis Antons neue Station schrieb."
+      ],
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": 1
+      }
+    },
+    {
+      "titel": "Zwei Karten, zwei Daten",
+      "text": "Mit der Morgenpost bekommst du zwei Karten, die beide Ida an dich adressiert hat. Anton ist inzwischen in einer Werkstatt untergebracht und kann wieder einige Zeilen selbst schreiben. Du hast gestern noch geglaubt, Ida warte jeden Abend auf Post vom Bruder. Erst beim Umdrehen der Karten bemerkst du die verschiedenen Daten. Welche Nachricht braucht Anton jetzt von dir?",
+      "a": [
+        "Die jüngere Nachricht weiterleiten",
+        "Du steckst die neuere Karte in einen Umschlag. Anton schreibt direkt an die Adresse darauf. Die erste Karte legst du für Ida zurück.",
+        "Anton antwortet seitdem direkt an Idas neue Anschrift. In deiner Mappe ist nur noch Platz für Post, die wirklich hängen bleibt."
+      ],
+      "b": [
+        "Beide Karten mit den Daten senden",
+        "Du legst die Karten nebeneinander und schreibst die Ankunftstage auf einen Umschlag. Anton sieht nun, wie lange Ida selbst ohne Nachricht geblieben war.",
+        "Anton hat Ida beide Ankunftstage genannt. Sie schreibt jetzt jedes Datum groß genug, dass er es mit der linken Hand abschreiben kann."
+      ],
+      "uebung": {
+        "art": "post",
+        "titel": "Idas Karten wenden · erfundene Figurenpost",
+        "felder": [
+          [
+            "Geschrieben am 3. Juni",
+            "An {name}. Im Hinterhaus hat es seit Wochen kein Wort von Anton gegeben. Könntest du ihn bitten, dorthin zu schreiben? Deine Ida."
+          ],
+          [
+            "Geschrieben am 17. Juni",
+            "An {name}. Ich wohne ab Sonntag bei meiner Schwester in der Gartenstraße. Die Leute im Hinterhaus ziehen fort. Jeder Brief dorthin käme an eine leere Tür. Ida."
+          ]
+        ]
+      },
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Auf der allerersten Karte hast du Anton seinen Satz noch einmal vorgelesen. Heute kannst du ihn erst fragen, wenn dein eigener Brief angekommen ist.",
+        "b": "Als du Ida deine Rückadresse gabst, hast du den Weg abgekürzt. Nun kommen auch die Karten über dich, die Anton selbst lesen könnte."
+      },
+      "vertiefung": {
+        "titel": "Das Fach mit den Bändern",
+        "text": "Nach dem Versand musst du den Ablagetisch für die Nacht freimachen. An der grünen Mappe hängt ein gerissenes Band. Die Nachtwache fragt, was sie mit neuer Post für ein leeres Bett tun soll, falls du dienstfrei hast.",
+        "a": [
+          "Mit der Nachtwache das Fach kennzeichnen",
+          "Ihr bindet das Band an ein Fach für ungeklärte Anschriften. Der erste Umschlag bleibt dort bis zum Morgen verschlossen.",
+          "Das gerissene grüne Band hängt jetzt an einem Fach, nach dem jede Wache sehen kann."
+        ],
+        "b": [
+          "Eine persönliche Übergabe einüben",
+          "Ihr verabredet, solche Umschläge beim Schichtwechsel einzeln zu übergeben. So bleibt weniger liegen. Beide Schichten brauchen dafür länger.",
+          "Wer abends deine Schicht ablöst, fragt jetzt nach Post für die leeren Betten."
+        ]
+      },
+      "ort": "Am Ablagetisch der Station"
+    },
+    {
+      "titel": "Wer darf das wissen?",
+      "text": "Anton kann mittlerweile langsam schreiben. Er bittet dich um Hilfe bei einem längeren Brief. Neben seiner Unterschrift steht ein Satz, den er durchgestrichen hat. Es geht darum, wie schwer ihm das Arbeiten fällt. Ida hat dich gerade danach gefragt. Der Mann, der jetzt am Fenster liegt, spitzt die Ohren. Du schließt die grüne Mappe.",
+      "a": [
+        "Anton um einen eigenen Satz bitten",
+        "Du schickst ein kleines Blatt Papier. Du fragst Anton, was Ida erfahren darf. Bis sein Satz kommt, wartet sie auf Antwort.",
+        "Ida hat lange auf Antons knappe Zeile gewartet. Sie fragt ihn seither selbst, ob er über seine Arbeit sprechen will."
+      ],
+      "b": [
+        "Ida die Grenze erklären",
+        "Du schreibst nur, dass Anton an einem eigenen Brief sitzt. Ida weiß jetzt, warum du über seine Hand schweigst. Über die Genesung erfährt sie nichts Neues.",
+        "Ida hat deinen kurzen Bescheid aufgehoben. Als sie wieder nach Antons Hand fragen will, richtet sie die Frage an ihn."
+      ],
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Die vielen Rückadressen",
+          "text": "Ida hat deine erste Rückadresse aufgehoben. Heute hat sie die Adresse an die Frau eines anderen Verwundeten weitergegeben. Der Patient ist von deiner Station schon fort. Im Schreibzimmer liest du den Brief der Frau. Sie bittet dich um Nachricht über seine Gesundheit. Über Antons Hand konntest du ihn selbst fragen. Diesen Mann hast du kaum gesprochen. Beim Lesen merkst du, was deine Unterschrift unter der ersten Karte inzwischen für Fremde bedeutet.",
+          "a": [
+            "Den Brief an die nächste Station senden",
+            "Du legst das Blatt zurück in den Umschlag und klärst mit der Station, wohin er nachgesandt werden kann. Die Frau muss auf eine Antwort ihres Mannes warten.",
+            "Der Umschlag mit deiner alten Rückadresse ist an die nächste Station weitergegangen. Sonst hast du für diesen Mann kein Wort in den Mund genommen."
+          ],
+          "b": [
+            "Der Frau unter eigenem Namen antworten",
+            "Du schreibst, dass du vom Befinden ihres Mannes nichts weißt. Du nennst das Schreibzimmer für eine Nachfrage nach seinem Aufenthaltsort. Über seine Gesundheit schweigst du.",
+            "Die Frau richtet ihre nächste Nachfrage an das Schreibzimmer. Auf ihrem Umschlag steht noch ein Dank an dich."
+          ],
+          "ort": "Im Schreibzimmer hinter der Station",
+          "wirkungA": {
+            "belastung": 1
+          },
+          "wirkungB": {
+            "rueckhalt": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Ein Platz in der Mappe",
+      "text": "Auf der Station fehlt eine Pflegerin mit Fieber. Zwischen zwei Gängen kommt ein Päckchen von Anton. Es enthält Postkarten mit großen Linien, die er in der Werkstatt gezogen hat. Sie sollen Leuten mit unsicherer Hand das Schreiben erleichtern. Die letzte Karte steckt er dir zu. »Für das Bett am Fenster«, steht darauf. Dort wartet heute ein anderer Mensch auf deine Hilfe.",
+      "a": [
+        "Die Karte einem Patienten geben",
+        "Am Fenster hältst du die Karte fest. Der Mann setzt selbst den ersten Gruß darauf. Anton bekommt von dir nur eine Nachricht über die Karte, keinen fremden Namen.",
+        "Anton hat sich den Tag gemerkt, an dem die erste linierte Karte dein Fensterbett verließ."
+      ],
+      "b": [
+        "Weitere Karten mit der Station ziehen",
+        "Du bittest die Wache, etwas Karton beiseitezulegen. Ihr zieht nach Antons Muster neue Linien. Die erste Antwort verzögert sich um eine Schicht.",
+        "In der Schublade liegen jetzt mehrere linierte Karten. Auf einer Ecke steht klein, wer euch das Muster geschickt hat."
+      ],
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": 1
+      }
+    },
+    {
+      "titel": "Ohne die dritte Handschrift",
+      "text": "Nach dem Krieg wird Material aus dem Lazarett sortiert. Zwischen den Seiten der grünen Mappe kommt dir ein loser Bogen entgegen. Auf einer Seite schreibt Anton, auf der anderen Ida. Ida hat oben »Für {name}« geschrieben. Beide fragen nach dir. Antons große Buchstaben laufen am Rand schon wieder ein wenig nach oben. Darunter steht Platz für genau eine Antwort von dir.",
+      "a": [
+        "Mit dem eigenen Namen antworten",
+        "Du schreibst beiden als {name}. Anton braucht deine Hand zum Schreiben nicht länger. Jetzt hält das Papier einen Gruß von dir selbst fest. Die grüne Mappe kannst du schließen.",
+        "Anton und Ida bekamen deinen eigenen Gruß."
+      ],
+      "b": [
+        "Die Mappe an Ida schicken",
+        "Du fragst Anton und Ida, ob sie ihre alten Karten wiederhaben wollen. Beide sagen ja. Du streichst deinen Namen von der Mappe und trägst das Päckchen zur Post. Nun gehört ihr Briefwechsel wieder ihnen.",
+        "Ida bewahrte die grüne Mappe auf."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Das große A von Antons erstem Diktat könntest du unter Hunderten erkennen.",
+        "b": "Ida hat die Rückadresse von deiner ersten Karte ausgeschnitten und auf die Innenseite ihres Briefkastens geklebt."
+      },
+      "ort": "Am Tisch mit der grünen Mappe"
+    }
+  ]
+}

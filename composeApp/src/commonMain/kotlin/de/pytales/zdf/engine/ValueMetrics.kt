@@ -1,5 +1,6 @@
 package de.pytales.zdf.engine
 
+import kotlinx.serialization.Serializable
 import de.pytales.zdf.model.Geschlecht
 import de.pytales.zdf.model.HartesEndeId
 import de.pytales.zdf.model.Konfiguration
@@ -10,6 +11,7 @@ import kotlin.math.abs
 /**
  * Aufbereiteter Anzeigestatus eines der 4 Befindenswerte für Kopfleiste, Bilanz & Tests.
  */
+@Serializable
 data class WertStatus(
     val schluessel: WertSchluessel,
     val bezeichnung: String,

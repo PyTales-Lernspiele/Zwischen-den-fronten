@@ -1,0 +1,176 @@
+{
+  "id": "front",
+  "person": "Lene, deine Schwester",
+  "frage": "Woran soll Lene erkennen, wie es dir geht?",
+  "ort": "Lenes Küchentisch",
+  "jahre": [
+    {
+      "titel": "Der rote Faden",
+      "text": "Am Morgen deiner Abfahrt lehnt deine Schwester Lene am Küchentisch. Vom Stopfen hat sie noch einen roten Wollfaden am Ärmel. Sie zupft ihn ab und bindet ihn um einen Stapel leerer Karten. »{name}, alle sagen mir, du wirst schon schreiben. Woran soll ich merken, wie es dir geht?« Du versprichst ihr, aus dem Feld so zu schreiben, dass sie sich auf deine Worte verlassen kann. Eine Karte zieht sie heraus. »Zeig mal.«",
+      "a": [
+        "Mit dem Datum anfangen",
+        "Du schreibst das Datum über den ersten Satz. »So ging es mir an diesem Tag, Lene.« Sie fährt mit dem Nagel unter der Zahl entlang.",
+        "In Lenes Küche liegt ein Umschlag für jeden Monat. Deine Schwester sortiert deine Karten nach den Tagen, an denen du sie geschrieben hast."
+      ],
+      "b": [
+        "Einen Augenblick erzählen",
+        "»Heute klebt mir dein roter Faden am Knopf.« Lene lacht. Einen solchen Satz, sagt sie, könnte kein anderer ihr schicken.",
+        "Lene liest deiner Mutter die kleinen Dinge aus deinen Karten vor. Die Mutter kennt inzwischen sogar die Delle in deinem Becher."
+      ],
+      "ort": "Küchentisch vor der Abfahrt"
+    },
+    {
+      "titel": "Zwei Zeilen nach Hause",
+      "text": "Heute bekommst du in der Unterkunft Papier. Am 6. Februar sitzt du auf deinem Mantel und legst eine Karte auf den Deckel einer Kiste. Du hast die ganze Nacht kaum geschlafen. Lene will wissen, was sie eurer Mutter vorlesen darf. Bis zum Einsammeln der Post bleibt Platz für zwei Zeilen.",
+      "a": [
+        "Lene vom Wachliegen erzählen",
+        "»Liebe Lene, nachts zähle ich, wie viele neben mir noch wach sind. Mit dir würde ich gern einfach schweigen. {name}.« Du steckst die Karte zu den anderen.",
+        "Lene hat die Karte vom 6. Februar unter ihrem Kopfkissen aufgehoben. Den Satz vom Wachliegen hat sie der Mutter lange verschwiegen."
+      ],
+      "b": [
+        "Vom geteilten Apfel schreiben",
+        "»Liebe Lene, heut hat mir einer einen halben Apfel gegeben. Selbst den Stiel haben wir sauber abgenagt. Lies das Mutter vor. {name}.« Für die Nacht ist kein Platz mehr.",
+        "Deine Mutter bittet Lene immer wieder um die Karte vom 6. Februar. Beim halben Apfel lächelt sie jedes Mal an derselben Stelle."
+      ],
+      "ort": "Unterkunft an der Front"
+    },
+    {
+      "titel": "Die Antwort kommt als zweite",
+      "text": "Im Ruhequartier wandert der Postsack von Hand zu Hand. Heute liegen gleich zwei Umschläge von Lene darin. Auf dem einen klebt über der Anschrift ein zweiter Zettel. Lene hat nach Wochen ohne Nachricht geglaubt, du wolltest ihr nicht mehr schreiben. Erst aus ihren beiden Briefen zusammen kannst du lesen, was zu Hause passiert ist.",
+      "uebung": {
+        "art": "post",
+        "titel": "Öffne Lenes Briefe und vergleiche die Daten",
+        "felder": [
+          [
+            "Umschlag mit zweiter Anschrift",
+            "Spielbrief · 3. Januar 1916. »{name}, Mutter ist fürs Erste bei Tante Ida. Schreibst du an unseren Küchentisch, muss der Brief nun erst zu mir und dann zu ihr. Ich hätte dir das früher sagen sollen. Lene.«"
+          ],
+          [
+            "Umschlag mit rotem Strich",
+            "Spielbrief · 21. Januar 1916. »{name}, nun ist deine Dezemberkarte da. Mutter hat den ganzen Nachmittag mit ihr auf dem Schoß gesessen. Als ich dir vor drei Wochen Vorwürfe machte, war sie längst von dir unterwegs. Lene.«"
+          ]
+        ]
+      },
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Das Datum, auf das du am ersten Morgen bestanden hast, steht auch auf deiner Dezemberkarte. Lene weiß jetzt, wann du sie geschrieben hast. Wann Mutter sie lesen konnte, ist eine andere Frage.",
+        "b": "An der Bemerkung über deinen Becher erkannte Lene deine Hand sofort wieder. Ob du beim Schreiben schon wusstest, dass Mutter ausgezogen war, konnte sie daraus kaum lesen."
+      },
+      "a": [
+        "Eine eigene Karte an Mutter",
+        "Du bittest Tante Ida auf der Anschrift, die Karte der Mutter zu geben. Lene bekommt wieder Worte, die nur für ihre eigenen Augen bestimmt sind.",
+        "Seit du an zwei Anschriften schreibst, muss Lene seltener Botin sein. Sie fragt inzwischen für sich selbst."
+      ],
+      "b": [
+        "Lene nach beiden Haushalten fragen",
+        "Du schreibst, was du erst heute erfahren hast, und steckst ein dünnes Blatt für Mutter bei. Lene kann den Brief bei ihrem nächsten Besuch mitnehmen.",
+        "Lene hat das Blatt für Mutter selbst zu Tante Ida getragen. Ihr langer Rückweg fehlt auf jeder deiner Karten."
+      ],
+      "ort": "Postausgabe im Ruhequartier",
+      "vertiefung": {
+        "ort": "Schreibplatz im Ruhequartier",
+        "titel": "Die falsche Hausnummer",
+        "text": "Bevor die Post abgeholt wird, liest du Lenes Brief noch einmal. Unter der Anschrift von Tante Ida hat sie eine Ziffer ausgebessert. Ist es eine Drei oder eine Acht? Willi flickt neben dir eine Tasche. Einmal hat er in derselben Straße Pakete ausgetragen.",
+        "a": [
+          "Willi um einen Blick bitten",
+          "Du deckst den Brief mit der Hand ab und lässt nur die Hausnummer frei. »Drei«, sagt Willi. »Bei Nummer acht liegt ein Hof ohne Wohnungen.« Du fährst die Ziffer noch einmal sauber nach.",
+          "In späteren Briefen an Tante Ida schreibst du die Drei so sauber, wie Willi es dir gezeigt hat."
+        ],
+        "b": [
+          "Lene um eine saubere Anschrift bitten",
+          "An den Rand deines Briefes an Lene setzt du eine Frage. Sie soll dir Idas Anschrift ein zweites Mal schreiben. Bis ihre Antwort kommt, bleibt deine Abschrift mit dem Fragezeichen im Gepäck.",
+          "Auf dem Heftdeckel steht Idas Anschrift inzwischen in Lenes großen, unmissverständlichen Buchstaben."
+        ]
+      },
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Etwas, das hierbleibt",
+      "text": "Lenes Handschrift wird zum Rand hin klein. »Ich habe auch manchmal Angst, {name}. Wenn ich Mutter von dir vorlese, soll meine Stimme immer gleich klingen.« Neben dir sitzt Willi, der seinen eigenen Brief gerade wieder eingesteckt hat. Er fragt, ob daheim jemand versteht, warum ihr manchmal tagelang kein Wort aufs Papier bringt.",
+      "a": [
+        "Willi Lenes Frage vorlesen",
+        "Du liest ihm nur die Frage vor. »Weil es nicht jedes Mal etwas Neues gibt«, meint er. Du schickst Lene seinen Satz und sagst ihr, von wem er ist.",
+        "Willi ist inzwischen bei einer anderen Einheit. Lene fragt immer noch nach dem Mann, der ihr einmal mit einem einzigen Satz geantwortet hat."
+      ],
+      "b": [
+        "Lene unter vier Augen antworten",
+        "»Meine Hand tut immer noch so, als könnte sie morgen schreiben. Deine Stimme darf beim Lesen auch einmal zittern.« Du faltest das Blatt selbst und erzählst Willi nur, dass du fertig bist.",
+        "Willi ist inzwischen bei einer anderen Einheit. Sein Platz neben dir ist frei. Lenes letzte Nachricht beginnt mit den Worten »Das kannst nur du lesen.«"
+      ],
+      "ort": "Unterstand an der Front",
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": -1
+      },
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Die Delle im Becher",
+          "ort": "Werkbank im Ruhequartier",
+          "text": "Als du trinken willst, wird dein Ärmel nass. An der Delle, die Lene aus deinen Karten kennt, läuft Wasser aus dem Blechbecher. Karl sitzt im Hof über einem Kochtopf mit losem Henkel. Im Frieden war er Klempner. Er kann die Delle glätten und die Stelle flicken. Oder er gibt dir für den Dienst einen anderen Becher. »Wer merkt schon den Unterschied, {name}?« Dir fällt gleich eine ein.",
+          "a": [
+            "Karl beim Flicken helfen",
+            "Du hältst den Becher. Karl arbeitet so lange, bis kein Tropfen mehr heraustritt. Über die alte Delle läuft jetzt eine silbrige Naht. Den nächsten Brief an Lene fängst du mit dieser Naht an.",
+            "Karl hat nach seiner Versetzung eine fast gerade Naht an deinem Becher hinterlassen. Lene erkennt seine Arbeit schon an dem kleinen Strich, den du für sie auf die Karten setzt."
+          ],
+          "b": [
+            "Den alten Becher für Lene einpacken",
+            "Mit Karls Ersatzbecher kannst du wieder trinken. Den verbeulten schickst du nach Hause. »Du kennst ihn ja schon«, schreibst du auf den Zettel unter dem Henkel.",
+            "Bei Lene auf dem Tisch steht nun dein verbeulter Becher voller Bleistifte. Karl ist inzwischen versetzt. Beim Schreiben greift deine Schwester noch jeden Tag nach eurer Geschichte."
+          ],
+          "wirkungA": {
+            "rueckhalt": 1
+          },
+          "wirkungB": {
+            "belastung": -1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Die Nachricht von der Heimkehr",
+      "text": "Als die Waffen im November schweigen, hebst du eine Karte für Lene auf. Andere reden schon vom ersten Essen daheim. Du hast noch keinen Tag erfahren, an dem du selbst aufbrechen kannst. Unter Lenes letzter Frage steht eine dünne Bleistiftlinie. »Soll ich Mutter holen, wenn du kommst?«",
+      "a": [
+        "Das Wiedersehen offenlassen",
+        "»Hol sie erst, wenn ich bei dir anklopfe.« Du schreibst die Worte zweimal, damit Lene sie gut vorlesen kann.",
+        "Mutter musste bei der Heimkehr nicht am Fenster warten. Als du schließlich angeklopft hast, war Lene allein in der Küche."
+      ],
+      "b": [
+        "Um ein gemeinsames Essen bitten",
+        "»Hebt mir beim nächsten gemeinsamen Essen einen Stuhl auf. Den Tag kann ich euch noch nicht nennen.« Du reibst eine Falte aus der Karte, ehe du sie abgibst.",
+        "Lene hat mehr als einmal einen leeren Stuhl an den Tisch gerückt. Als du schließlich kamst, wusstest du sofort, wo du sitzen solltest."
+      ],
+      "ort": "Quartier nach dem Waffenstillstand",
+      "wirkungA": {
+        "belastung": -1
+      }
+    },
+    {
+      "titel": "Was zwischen den Karten stand",
+      "text": "Wieder an Lenes Küchentisch. Der rote Faden schneidet in ein dickes Bündel. Lene legt dir die Karte vom 6. Februar 1915 hin. »Damals dachte ich, ich weiß jetzt, wie es dir geht. War das so, {name}?« Diesmal kann sie dir ins Gesicht sehen, während du antwortest.",
+      "rueckgriff": {
+        "jahr": 1915,
+        "a": "Du erkennst den Satz vom Wachliegen. Lene hat den Knick am Rand mit einem Papierstreifen geflickt. »Das war die Karte, die ich ganz für mich hatte.«",
+        "b": "Vom vielen Vorlesen glänzt die Stelle mit dem halben Apfel. »Den Geschmack hab ich mir vorstellen können«, sagt Lene. »Den Rest musste ich mir denken.«"
+      },
+      "a": [
+        "Die Rückseite beschreiben",
+        "Du drehst die Karte um. Lene schreibt auf, was bei ihr geschah, als sie sie las. Jetzt stehen zwei Tage auf demselben Stück Papier. »So«, sagt sie, »jetzt weißt du endlich auch, wie es mir ging.«",
+        "Lene hat ihre Antwort direkt auf deiner Karte bewahrt."
+      ],
+      "b": [
+        "Den Faden lösen und erzählen",
+        "Du ziehst den Faden ab. Eine Weile liegen die Karten durcheinander, während ihr redet. »Daran hab ich dich erkannt«, sagt Lene schließlich. »Du hast mir zugetraut, auch das Unfertige zu hören.« Das Bündel bleibt heute offen.",
+        "Auf Lenes Küchentisch blieb das Briefbündel offen."
+      ],
+      "ort": "Lenes Küche"
+    }
+  ]
+}

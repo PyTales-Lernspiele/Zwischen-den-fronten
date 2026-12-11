@@ -53,45 +53,27 @@ class EventDrawingAndChainsTest {
     }
 
     @Test
-    fun entscheidungsKetteWirdVorgemerktUndImZieljahrPriorisiertGezogen() {
+    fun langerVerlaufTraegtDenEntschlussAnDerHausnummerInsNaechsteJahr() {
         val engine = GameEngine(content, KotlinRandomSource(Random(21)))
         var s = engine.herkunftWahlOeffnen(engine.neuesSpiel(SpielModus.LANG, direktwahlAktiv = true))
         s = engine.waehlePerson(s, "arbeiterschaft", Geschlecht.MAENNLICH, 18, direktwahlPfad = Pfad.FRONT)
-
-        // 1915: front_kamerad Option 0 merkt front_nachfrage mit abJahr = 1 (also ab 1916) vor
-        val kamerad = content.ereignisById.getValue("front_kamerad")
-        s = s.copy(
-            jahr = 1915,
-            ziehungenImKapitel = 0,
-            phase = GamePhase.EreignisAnzeige(kamerad, kamerad.text.standard),
-        )
-        s = engine.waehleOption(s, 0)
-        assertTrue(s.hatMerkmal("kamerad_gedeckt"))
-        assertEquals(1, s.vorgemerkteKetten.size)
-        assertEquals("front_nachfrage", s.vorgemerkteKetten.first().ereignisId)
-        assertEquals(1916, s.vorgemerkteKetten.first().abJahr)
-
-        // Im Jahr 1915 ist front_nachfrage noch NICHT fällig
+        val kapitel = content.kapitelByJahr.getValue(1916)
+        s = engine.starteKapitel(s.copy(jahr = 1916, phase = GamePhase.KapitelStart(kapitel)))
+        val erste = assertIs<GamePhase.EreignisAnzeige>(s.phase)
+        assertEquals("rolle_front_1916", erste.ereignis.id)
+        s = engine.waehleOption(engine.bearbeiteUebung(s, 1), 1)
         s = engine.weiterNachAusgang(s)
-        val zweites1915 = assertIs<GamePhase.EreignisAnzeige>(s.phase)
-        assertTrue(zweites1915.ereignis.id != "front_nachfrage")
-        assertEquals(1, s.vorgemerkteKetten.size)
-
-        // Wechsel nach 1916 -> erste Ziehung muss zwingend die fällige Kette `front_nachfrage` sein!
-        val kap1915 = content.kapitelByJahr.getValue(1915)
-        s = s.copy(
-            phase = GamePhase.KapitelAbschluss(kap1915, kap1915.bogen.getValue(Pfad.FRONT))
-        )
+        val brief = assertIs<GamePhase.EreignisAnzeige>(s.phase)
+        assertEquals("rolle_front_1916_vertiefung", brief.ereignis.id)
+        s = engine.waehleOption(engine.bearbeiteUebung(s, 0), 0)
+        s = engine.weiterNachAusgang(s)
         s = engine.naechstesKapitelStarten(s)
-        assertEquals(1916, s.jahr)
         s = engine.starteKapitel(s)
-        val gezogen1916 = assertIs<GamePhase.EreignisAnzeige>(s.phase)
-        assertEquals("front_nachfrage", gezogen1916.ereignis.id)
-        assertTrue(gezogen1916.aufgeloesterText.contains(kamerad.optionen[0].erinnerung))
-        assertFalse(gezogen1916.aufgeloesterText.contains(kamerad.optionen[1].erinnerung))
-        val danach = engine.waehleOption(s, 1)
-        assertEquals(gezogen1916.aufgeloesterText, assertIs<GamePhase.EreignisAusgang>(danach.phase).szenenText)
-        assertTrue(s.vorgemerkteKetten.isEmpty())
+        val danach = assertIs<GamePhase.EreignisAnzeige>(s.phase)
+        assertEquals("rolle_front_1917", danach.ereignis.id)
+        assertTrue(erste.ereignis.optionen[1].erinnerung in danach.aufgeloesterText)
+        assertTrue(brief.ereignis.optionen[0].erinnerung in danach.aufgeloesterText)
+        assertFalse(brief.ereignis.optionen[1].erinnerung in danach.aufgeloesterText)
     }
 
     @Test
@@ -136,37 +118,30 @@ class EventDrawingAndChainsTest {
     }
 
     @Test
-    fun epilog1919EndetMitWirtshausWahlUndFuehrtInDenLebenslauf() {
+    fun epilog1919WahrtDieGespielteEtappenEntscheidungImLebenslauf() {
         val engine = GameEngine(content, KotlinRandomSource(Random(42)))
         var s = engine.herkunftWahlOeffnen(engine.neuesSpiel(SpielModus.KURZ, direktwahlAktiv = true))
         s = engine.waehlePerson(s, "buergertum", Geschlecht.MAENNLICH, 35, direktwahlPfad = Pfad.ETAPPE)
-
-        val kap1919 = content.kapitelByJahr.getValue(1919)
-        s = s.copy(
-            jahr = 1919,
-            ziehungenImKapitel = 0,
-            phase = GamePhase.KapitelStart(kap1919),
-        )
-        // Kurz-Modus 1919 hat 1 Ziehung vor dem Finale
+        repeat(5) {
+            assertIs<GamePhase.KapitelStart>(s.phase)
+            s = engine.starteKapitel(s)
+            s = engine.waehleOption(engine.bearbeiteUebung(s, 0), 0)
+            s = engine.weiterNachAusgang(s)
+            assertIs<GamePhase.KapitelAbschluss>(s.phase)
+            s = engine.naechstesKapitelStarten(s)
+        }
+        assertEquals(1919, s.jahr)
         s = engine.starteKapitel(s)
-        assertIs<GamePhase.EreignisAnzeige>(s.phase)
-        s = engine.waehleOption(s, 0)
-        s = engine.weiterNachAusgang(s)
-
-        // Danach zwingend das 1919-Finale `wirtshaus_wahl`
         val finale = assertIs<GamePhase.EreignisAnzeige>(s.phase)
-        assertEquals(GameEngine.EREIGNIS_FINALE_WIRTSHAUS, finale.ereignis.id)
+        assertEquals("rolle_etappe_1919", finale.ereignis.id)
         assertTrue(finale.istFinale)
-        assertTrue(finale.aufgeloesterText.contains("Listen geführt"))
-
-        // Option 0: Widersprechen -> Merkmal `wirtshaus_widersprochen` in Fach 3
-        s = engine.waehleOption(s, 0)
-        assertTrue(s.hatMerkmal("wirtshaus_widersprochen"))
+        s = engine.waehleOption(engine.bearbeiteUebung(s, 0), 0)
+        val letzteWahl = assertIs<GamePhase.EreignisAusgang>(s.phase)
+        assertEquals(finale.ereignis.optionen.first().titel, letzteWahl.option.titel)
         s = engine.weiterNachAusgang(s)
-
         val abgeschlossen = assertIs<GamePhase.Abgeschlossen>(s.phase)
         assertNull(abgeschlossen.hartesEnde)
         assertFalse(abgeschlossen.lebenslauf.istVorzeitigerAbbruch)
-        assertEquals("wirtshaus_widersprochen", abgeschlossen.lebenslauf.faecher[3].merkmalId)
+        assertEquals(letzteWahl.option.titel, s.protokoll.last().wahl)
     }
 }

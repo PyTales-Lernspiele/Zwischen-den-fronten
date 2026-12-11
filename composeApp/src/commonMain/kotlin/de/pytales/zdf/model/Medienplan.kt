@@ -11,7 +11,11 @@ data class Medienplan(
     val kapitelbilder: List<KapitelbildAsset>,
     val schauplatzbilder: List<SchauplatzbildAsset>,
     val einzelSzenenbilder: List<EinzelSzenenbildAsset>,
+    val rollenIllustrationen: Map<String, Bildlegende> = emptyMap(),
 )
+
+@Serializable
+data class Bildlegende(val unterschrift: String, val alt: String)
 
 @Serializable
 data class MedienFormat(

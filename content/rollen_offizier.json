@@ -1,0 +1,168 @@
+{
+  "id": "offizier",
+  "person": "Julius, Fotografengeselle und Soldat",
+  "frage": "Wer bestimmt, was unter einem Bild von euch steht?",
+  "ort": "Vor dem grauen Fototuch",
+  "jahre": [
+    {
+      "titel": "Noch eine Zeile frei",
+      "text": "An deinem ersten Morgen als Offiziersaspirant bittet dich Julius hinter den Kasernenhof. Er hat im Frieden beim Fotografen gelernt. Er stellt die Kamera scharf und rückt für das Gruppenbild zwei Stühle vor einem grauen Tuch zurecht. »Dich lassen sie an den Tisch mit der Tinte, {name}. Schreibst du uns die Namen darunter?« Er will einen Abzug für seine Schwester. Du versprichst ihm, dass jeder selbst sagen darf, wie er auf dem Bild heißt. Neben dem hinteren Stuhl wartet ein schmaler Junge auf deine Feder.",
+      "a": [
+        "Den Jungen nach seinem Namen fragen",
+        "»Ferdinand. Zu Hause sagen sie Fiete.« Du schreibst beides auf den Umschlag für den Abzug. Julius stellt sich neben Fiete, gerade als der Fotograf den Kopf hebt.",
+        "Seit Fietes Kosename auf eurem Umschlag steht, sprechen dich andere Männer auf ihre Namen an. Vor deinem Tisch bildet sich manchmal eine kleine Schlange."
+      ],
+      "b": [
+        "Die Feder weitergeben",
+        "Der Junge schreibt langsam »F. Wilms«. Hinter das F setzt er einen dicken Punkt. »Mehr muss da keiner lesen.« Julius nimmt den Umschlag so, wie der Junge ihn dir gibt.",
+        "Julius hat seinen Abzug bekommen. Er zeigt dir den dicken Punkt hinter F. Wilms und fragt jedes Mal, ehe er jemandem das Bild zu lesen gibt."
+      ],
+      "ort": "Kasernenhof beim Fotografen"
+    },
+    {
+      "titel": "Ein Abzug für die Schwester",
+      "text": "Julius hat seiner Schwester Ida einen Abzug geschickt. Sie erkennt ihren Bruder am Sitz seiner Jacke, schreibt sie. Aber warum trägt der Mann am Rand den Kopf so hoch? Du weißt es noch. Auf dem Hof hatte der hintere Stuhl ein kurzes Bein, alle drei hielten das Tuch hoch. Julius will Ida antworten. Zugleich bittet ein Vorgesetzter dich, ihm den zweiten Abzug zu überlassen.",
+      "a": [
+        "Den krummen Stuhl dazuschreiben",
+        "Du leihst dem Vorgesetzten den Abzug. Deinen Satz über das wacklige Stuhlbein lässt du bei Julius gegenlesen. »Das darf Ida auch wissen«, sagt er grinsend.",
+        "Der Abzug kam zurück, am Rand ein Fettfleck. Unter dem Bild steckt noch der Satz über das Stuhlbein, für den Julius dir zunickte."
+      ],
+      "b": [
+        "Das Bild bei Julius lassen",
+        "Du erklärst, wem der letzte Abzug gehört. Julius schickt Ida die Geschichte vom Stuhlbein. In deiner Tasche bleibt ein sauber gefalteter, leerer Umschlag.",
+        "Julius verwahrt den Abzug seit jenem Tag im Futter seiner Jacke. Als er ihn dir wieder zeigt, hat die Falte mitten durch den Himmel schon weiße Ränder."
+      ],
+      "ort": "Unterkunft an der Front",
+      "wirkungA": {
+        "aufmerksamkeit": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Was der Fleck verdeckt",
+      "text": "Ferdinand Wilms ist nach einer Verwundung ins Lazarett gekommen. Seine Mutter hat von eurem Gruppenbild gehört. Ihr fehlt ein Bild ihres erwachsenen Sohnes. Julius hat ihr deine Anschrift gegeben. Du kannst ihr sagen, welcher der Männer ihr Sohn ist. Auf dem Abzug siehst du einen dunklen Fleck neben Ferdinands Hand. Bevor du antwortest, siehst du genauer hin.",
+      "uebung": {
+        "art": "spuren",
+        "titel": "Lies die beiden Seiten des Bildes",
+        "felder": [
+          [
+            "Vorderseite · Ferdinands Hand",
+            "Der dunkle Fleck reicht bis an den Stuhl. Julius erinnert sich an eine gefaltete Mütze, die Ferdinand vor die Hände hielt, weil er sich vor dem Fotografen schämte."
+          ],
+          [
+            "Rückseite · Bleistift am Rand",
+            "»Hatte Julius sein schwarzes Tuch in der Hand. Einer musste es ja festhalten. F. W.« Die Buchstaben sehen aus wie auf Ferdinands Briefen. Julius nimmt den Abzug näher an die Augen."
+          ]
+        ]
+      },
+      "a": [
+        "Ferdinands eigenen Satz abschreiben",
+        "»So hat Ferdinand den Augenblick beschrieben.« Du zeigst ihr auf einem neuen Abzug seinen Platz. Die Zeile von der Rückseite schreibst du für sie ab.",
+        "Ferdinands Mutter hat ihren Sohn nach der Zeile auf dem Foto gefragt. Von ihm kommt ein Zettel mit einem zweiten Satz für die Rückseite."
+      ],
+      "b": [
+        "Beide Erinnerungen schicken",
+        "Du legst einen neuen Abzug bei und schreibst dazu, was Julius in der Hand zu sehen meint und was Ferdinand selbst auf die Rückseite setzte. Julius liest deinen Brief und unterschreibt unter seinen Teil.",
+        "Ferdinands Mutter hat den Brief mit den zwei Handschriften ihrem Sohn ins Lazarett geschickt. Er hat zwischen die Zeilen geschrieben."
+      ],
+      "ort": "Quartier, Tisch am Fenster",
+      "wirkungA": {
+        "belastung": -1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Ferdinand diktiert",
+      "text": "Ferdinands Schwester schreibt für ihn, weil er die rechte Hand noch kaum bewegen kann. »Natürlich wars das Tuch. Und geschämt hab ich mich auch.« Über seine Hand, lässt er ausrichten, möchte er daheim selbst sprechen. Julius will ihm auch einen Abzug machen lassen. Für den Begleitbrief reicht er dir die Feder.",
+      "a": [
+        "Den freien Platz Ferdinand lassen",
+        "Du ziehst nur einen dünnen Strich unter das Bild. Julius legt einen weich gespitzten Bleistift bei. Falls Ferdinand schreiben mag, soll er wenig drücken müssen.",
+        "Ein Abzug liegt nun bei Ferdinand. Der Platz unter seinem Bild ist frei geblieben. Seine Schwester hat dir für den Bleistift gedankt."
+      ],
+      "b": [
+        "Die Schwester um seine Worte bitten",
+        "Du bittest Ferdinands Schwester, auf den Abzug genau das zu schreiben, was er ihr sagt. Unter eure eigenen Namen setzt du »für Ferdinand«.",
+        "Ferdinands Schwester hat nach seinem Diktat geschrieben. Sie musste ihm das Blatt dreimal vorlesen, ehe er mit dem Satz zufrieden war."
+      ],
+      "ort": "Unterkunft vor der Postausgabe",
+      "vertiefung": {
+        "ort": "Postausgabe im Quartier",
+        "titel": "Das Wort am Rand",
+        "text": "Noch am selben Abend kramt Julius den Brief aus dem Lazarett hervor. »Was heißt das da am Rand?« Im vertrauten Ton von Ferdinands Schwester steht etwas über Haarekämmen. Am Fenster warten zwei Männer darauf, dass du ihnen vorliest. Sie kennen den Jungen vom Foto.",
+        "a": [
+          "Den einen Satz über das Bild vorlesen",
+          "Die Männer rücken näher. Du liest nur Ferdinands Antwort über das Tuch vor. Einer erinnert sich an das glatte Holz der Stühle. Für einen Augenblick seid ihr alle wieder im Hof.",
+          "In deiner Tasche bleibt ein Brief mit Eselsohren. Am Rand steht immer noch der Satz der Schwester, den du für dich behalten hast."
+        ],
+        "b": [
+          "Den Brief wieder zusammenfalten",
+          "»Wie er aussieht, wissen wir. Den Rest kann er uns selbst erzählen.« Julius nimmt den Brief zurück. Einer der Männer tritt vom Fenster weg. Dem anderen fällt ein, dass er Ferdinand noch schreiben wollte.",
+          "Der Umschlag trägt nun einen Gruß von dem Mann am Fenster. Du hast ihm Ferdinands Anschrift herausgesucht."
+        ]
+      }
+    },
+    {
+      "titel": "Julius gibt das Bild zurück",
+      "text": "Julius ist inzwischen in eine andere Kompanie gekommen. Kurz bevor ihr nach Hause könnt, erhältst du ein Päckchen von ihm. Der alte Abzug liegt zwischen zwei Stück Pappe. Auf der Hülle steht dein Name. »{name}, nimm ihn mit. Ich kann die Uniformen bald nicht mehr sehen. Ida hebt meinen Platz daheim sowieso auf.« Ein Kamerad möchte den Abzug noch einmal herumgehen lassen.",
+      "a": [
+        "Das Päckchen wieder zubinden",
+        "Du schiebst die Pappe zurück über das Foto. Dem Kameraden nennst du Julius’ Adresse. Vielleicht mag Julius selbst einmal mit ihm darüber reden.",
+        "Das Bild hat die Fahrt in Julius’ Pappe überstanden. Beim Öffnen in der Heimat fällt dir das Stück Schnur auf den Schoß."
+      ],
+      "b": [
+        "Den Kameraden seinen Platz zeigen lassen",
+        "Allein mit dir darf er das Bild noch einmal ansehen. »Hinter dem Tuch. Da stand ich, aber auf dem Bild bin ich nicht.« Du bittest ihn, selbst einen Satz für den Umschlag aufzuschreiben.",
+        "Durch die Pappe lässt sich der neue Bleistiftstrich ertasten. Ausgerechnet der Mann hinter dem Tuch hat den längsten Satz zu dem Bild hinterlassen."
+      ],
+      "ort": "Quartier vor der Heimfahrt",
+      "alternative": {
+        "jahr": 1916,
+        "szene": {
+          "titel": "Ein anderer Blick auf Ferdinand",
+          "ort": "Wartesaal auf der Heimfahrt",
+          "text": "Auf der Heimfahrt steigst du in einem Wartesaal über einen abgestellten Koffer. »{name}! Immer noch mit den Augen beim Papier?« Ferdinand Wilms hält dir die linke Hand hin. Seine Rechte ist nach der Verwundung steif geblieben. Julius hat dir den Gruppenabzug für Ida mitgegeben. Auf das Blatt im Gepäck deutend fragt Ferdinand: »Kann sich dort einer vorstellen, dass ich inzwischen mit links schreibe?«",
+          "a": [
+            "Ferdinand einen zweiten Platz geben",
+            "Unter dem Umschlag ziehst du Papier hervor. Mit links schreibt Ferdinand an Ida, wie er jetzt den Stift hält. Du legst seine Zeile als zweites Blatt zum Abzug. »Dann braucht sie beim Anschauen nur umzublättern.«",
+            "Das neue Blatt im Umschlag stammt aus dem Wartesaal. An Ferdinands Schrift kannst du sehen, wie viel seit dem Morgen im Hof geschehen ist."
+          ],
+          "b": [
+            "Eine Adresse für Ida vermitteln",
+            "Du schreibst Ida auf, unter welcher Anschrift sie Ferdinand erreichen kann. Vom Schreiben mit links möchte er ihr selbst erzählen. Als sein Zug gerufen wird, steckt er Idas Anschrift ein.",
+            "Zwischen Ida und Ferdinand kann nun Post hin und her gehen. Die Anschrift hat er von dir im Wartesaal bekommen."
+          ],
+          "wirkungA": {
+            "belastung": -1
+          },
+          "wirkungB": {
+            "rueckhalt": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Das kleine Bild im großen Rahmen",
+      "text": "Ida hat dich in Julius’ Werkstatt eingeladen. Julius steht in der Tür, schmaler als auf dem Foto. Die beiden Stühle vor dem grauen Tuch sind für Kunden. Auf einem davon liegt ein Rahmen für den Abzug vom ersten Morgen. Ida hat für das Familienalbum darunter »Unser Julius im Feld« geschrieben. Er schüttelt den Kopf. »Das war der Hof. Sonst erinnert sich bald keiner mehr.« Er schiebt dir die Feder hin.",
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Vom alten Umschlag kennst du noch Ferdinands beide Namen. Wer im Hof »Fiete« sagte, sah einen anderen Jungen vor sich als den in Uniform.",
+        "b": "Du erinnerst dich, wie lange Ferdinand für den dicken Punkt nach seinem F brauchte. Die kurze Unterschrift war damals sein eigener Entschluss."
+      },
+      "a": [
+        "Julius die Feder hinlegen",
+        "Julius schreibt »Wir im Hof, gerade bevor das Stuhlbein wegknickte«. Ida lacht zum ersten Mal an diesem Nachmittag. Sie klebt ihren eigenen Satz daneben. Der Mann vor der Kamera und die Schwester, die zu Hause blieb, haben beide Platz im Album.",
+        "Julius und Ida haben das Bild für ihr Album selbst beschriftet."
+      ],
+      "b": [
+        "Unter dem Bild ein Blatt einheften",
+        "Du heftest ein Blatt für die Stimmen der anderen ein. Julius fängt mit dem Hof an. Ida erzählt vom Warten auf die Post. Zuletzt setzt du »{name}« unter die Geschichte von der Feder. Jeder hat für seine Zeile selbst geantwortet.",
+        "Im Album stehen die Geschichten der Abgebildeten und die ihrer Angehörigen nebeneinander."
+      ],
+      "ort": "Julius’ Werkstatt"
+    }
+  ]
+}

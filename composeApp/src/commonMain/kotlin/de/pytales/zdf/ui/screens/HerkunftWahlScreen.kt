@@ -22,6 +22,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -67,6 +68,7 @@ fun HerkunftWahlScreen(
     engine: GameEngine,
     uiState: SpielUiState,
     onHerkunftWaehlen: (String) -> Unit,
+    onRufnameChange: (String) -> Unit,
     onGeschlechtWaehlen: (Geschlecht) -> Unit,
     onAlterWaehlen: (Int) -> Unit,
     onDirektPfadWaehlen: (Pfad) -> Unit,
@@ -211,7 +213,9 @@ fun HerkunftWahlScreen(
                             .height(IntrinsicSize.Min),
                         horizontalArrangement = Arrangement.spacedBy(6.dp),
                     ) {
-                        content.konfiguration.pfade.reihenfolge.forEach { pfad ->
+                        content.konfiguration.pfade.reihenfolge.filterNot {
+                            it == Pfad.FRONT && entwurf.geschlecht == Geschlecht.WEIBLICH
+                        }.forEach { pfad ->
                             val pfadDef = content.konfiguration.pfade.definitionen.getValue(pfad)
                             AuswahlKachel(
                                 titel = pfadDef.marke.removePrefix("An der ").removePrefix("In der "),
@@ -226,6 +230,15 @@ fun HerkunftWahlScreen(
                     }
                 }
             }
+
+            OutlinedTextField(
+                value = entwurf.rufname,
+                onValueChange = onRufnameChange,
+                label = { Text("Rufname deiner Figur") },
+                placeholder = { Text("Leer lassen für einen Namensvorschlag") },
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth(),
+            )
 
             // Ruhige Zusammenfassung mit Stil-A-Portraitvorschau & Start-Button
             Surface(

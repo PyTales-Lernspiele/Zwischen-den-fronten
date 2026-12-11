@@ -23,8 +23,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
@@ -50,13 +48,12 @@ fun SzenenbildRahmen(
 ) {
     val farben = ArchivTheme.farben
     val medienRegister = LocalMedienRegister.current
-    val rahmenBeschreibung =
-        "Szenenbild: ${szenenbild.ort}, ${szenenbild.schauplatzLabel}, Jahr ${szenenbild.jahr}"
+    val legende = szenenbild.legende
+    val bildBeschreibung = legende?.alt
+        ?: "Szenenbild: ${szenenbild.ort}, ${szenenbild.schauplatzLabel}, Jahr ${szenenbild.jahr}"
 
     Surface(
-        modifier = modifier
-            .fillMaxWidth()
-            .semantics { contentDescription = rahmenBeschreibung },
+        modifier = modifier.fillMaxWidth(),
         color = farben.papierHell,
         shape = RoundedCornerShape(6.dp),
         border = BorderStroke(0.75.dp, farben.linieFein.copy(alpha = 0.85f)),
@@ -87,7 +84,7 @@ fun SzenenbildRahmen(
                     ArchivSzenenBild(
                         bildId = szenenbild.bildId,
                         schauplatzBild = szenenbild.schauplatzBild,
-                        beschreibung = rahmenBeschreibung,
+                        beschreibung = bildBeschreibung,
                         medienRegister = medienRegister,
                     ) {
                         Canvas(modifier = Modifier.fillMaxSize()) {
@@ -160,7 +157,15 @@ fun SzenenbildRahmen(
                 }
             }
 
-            // Ruhige Bildunterschrift unter dem Passepartout
+            if (legende != null) {
+                Text(
+                    text = "Illustration · ${legende.unterschrift}",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = farben.tinte,
+                    modifier = Modifier.padding(horizontal = 4.dp),
+                )
+            }
+
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -169,12 +174,13 @@ fun SzenenbildRahmen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
-                    text = "${szenenbild.ort} · ${szenenbild.jahr}",
+                    text = (if (legende == null) "" else "Handlungsort · ") +
+                        "${szenenbild.ort} · ${szenenbild.jahr}",
                     style = MaterialTheme.typography.bodySmall,
                     fontFamily = FontFamily.Serif,
                     fontStyle = FontStyle.Italic,
                     color = farben.tinte,
-                    maxLines = 1,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f),
                 )

@@ -6,14 +6,13 @@
       "jahr": 1914,
       "istEpilog": false,
       "zeitraum": "August bis Dezember 1914",
-      "ueberschrift": "Der Krieg beginnt",
-      "text": "Am 1. August wird die Mobilmachung angeordnet. In den Zeitungen steht, dass alle Parteien zusammenstehen; man nennt das den Burgfrieden. Vor den Meldestellen stehen die Männer bis auf die Straße, und fast alle rechnen mit einem Feldzug von wenigen Monaten.",
+      "ueberschrift": "Die Züge fahren ab",
+      "text": "Am 4. August 1914 schreibt Harriet Jephson in ihr Tagebuch. Am Bahnhof bringen Frauen den Soldaten Kaffee und Zwieback an die Wagen. Eine Frau erzählt ihr, dass ihr ältester Sohn am Morgen abgefahren ist.",
       "stichworte": [
         "Mobilmachung",
-        "Burgfrieden",
-        "Marne"
+        "Bahnhof"
       ],
-      "rueckblick": "Im September wird der Vormarsch an der Marne gestoppt. Bis Dezember gräbt sich die Front von der Nordsee bis zur Schweiz ein. Aus dem Feldzug von wenigen Monaten ist ein Krieg ohne Bewegung geworden. Die Verlustlisten in den Zeitungen werden von Woche zu Woche länger.",
+      "rueckblick": "Im Herbst sitzt der Maler Franz Marc im Quartier in einem französischen Dorf. Post von zu Hause ist ausgeblieben. Marc schreibt seiner Frau, in einem Ort auf dem Postweg habe es gebrannt.",
       "bildId": "kapitel_1914",
       "ziehungen": {
         "kurz": 1,
@@ -46,20 +45,33 @@
             "heimat_1914_liebesgaben"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Abfahrt in den ersten Augusttagen",
+        "voll": "Harriet Jephson, A War-time Journal. Germany 1914, London 1915, Eintrag vom 4. August 1914, S. 13.",
+        "art": "tagebuch",
+        "einordnung": "Jephson beschreibt einen Bahnhof, an dem Frauen den durchreisenden Soldaten etwas zu essen reichen. Die Frau eines Arztes erzählt ihr, dass ihr Sohn am Morgen abgefahren ist.",
+        "url": "https://www.gutenberg.org/files/23533/23533-h/23533-h.htm#Page_13"
+      },
+      "rueckblickQuelle": {
+        "kurz": "Vom Leben im Dorfquartier",
+        "voll": "Franz Marc, Briefe, Aufzeichnungen und Aphorismen, Band I, Berlin 1920, Brief vom 25. Oktober 1914, S. 18–19.",
+        "art": "brief",
+        "einordnung": "Marc schreibt aus einem Dorf hinter der Front. Das Leben dort erscheint ihm zeitweise ruhig. In demselben Brief berichtet er, dass Postsäcke bei einem Brand verloren gingen.",
+        "url": "https://www.gutenberg.org/files/53845/53845-h/53845-h.htm#chapter-1-23"
       }
     },
     {
       "jahr": 1915,
       "istEpilog": false,
       "zeitraum": "Januar bis Dezember 1915",
-      "ueberschrift": "Der Krieg wird Gewohnheit",
-      "text": "Die Fronten haben sich eingegraben, von der Nordsee bis zur Schweizer Grenze. Im Februar werden in Berlin die ersten Brotkarten ausgegeben. Im April lässt die Heeresleitung bei Ypern zum ersten Mal Chlorgas abblasen. Die Rechnung mit dem kurzen Krieg ist nicht aufgegangen.",
+      "ueberschrift": "Ein Abschnitt für das Brot",
+      "text": "Im Januar 1915 wird Getreide erfasst. Brot und Mehl werden rationiert. Wer beim Bäcker einkauft, muss bald neben dem Geld auch den passenden Abschnitt einer Karte vorlegen.",
       "stichworte": [
-        "Stellungskrieg",
         "Brotkarte",
-        "Gaskrieg"
+        "Urlaubssperre"
       ],
-      "rueckblick": "Nach dem Brot kommen Mehl, Butter und Kartoffeln unter Bewirtschaftung. Höchstpreise sollen die Preise halten und treiben die Ware in den Schwarzhandel. An der Front bleiben die Linien fast dort, wo sie im Januar lagen.",
+      "rueckblick": "Am 1. Oktober rechnet Franz Marc seiner Frau vor, wann er Urlaub bekommen könnte. Im selben Brief steht, dass der Urlaub vorerst gesperrt ist. Sie kann ihm schreiben. Einen Platz am Tisch kann sie für keinen bestimmten Tag decken.",
       "bildId": "kapitel_1915",
       "ziehungen": {
         "kurz": 1,
@@ -69,7 +81,7 @@
         "versorgung": -1
       },
       "wirkungNachPfad": {},
-      "wirkungText": "Die Rationen werden kleiner, und der Krieg wird länger, als alle gerechnet haben.",
+      "wirkungText": null,
       "bogen": {
         "front": {
           "frage": "Der schnelle Vormarsch ist vorbei. Sorge dafür, dass du und deine Gruppe den Alltag in der Stellung durchstehen.",
@@ -95,20 +107,33 @@
             "heimat_hamsterfahrt"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Eine Karte für Brot und Mehl",
+        "voll": "Karl Helfferich, Der Weltkrieg, Band II, Berlin 1919, S. 234–236.",
+        "art": "erinnerung",
+        "einordnung": "Der ehemalige Staatssekretär schildert die Rationierung von Brot und Mehl im Jahr 1915. Die Kommunalverbände mussten die Mengen über die Bäcker verteilen.",
+        "url": "https://www.gutenberg.org/files/48921/48921-h/48921-h.htm#Page_235"
+      },
+      "rueckblickQuelle": {
+        "kurz": "Wann gibt es Urlaub?",
+        "voll": "Franz Marc, Briefe, Aufzeichnungen und Aphorismen, Band I, Berlin 1920, Brief vom 1. Oktober 1915, S. 72.",
+        "art": "brief",
+        "einordnung": "Marc hofft auf Urlaub und beschreibt zugleich eine Urlaubssperre. Selbst als Offiziersstellvertreter weiß er bei diesem Brief nicht, wann seine Hoffnung wahr wird.",
+        "url": "https://www.gutenberg.org/files/53845/53845-h/53845-h.htm#chapter-2-13"
       }
     },
     {
       "jahr": 1916,
       "istEpilog": false,
       "zeitraum": "Januar bis Dezember 1916",
-      "ueberschrift": "Das Jahr der Materialschlachten",
-      "text": "Verdun seit Februar, die Somme seit Juli. Beide Schlachten zusammen kosten mehr als eine Million Männer das Leben oder die Gesundheit, und keine Frontlinie verschiebt sich weit. Im August übernehmen Hindenburg und Ludendorff die Oberste Heeresleitung; ihr Rüstungsprogramm zieht noch mehr Menschen und Kohle aus dem Land. Zu Hause entscheidet nicht mehr das Geld über das Essen, sondern die Karte und der Platz in der Schlange.",
+      "ueberschrift": "Wer die Arbeit übernimmt",
+      "text": "In den Rüstungsbetrieben arbeiten Frauen an den Maschinen. Gertrud Bäumer erzählt der Amerikanerin Mary Ethel McAuley, welches Gewicht eine Arbeiterin dabei jeden Tag bewegen muss. Außerhalb des Werkes wartet die Arbeit in den Familien.",
       "stichworte": [
-        "Verdun",
-        "Somme",
-        "Hilfsdienstgesetz"
+        "Fabrik",
+        "Hilfsdienst"
       ],
-      "rueckblick": "Verdun endet im Dezember ungefähr dort, wo es im Februar begonnen hat. Im selben Monat beschließt der Reichstag das Vaterländische Hilfsdienstgesetz. Jeder Mann zwischen 17 und 60 kann zur Arbeit verpflichtet werden, wenn er nicht Soldat ist. Die Kartoffelernte fällt aus. Der Winter, der jetzt beginnt, wird später der Steckrübenwinter heißen.",
+      "rueckblick": "Anfang Dezember berät der Reichstag über den Hilfsdienst. Männer können zur Arbeit in einem anderen Betrieb herangezogen werden. Abgeordnete fragen, was aus den Familien und dem eigenen kleinen Betrieb dieser Männer werden soll.",
       "bildId": "kapitel_1916",
       "ziehungen": {
         "kurz": 2,
@@ -120,7 +145,7 @@
         "aufmerksamkeit": 1
       },
       "wirkungNachPfad": {},
-      "wirkungText": "Zwei Materialschlachten und ein Rüstungsprogramm, das Menschen, Kohle und Kartoffeln verbraucht.",
+      "wirkungText": null,
       "bogen": {
         "front": {
           "frage": "Achte darauf, wie viel Kraft dir und den Männern neben dir noch bleibt. Ersatz und Verpflegung kommen immer seltener rechtzeitig.",
@@ -146,20 +171,33 @@
             "heimat_1916_kohle"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Die Last einer Schicht",
+        "voll": "Mary Ethel McAuley, Germany in War Time, Chicago 1917, S. 28–31.",
+        "art": "erinnerung",
+        "einordnung": "McAuley gibt ein Gespräch mit Gertrud Bäumer wieder und beschreibt die Vermittlung von Heimarbeit durch den Nationalen Frauendienst.",
+        "url": "https://www.gutenberg.org/files/46186/46186-h/46186-h.htm#Page_28"
+      },
+      "rueckblickQuelle": {
+        "kurz": "Eine Debatte über den Arbeitsplatz",
+        "voll": "Deutscher Reichstag, 79. Sitzung, 2. Dezember 1916, dritte Beratung des Gesetzes über den vaterländischen Hilfsdienst.",
+        "art": "akte",
+        "einordnung": "Im Protokoll sprechen Abgeordnete darüber, was ein erzwungener Berufswechsel bedeutet und wer Rücksicht auf die Familien nehmen soll.",
+        "url": "https://github.com/DominikBeese/DeuParl-v2/blob/845e10c718dce5d782de7a133293bc4d43166785/Reichstag%20Data/1910s/19161202-rtdkr-13.2-079.txt#L314-L330"
       }
     },
     {
       "jahr": 1917,
       "istEpilog": false,
       "zeitraum": "Januar bis Dezember 1917",
-      "ueberschrift": "Hunger, Streik und ein neuer Gegner",
-      "text": "Der Winter 1916 auf 1917 heißt später der Steckrübenwinter: Die Kartoffelernte ist verfault, und die Zuteilung besteht wochenlang aus Kohlrüben. Im April wird die Brotration gekürzt; in Berlin und Leipzig legen Hunderttausende die Arbeit nieder. Im selben Monat erklären die Vereinigten Staaten dem Deutschen Reich den Krieg. In Russland stürzt im März der Zar, im November übernehmen die Bolschewiki die Macht.",
+      "ueberschrift": "Was auf den Tisch kommt",
+      "text": "Im Frühjahr 1917 schreibt Mary Ethel McAuley den Speiseplan ihrer Unterkunft auf. Brot wird am Tisch abgewogen. Für Eintopf und Gemüse gibt es immer wieder dieselbe Zutat. Sie heißt auf ihrem Zettel Kohlrübe.",
       "stichworte": [
-        "Steckrübenwinter",
-        "Aprilstreik",
-        "Revolution in Russland"
+        "Kohlrüben",
+        "Friedensresolution"
       ],
-      "rueckblick": "Im Juli fordert der Reichstag mit der Friedensresolution einen Frieden ohne Eroberungen; die Oberste Heeresleitung geht darüber hinweg. Im Dezember beginnen in Brest-Litowsk die Verhandlungen mit Russland. Wer im Westen liegt, hört, dass Truppen aus dem Osten kommen sollen.",
+      "rueckblick": "Am 19. Juli stimmt der Reichstag über ein Ziel für die Zeit nach dem Krieg ab. 214 Abgeordnete wollen einen Frieden ohne erzwungene Eroberungen. 116 stimmen dagegen. Die Abstimmung beendet die Kämpfe nicht.",
       "bildId": "kapitel_1917",
       "ziehungen": {
         "kurz": 2,
@@ -180,7 +218,7 @@
           "versorgung": -1
         }
       },
-      "wirkungText": "Der Steckrübenwinter, gekürzte Rationen und ein Belagerungszustand, der genauer hinsieht.",
+      "wirkungText": null,
       "bogen": {
         "front": {
           "frage": "Hilf deiner Gruppe durch den nächsten Dienst. Viele, mit denen du angefangen hast, fehlen inzwischen.",
@@ -206,20 +244,33 @@
             "heimat_1917_metallsammlung"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Der Speiseplan einer Pension",
+        "voll": "Mary Ethel McAuley, Germany in War Time, Chicago 1917, Kapitel „What We Ate in Germany“, S. 62–65.",
+        "art": "erinnerung",
+        "einordnung": "McAuley erklärt ihre Wochenrechnung anhand der Karten und ihrer Mahlzeiten in einer Pension.",
+        "url": "https://www.gutenberg.org/files/46186/46186-h/46186-h.htm#Page_62"
+      },
+      "rueckblickQuelle": {
+        "kurz": "Die Abstimmung über den Frieden",
+        "voll": "Deutscher Reichstag, 116. Sitzung, 19. Juli 1917, Drucksache Nr. 933, Friedensresolution und namentliche Abstimmung.",
+        "art": "akte",
+        "einordnung": "Der Präsident lässt Karten mit Ja oder Nein einsammeln. Das Protokoll nennt die Zahl der abgegebenen Karten und das Ergebnis.",
+        "url": "https://github.com/DominikBeese/DeuParl-v2/blob/845e10c718dce5d782de7a133293bc4d43166785/Reichstag%20Data/1910s/19170719-rtdkr-13.2-116.txt#L1944-L1956"
       }
     },
     {
       "jahr": 1918,
       "istEpilog": false,
       "zeitraum": "Januar bis November 1918",
-      "ueberschrift": "Das letzte Jahr",
-      "text": "Im März greift das Heer im Westen noch einmal an, mit Truppen, die im Osten frei geworden sind. Bis zum Sommer ist der Angriff verbraucht. Seit dem Frühjahr geht eine Grippe um, an der besonders junge und ausgezehrte Menschen sterben. Anfang November meutern die Matrosen in Kiel. Am 9. November wird die Abdankung des Kaisers bekannt gegeben, am 11. November schweigen die Waffen.",
+      "ueberschrift": "Der Tag, an dem das Feuer endet",
+      "text": "Im Oktober spricht der Reichstag über das deutsche Gesuch um einen Waffenstillstand. Bis zur Antwort laufen die Befehle weiter. Noch weiß niemand, an welchem Tag das Schießen aufhören wird.",
       "stichworte": [
-        "Frühjahrsoffensive",
-        "Grippe",
-        "Novemberrevolution"
+        "Waffenstillstand",
+        "Rückkehr"
       ],
-      "rueckblick": "Am 11. November wird in einem Eisenbahnwagen bei Compiègne der Waffenstillstand unterschrieben. Innerhalb weniger Tage entstehen Arbeiter- und Soldatenräte, die Front löst sich in Marschkolonnen auf. In vier Jahren sind rund zwei Millionen deutsche Soldaten gefallen. Wie viele Menschen in der Heimat an Unterernährung starben, wird bis heute geschätzt.",
+      "rueckblick": "Am 11. November geht um sechs Uhr früh ein Telegramm von Paris nach Washington. Edward House meldet die Unterschrift unter den Waffenstillstand. Um elf Uhr soll das Kämpfen aufhören. Wann jemand zu Hause ankommt, steht in dieser Nachricht nicht.",
       "bildId": "kapitel_1918",
       "ziehungen": {
         "kurz": 2,
@@ -240,7 +291,7 @@
           "aufmerksamkeit": 1
         }
       },
-      "wirkungText": "Kohlenmangel, Grippe und ein Frühjahr, das noch einmal alles verlangt.",
+      "wirkungText": null,
       "bogen": {
         "front": {
           "frage": "Bring dich und die Männer neben dir durch die letzten Einsätze. Immer öfter ist unklar, wessen Befehl noch gilt.",
@@ -266,6 +317,20 @@
             "heimat_1918_matrosen"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Das Gesuch um Waffenstillstand",
+        "voll": "Deutscher Reichstag, 193. Sitzung, 22. Oktober 1918, Rede Friedrich Eberts.",
+        "art": "akte",
+        "einordnung": "Ebert spricht über die militärische und politische Lage und das deutsche Gesuch an den amerikanischen Präsidenten Wilson.",
+        "url": "https://github.com/DominikBeese/DeuParl-v2/blob/845e10c718dce5d782de7a133293bc4d43166785/Reichstag%20Data/1910s/19181022-rtdkr-13.2-193.txt#L295-L307"
+      },
+      "rueckblickQuelle": {
+        "kurz": "Ein Telegramm vom Morgen des 11. November",
+        "voll": "Edward House an den US-Außenminister, Paris, 11. November 1918, 6 Uhr. Foreign Relations of the United States, 1918, Supplement 1, Band I, Dok. 417, Akte 763.72119/9129.",
+        "art": "akte",
+        "einordnung": "Das Telegramm nennt die beiden Uhrzeiten für die Unterzeichnung und das Ende der Kampfhandlungen. Die Empfänger sollen weitere Einzelheiten später erhalten.",
+        "url": "https://history.state.gov/historicaldocuments/frus1918Supp01v01/d417"
       }
     },
     {
@@ -273,11 +338,10 @@
       "istEpilog": true,
       "zeitraum": "November 1918 bis Dezember 1919",
       "ueberschrift": "Was bleibt",
-      "text": "Die Waffen schweigen, die Seeblockade nicht. Erst im März werden begrenzte Lebensmitteleinfuhren zugelassen, aufgehoben wird die Blockade im Juli. Am 19. Januar wählen Frauen zum ersten Mal, im Februar tritt in Weimar die Nationalversammlung zusammen. Für dich beginnt in diesem Jahr das, was danach kommt.",
+      "text": "Im Februar 1919 tagt die gewählte Nationalversammlung in Weimar. Frauen sitzen jetzt als Abgeordnete im Parlament. Marie Juchacz spricht am 19. Februar darüber, was es heißt, an einer neuen Verfassung mitzuarbeiten.",
       "stichworte": [
         "Nationalversammlung",
-        "Versailles",
-        "Dolchstoßlegende"
+        "Frauenwahlrecht"
       ],
       "rueckblick": null,
       "bildId": "kapitel_1919",
@@ -300,7 +364,7 @@
           "belastung": 1
         }
       },
-      "wirkungText": "Der Krieg ist vorbei. Das Jahr danach ist es nicht.",
+      "wirkungText": null,
       "bogen": {
         "front": {
           "frage": "Finde zu Hause wieder Anschluss. Was willst du von deinem Dienst erzählen, wenn andere über den Krieg urteilen?",
@@ -326,6 +390,13 @@
             "epilog_1919_blockade"
           ]
         }
+      },
+      "quelle": {
+        "kurz": "Eine Frau spricht im Reichsparlament",
+        "voll": "Deutsche Nationalversammlung, 11. Sitzung, 19. Februar 1919, Rede der Abgeordneten Marie Juchacz, Stenographischer Bericht, S. 177–178.",
+        "art": "akte",
+        "einordnung": "Juchacz erklärt, weshalb das politische Mitspracherecht von Frauen für sie selbstverständlich ist. Im Protokoll sind auch Zwischenrufe aus dem Saal festgehalten.",
+        "url": "https://github.com/DominikBeese/DeuParl-v2/blob/845e10c718dce5d782de7a133293bc4d43166785/Reichstag%20Data/1910s/19190219-rtnv-01-011.txt#L414-L431"
       }
     }
   ]

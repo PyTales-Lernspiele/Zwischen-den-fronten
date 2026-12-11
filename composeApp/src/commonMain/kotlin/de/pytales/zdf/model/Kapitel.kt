@@ -24,6 +24,8 @@ data class Kapitel(
     val wirkungNachPfad: Map<Pfad, Map<WertSchluessel, Int>> = emptyMap(),
     val wirkungText: String? = null,
     val bogen: Map<Pfad, KapitelBogen>,
+    val quelle: Quelle? = null,
+    val rueckblickQuelle: Quelle? = null,
 )
 
 @Serializable

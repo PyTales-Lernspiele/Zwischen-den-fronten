@@ -153,7 +153,10 @@ class LebenslaufExportTest {
                     is GamePhase.ErwerbWahl -> controller.waehleErwerb(phase.optionen.first().id)
                     is GamePhase.MusterungErgebnis -> controller.bestaetigeMusterung()
                     is GamePhase.KapitelStart -> controller.starteKapitel()
-                    is GamePhase.EreignisAnzeige -> controller.waehleOption(0)
+                    is GamePhase.EreignisAnzeige -> {
+                        controller.bearbeiteUebung()
+                        controller.waehleOption(0)
+                    }
                     is GamePhase.EreignisAusgang -> controller.weiterNachAusgang()
                     is GamePhase.KapitelAbschluss -> controller.naechstesKapitelStarten()
                     is GamePhase.Abgeschlossen -> {

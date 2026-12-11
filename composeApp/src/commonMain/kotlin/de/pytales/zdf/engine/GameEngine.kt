@@ -98,11 +98,13 @@ class GameEngine(
         geschlecht: Geschlecht,
         alter: Int,
         direktwahlPfad: Pfad? = null,
+        rufname: String = "",
     ): GameState {
         val herkunft = requireNotNull(content.herkunftById[herkunftId]) {
             "Unbekannte Herkunft: '$herkunftId'"
         }
         if (direktwahlPfad != null) {
+            require(geschlecht != Geschlecht.WEIBLICH || direktwahlPfad != Pfad.FRONT)
             check(herkunftDaten.direktwahlOption.aktiv) {
                 "Direkte Pfadwahl ist in herkunft.json deaktiviert."
             }
@@ -111,7 +113,8 @@ class GameEngine(
         val startJahr = kapitelDaten.kapitel.first().jahr
         val vornamen = herkunft.vornamen[geschlecht].orEmpty()
         val berufe = herkunft.berufe[geschlecht].orEmpty()
-        val vorname = if (vornamen.isNotEmpty()) random.pickOne(vornamen) else ""
+        val vorgeschlagenerName = if (vornamen.isNotEmpty()) random.pickOne(vornamen) else ""
+        val vorname = rufname.filterNot(Char::isISOControl).trim().take(48).ifBlank { vorgeschlagenerName }
         val familienname = if (herkunft.familiennamen.isNotEmpty()) random.pickOne(herkunft.familiennamen) else ""
         val friedensberuf = if (berufe.isNotEmpty()) random.pickOne(berufe) else ""
         val (_, heeresklasse) = altersgruppe(alter)
@@ -260,7 +263,7 @@ class GameEngine(
             (erwerb.nurGeschlecht == null || erwerb.nurGeschlecht == person.geschlecht) &&
                 (erwerb.brauchtHerkunft.isEmpty() || person.herkunftId in erwerb.brauchtHerkunft) &&
                 erwerb.verbietetMerkmal.none { state.hatMerkmal(it) }
-        }.take(4)
+        }
     }
 
     fun erwerbHinweis(state: GameState, erwerb: Erwerbslage): Pair<String, String>? {
@@ -310,12 +313,7 @@ class GameEngine(
             )
         }
 
-        return ereignisAnzeigen(
-            state = s.copy(einstiegKontext = EinstiegKontext.ABSCHIED),
-            ereignisId = EREIGNIS_EINSTIEG_ABSCHIED,
-            istEinstieg = true,
-            istFinale = false,
-        )
+        return kapitel1914Starten(s)
     }
 
     // -------------------------------------------------------------------------
@@ -332,6 +330,12 @@ class GameEngine(
     /**
      * Führt eine der exakt 2 Optionen (`optionIndex` 0 oder 1) des aktuell angezeigten Ereignisses aus.
      */
+    fun untersucheFeld(state: GameState, index: Int): GameState {
+        val karte = (state.phase as? GamePhase.EreignisAnzeige)?.ereignis ?: return state
+        val uebung = karte.uebung ?: return state
+        return state.copy(uebungsSpur = uebung.waehle(state.uebungsSpur, index))
+    }
+
     fun waehleOption(state: GameState, optionIndex: Int): GameState {
         val phase = state.phase
         require(phase is GamePhase.EreignisAnzeige) {
@@ -342,6 +346,7 @@ class GameEngine(
             "Ungültiger Options-Index $optionIndex für Ereignis '${ereignis.id}' (erlaubt: 0..${ereignis.optionen.lastIndex})"
         }
 
+        require(ereignis.uebung?.fertig(state.uebungsSpur) != false)
         val option = ereignis.optionen[optionIndex]
         val effektiveWirkung = option.wirkung.toMutableMap()
         var ausgangsText = TextResolver.aufloesen(
@@ -369,8 +374,17 @@ class GameEngine(
 
         val istNormaleZiehung = !phase.istEinstieg && !phase.istFinale
         val neueZiehungen = if (istNormaleZiehung) state.ziehungenImKapitel + 1 else state.ziehungenImKapitel
-        val mitProtokoll = protokollEintragen(state, ereignis.id, option.titel, option.nachklang)
-            .copy(ziehungenImKapitel = neueZiehungen)
+        val plan = ereignis.uebung?.plan(state.uebungsSpur)
+        if (plan != null) ausgangsText = "$plan\n\n$ausgangsText"
+        val eintrag = ProtokollEintrag(
+            jahr = state.jahr, ereignisId = ereignis.id, wahl = option.titel,
+            nachklang = if (ereignis.szenenTitel.isBlank()) option.nachklang else
+                Nachklang(state.jahr, ereignis.szenenTitel.ifBlank { ereignis.ort }, ausgangsText),
+            optionIndex = optionIndex, erinnerung = option.erinnerung,
+            station = ereignis.szenenTitel,
+            plan = plan,
+        )
+        val mitProtokoll = state.copy(protokoll = state.protokoll + eintrag, ziehungenImKapitel = neueZiehungen)
 
         // Sofortiger Sprung in ein hartes Ende (z. B. `ende_gefallen`) -> respektvolles Auffangnetz
         if (sprungEnde != null) {
@@ -468,11 +482,8 @@ class GameEngine(
         }
 
         val roheWirkung = kapitelWirkung(naechstes.jahr, state.pfad)
-        val wirkung = if (naechstes.istEpilog || naechstes.jahr >= kapitelDaten.epilogJahr) {
-            metrics.wirkungEntschaerfen(state.werte, roheWirkung)
-        } else {
-            roheWirkung
-        }
+        // Eine neue Jahresseite allein darf keinen Durchgang beenden.
+        val wirkung = metrics.wirkungEntschaerfen(state.werte, roheWirkung)
         val (neueWerte, effektiveWirkung) = metrics.werteAnwenden(state.werte, wirkung)
 
         return state.copy(
@@ -735,12 +746,7 @@ class GameEngine(
                     s = s.copy(person = s.person?.copy(stand = "Etappenlazarett"))
                     kapitel1914Starten(s)
                 } else {
-                    ereignisAnzeigen(
-                        state = state.copy(einstiegKontext = EinstiegKontext.ABSCHIED),
-                        ereignisId = EREIGNIS_EINSTIEG_ABSCHIED,
-                        istEinstieg = true,
-                        istFinale = false,
-                    )
+                    kapitel1914Starten(state)
                 }
             }
 
@@ -770,6 +776,20 @@ class GameEngine(
         val hartesEnde = metrics.pruefeHartesEnde(state.werte, state.jahr, kapitelDaten.epilogJahr)
         if (hartesEnde != null) {
             return mitHartemEndeAbschliessen(state, hartesEnde)
+        }
+
+        val rolle = content.rolle(state)
+        if (rolle != null) {
+            val jahr = rolle.szene(state)
+            val zusatz = state.ziehungenImKapitel != 0
+            val karte = when {
+                !zusatz -> content.rollenkarte(state, rolle, jahr, false)
+                state.modus != SpielModus.LANG || state.ziehungenImKapitel != 1 -> null
+                jahr.vertiefung != null -> content.rollenkarte(state, rolle, jahr.vertiefung, true)
+                else -> zusatzAlltag(state, rolle)
+            } ?: return kapitelAbschliessen(state)
+            return ereignisAnzeigen(state, karte.id, istEinstieg = false,
+                istFinale = state.jahr == kapitelDaten.epilogJahr, vorlage = karte)
         }
 
         val kapitel = content.kapitelByJahr.getValue(state.jahr)
@@ -845,8 +865,9 @@ class GameEngine(
         ereignisId: String,
         istEinstieg: Boolean,
         istFinale: Boolean,
+        vorlage: Ereignis? = null,
     ): GameState {
-        val ereignis = requireNotNull(content.ereignisById[ereignisId]) {
+        val ereignis = vorlage ?: requireNotNull(content.ereignisById[ereignisId]) {
             "Ereignis '$ereignisId' existiert nicht in ereignisse.json."
         }
         val text = TextResolver.aufloesen(
@@ -871,6 +892,7 @@ class GameEngine(
             state.gespielteEreignisse + ereignisId
         }
         return state.copy(
+            uebungsSpur = emptyList(),
             gespielteEreignisse = neueGespielte,
             stimmungUeberschreibung = ereignis.stimmung,
             phase = GamePhase.EreignisAnzeige(

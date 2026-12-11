@@ -13,6 +13,7 @@ import json
 import pathlib
 import re
 import struct
+from urllib.parse import urlsplit
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -128,6 +129,94 @@ def read_webp_dimensions(path: pathlib.Path) -> tuple[int, int]:
     raise ValueError(f"Unbekannter WebP-Chunk-Typ: {chunk!r}")
 
 
+def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], errors: list[str]) -> None:
+    def text_ok(wert: object) -> bool:
+        return isinstance(wert, str) and bool(wert.strip())
+
+    def texte_ok(wert: object, anzahl: int) -> bool:
+        return isinstance(wert, list) and len(wert) == anzahl and all(map(text_ok, wert))
+
+    def pruefe_szene(szene: dict, jahr: int, ort: str) -> set[str]:
+        arten: set[str] = set()
+        if not isinstance(szene, dict):
+            errors.append(f"[{ort}] Szenendaten fehlen.")
+            return arten
+        if not all(text_ok(szene.get(k)) for k in ("titel", "text")):
+            errors.append(f"[{ort}] Titel oder Szenentext fehlt.")
+        for k in ("a", "b"):
+            if not texte_ok(szene.get(k), 3):
+                errors.append(f"[{ort}] Wahl {k} braucht Handlung, Ausgang und späteren Nachhall.")
+        if szene.get("a") == szene.get("b"):
+            errors.append(f"[{ort}] Beide Entscheidungen sind identisch.")
+        for k in ("wirkungA", "wirkungB"):
+            wirkung = szene.get(k, {})
+            if not isinstance(wirkung, dict) or set(wirkung) - werte or any(type(v) is not int for v in wirkung.values()):
+                errors.append(f"[{ort}] Ungültige Befindenswerte in {k}.")
+        if "rueckgriff" in szene:
+            rueck = szene["rueckgriff"]
+            if (not isinstance(rueck, dict) or type(rueck.get("jahr")) is not int
+                    or rueck["jahr"] not in jahre or rueck["jahr"] >= jahr
+                    or not all(text_ok(rueck.get(k)) for k in ("a", "b"))):
+                errors.append(f"[{ort}] Rückgriff braucht ein früheres Kapitel und Texte für beide Entscheidungen.")
+        if "uebung" in szene:
+            uebung = szene["uebung"]
+            if not isinstance(uebung, dict) or uebung.get("art") not in ("spuren", "post", "wege"):
+                errors.append(f"[{ort}] Unbekannte Übungsform.")
+            else:
+                art = uebung["art"]
+                arten.add(art)
+                felder = uebung.get("felder")
+                if (not text_ok(uebung.get("titel")) or not isinstance(felder, list) or len(felder) < 2
+                        or not all(texte_ok(feld, 2) for feld in felder)):
+                    errors.append(f"[{ort}] Übung braucht Titel und mindestens zwei beschriftete Fundstellen.")
+                if art == "wege" and (not isinstance(felder, list) or len(felder) != 4
+                        or not texte_ok(uebung.get("kombinationen"), 4)
+                        or len(set(uebung["kombinationen"])) != 4):
+                    errors.append(f"[{ort}] Wegeaufgabe braucht zwei Wege, zwei Kontakte und vier verschiedene Ausgänge.")
+        if "alternative" in szene:
+            alternative = szene["alternative"]
+            if (not isinstance(alternative, dict) or type(alternative.get("jahr")) is not int
+                    or alternative["jahr"] not in jahre or alternative["jahr"] >= jahr):
+                errors.append(f"[{ort}] Eine alternative Szene muss von einem früheren Kapitel abhängen.")
+            else:
+                arten.update(pruefe_szene(alternative.get("szene"), jahr, f"{ort}.alternative"))
+        if "vertiefung" in szene:
+            arten.update(pruefe_szene(szene["vertiefung"], jahr, f"{ort}.vertiefung"))
+        return arten
+
+    vorhanden = {f.stem.removeprefix("rollen_") for f in CONTENT.glob("rollen_*.json")}
+    if vorhanden != rollen:
+        errors.append(f"[Rollen] Fehlend {sorted(rollen - vorhanden)}, unbekannt {sorted(vorhanden - rollen)}.")
+    alle_arten: set[str] = set()
+    for rolle in sorted(vorhanden & rollen):
+        try:
+            bogen = load_json(f"rollen_{rolle}.json")
+        except (ValueError, OSError) as exc:
+            errors.append(f"[{rolle}] {exc}")
+            continue
+        if not isinstance(bogen, dict) or bogen.get("id") != rolle:
+            errors.append(f"[{rolle}] Rollen-ID passt nicht zum Dateinamen.")
+            continue
+        if not all(text_ok(bogen.get(k)) for k in ("person", "ort", "frage")):
+            errors.append(f"[{rolle}] Bezugsperson, Ort oder erste Frage fehlt.")
+        szenen = bogen.get("jahre")
+        if not isinstance(szenen, list) or len(szenen) != len(jahre):
+            errors.append(f"[{rolle}] Erwartet wird eine Szene für jedes Kapitel {jahre}.")
+            continue
+        if not any(isinstance(szene, dict) and "alternative" in szene for szene in szenen):
+            errors.append(f"[{rolle}] Keine Jahresszene verzweigt nach einer früheren Entscheidung.")
+        if "{name}" not in json.dumps(szenen, ensure_ascii=False):
+            errors.append(f"[{rolle}] Der gewählte Rufname kommt in keiner Szene vor.")
+        arten: set[str] = set()
+        for jahr, szene in zip(jahre, szenen):
+            arten.update(pruefe_szene(szene, jahr, f"{rolle}.{jahr}"))
+        if not arten:
+            errors.append(f"[{rolle}] Keine spielbare Übung.")
+        alle_arten.update(arten)
+    if alle_arten != {"wege", "post", "spuren"}:
+        errors.append("[Rollen] Im gesamten Spiel müssen Wege, Briefwechsel und untersuchbare Szenen vorkommen.")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description="Qualitaetspruefung fuer Spielinhalte (content/*.json) und Medien-Assets (content/media/)."
@@ -167,6 +256,9 @@ def main(argv: list[str] | None = None) -> int:
     valid_enden = set(konf["harteEnden"]["texte"].keys())
     kapitel_jahre = {k["jahr"] for k in kap["kapitel"]}
     valid_kartentypen = {"karte", "feldpost", "lebensmittel", "zeitung", "amtlich"}
+
+    rollen = {e["id"] for e in herk["erwerbslagen"]} | {"front", "offizier", "etappe"}
+    pruefe_rollen(rollen, sorted(kapitel_jahre), valid_werte, errors)
 
     # 2. Live-Emotions-Kachel pruefen
     expected_emotions = {"neutral", "hungrig", "erschoepft", "angst", "einsam"}
@@ -382,6 +474,18 @@ def main(argv: list[str] | None = None) -> int:
             if len(voll) < 20:
                 errors.append(f"[{eid}] Historischer Vollbeleg (quelle.voll) fehlt oder ist zu knapp (<20 Zeichen).")
 
+    # Weiter verwendete historische Karten verlinken ihren Beleg direkt in der Spielansicht.
+    quellkarten = {
+        "heimat_1915_brotkarte", "heimat_1916_rueben", "heimat_1917_schulspeisung",
+        "etappe_brief_von_daheim", "etappe_feldbaeckerei", "heimat_unterstuetzung",
+        "heimat_1917_ablieferung", "front_feldpost", "front_ruhequartier", "etappe_requisition",
+    }
+    quellkarten.update(eid for eid in event_by_id if eid.startswith("einstieg_"))
+    for eid in sorted(quellkarten):
+        url = event_by_id.get(eid, {}).get("quelle", {}).get("url")
+        if not isinstance(url, str) or not url.startswith("https://") or not urlsplit(url).netloc:
+            errors.append(f"[{eid}] Verlinkter Quellenbeleg fehlt.")
+
     # 4b. Unerreichbare Merkmale im Register ausschliessen
     dead_register = sorted(set(merk["register"].keys()) - produced_merkmale)
     for dead_m in dead_register:
@@ -481,9 +585,22 @@ def main(argv: list[str] | None = None) -> int:
     stufe2_gesamt = 0
     webp_geprueft = 0
 
-    for plan_key, (folder, size_key, max_warn_kb) in MEDIA_CATEGORIES.items():
+    # Die Bild-IDs der Rollen werden wie in der Engine aus Rolle und Zeitabschnitt gebildet.
+    rollenbilder = [
+        {"id": f"rolle_{rolle}_{zeit}", "stufe": 2, "status": "vorhanden"}
+        for rolle in sorted(rollen) for zeit in ("frueh", "spaet")
+    ]
+    legenden = medien.get("rollenIllustrationen", {})
+    if set(legenden) != {bild["id"] for bild in rollenbilder}:
+        errors.append("[Medien] Die Bildlegenden müssen genau die Rollenillustrationen abdecken.")
+    for bild, legende in legenden.items():
+        if not all(isinstance(legende.get(k), str) and legende[k].strip() for k in ("unterschrift", "alt")):
+            errors.append(f"[Medien] Bildunterschrift oder Alternativtext für {bild} fehlt.")
+    alle_bildlisten = {**medien, "rollenbilder": rollenbilder}
+    kategorien = {**MEDIA_CATEGORIES, "rollenbilder": MEDIA_CATEGORIES["einzelSzenenbilder"]}
+    for plan_key, (folder, size_key, max_warn_kb) in kategorien.items():
         expected_w, expected_h = medien["format"][size_key]
-        for entry in medien[plan_key]:
+        for entry in alle_bildlisten[plan_key]:
             aid = entry["id"]
             if aid in seen_media_ids:
                 errors.append(
@@ -558,6 +675,8 @@ def main(argv: list[str] | None = None) -> int:
         "ereignisse": len(events),
         "vollbelege": f"{vollbelege_vorhanden}/{len(events)}",
         "kapitel": len(kap["kapitel"]),
+        "rollen": len(rollen),
+        "rollenbilder": len(rollenbilder),
         "merkmale": len(merk["register"]),
         "livePortraits": len(actual_portraits),
         "schauplaetze": len(schauplaetze_plan),

@@ -170,6 +170,7 @@ private fun SpielScreenInhalt(
             BildschirmSchluessel.HerkunftWahl -> HerkunftWahlScreen(
                 engine = controller.engine,
                 uiState = uiState,
+                onRufnameChange = controller::setzeRufname,
                 onHerkunftWaehlen = mitKlick(controller::waehleHerkunftEntwurf),
                 onGeschlechtWaehlen = mitKlick(controller::waehleGeschlechtEntwurf),
                 onAlterWaehlen = mitKlick(controller::waehleAlterEntwurf),
@@ -229,6 +230,7 @@ private fun SpielScreenInhalt(
                 engine = controller.engine,
                 uiState = uiState,
                 onOptionWaehlen = controller::waehleOption,
+                onUntersucheFeld = controller::untersucheFeld,
                 onWeiterNachAusgang = controller::weiterNachAusgang,
                 onAudioToggle = controller::toggleKlaengeAktiv,
                 onEinstellungenOeffnen = controller::einstellungenOeffnen,
@@ -279,6 +281,10 @@ private fun SpielScreenInhalt(
             onAudioToggle = controller::toggleAudioAktiv,
             onKlaengeToggle = controller::toggleKlaengeAktiv,
             onDirektwahlChange = controller::setzeDirektwahlAktiv,
+            onZumStartmenue = {
+                controller.einstellungenSchliessen()
+                controller.verarbeiteZurueckTaste()
+            },
             onSchliessen = controller::einstellungenSchliessen,
         )
     }

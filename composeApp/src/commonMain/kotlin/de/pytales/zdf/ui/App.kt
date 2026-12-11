@@ -33,6 +33,7 @@ import de.pytales.zdf.content.ContentLoader
 import de.pytales.zdf.content.GameContent
 import de.pytales.zdf.ui.components.ArchivTrennlinie
 import de.pytales.zdf.ui.screens.SpielScreen
+import de.pytales.zdf.ui.state.rememberSpielstandSpeicher
 import de.pytales.zdf.ui.state.SpielController
 import de.pytales.zdf.ui.theme.ArchivPapierTheme
 import de.pytales.zdf.ui.theme.ArchivTheme
@@ -62,8 +63,9 @@ fun App(
     }
 
     val geladen = content
-    val controller = remember(geladen) {
-        geladen?.let { SpielController(content = it) }
+    val speicher = rememberSpielstandSpeicher()
+    val controller = remember(geladen, speicher) {
+        geladen?.let { SpielController(content = it, speicher = speicher) }
     }
     val uiState = controller?.uiState?.collectAsState()?.value
     val schriftgroesse = uiState?.schriftgroesse ?: Schriftgroesse.MITTEL
@@ -92,11 +94,17 @@ fun App(
                     istFehler = false,
                 )
 
-                else -> SpielScreen(
-                    controller = controller,
-                    appImVordergrund = appImVordergrund,
-                    onAppBeenden = onAppBeenden,
-                )
+                else -> Column(Modifier.fillMaxSize()) {
+                    uiState?.speicherHinweis?.let { hinweis ->
+                        Text(hinweis, modifier = Modifier.padding(8.dp), color = farben.akzent)
+                    }
+                    SpielScreen(
+                        controller = controller,
+                        appImVordergrund = appImVordergrund,
+                        onAppBeenden = onAppBeenden,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
             }
         }
     }

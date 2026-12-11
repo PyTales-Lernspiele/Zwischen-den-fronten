@@ -1,5 +1,6 @@
 package de.pytales.zdf.engine
 
+import kotlinx.serialization.Serializable
 import de.pytales.zdf.model.Ereignis
 import de.pytales.zdf.model.EreignisOption
 import de.pytales.zdf.model.Erwerbslage
@@ -18,6 +19,7 @@ import de.pytales.zdf.model.WertSchluessel
 /**
  * Erzeugte Personen- und Lebenslage der gespielten Figur (reine Anzeige & historische Rahmung).
  */
+@Serializable
 data class Lebenslage(
     val herkunftId: String,
     val herkunftTitel: String,
@@ -41,6 +43,7 @@ data class Lebenslage(
         get() = "$vorname $familienname".trim()
 }
 
+@Serializable
 data class MusterungErgebnisDaten(
     val grad: MusterungsGrad,
     val vermerk: MusterungsVermerk?,
@@ -49,16 +52,22 @@ data class MusterungErgebnisDaten(
     val strenge: String,
 )
 
+@Serializable
 data class VorgemerkteKette(
     val ereignisId: String,
     val abJahr: Int,
 )
 
+@Serializable
 data class ProtokollEintrag(
     val jahr: Int,
     val ereignisId: String,
     val wahl: String,
     val nachklang: Nachklang? = null,
+    val optionIndex: Int? = null,
+    val erinnerung: String = "",
+    val station: String = "",
+    val plan: String? = null,
 )
 
 enum class EinstiegKontext {
@@ -69,6 +78,7 @@ enum class EinstiegKontext {
     ABSCHIED,
 }
 
+@Serializable
 data class HartesEndeErgebnis(
     val id: HartesEndeId,
     val titel: String,
@@ -79,25 +89,32 @@ data class HartesEndeErgebnis(
 /**
  * Abgeschlossene Spielphase für den UI-Zustandsautomaten.
  */
+@Serializable
 sealed interface GamePhase {
+    @Serializable
     data object Start : GamePhase
 
+    @Serializable
     data object HerkunftWahl : GamePhase
 
+    @Serializable
     data class MusterungErgebnis(
         val daten: MusterungErgebnisDaten,
         val zielPfad: Pfad,
     ) : GamePhase
 
+    @Serializable
     data class ErwerbWahl(
         val optionen: List<Erwerbslage>,
     ) : GamePhase
 
+    @Serializable
     data class KapitelStart(
         val kapitel: Kapitel,
         val kapitelWirkung: Map<WertSchluessel, Int> = emptyMap(),
     ) : GamePhase
 
+    @Serializable
     data class EreignisAnzeige(
         val ereignis: Ereignis,
         val aufgeloesterText: String,
@@ -105,6 +122,7 @@ sealed interface GamePhase {
         val istFinale: Boolean = false,
     ) : GamePhase
 
+    @Serializable
     data class EreignisAusgang(
         val ereignis: Ereignis,
         val gewaehlteOptionIndex: Int,
@@ -117,11 +135,13 @@ sealed interface GamePhase {
         val istFinale: Boolean = false,
     ) : GamePhase
 
+    @Serializable
     data class KapitelAbschluss(
         val kapitel: Kapitel,
         val bogen: KapitelBogen,
     ) : GamePhase
 
+    @Serializable
     data class Abgeschlossen(
         val hartesEnde: HartesEndeErgebnis?,
         val lebenslauf: LebenslaufErgebnis,
@@ -131,6 +151,7 @@ sealed interface GamePhase {
 /**
  * Unveränderlicher Gesamtzustand eines Spieldurchgangs.
  */
+@Serializable
 data class GameState(
     val phase: GamePhase = GamePhase.Start,
     val modus: SpielModus = SpielModus.KURZ,
@@ -148,6 +169,7 @@ data class GameState(
     val stimmungUeberschreibung: Stimmung? = null,
     val verdachtRuhig: Int = 0,
     val verdachtStand: Int = 0,
+    val uebungsSpur: List<Int> = emptyList(),
     val protokoll: List<ProtokollEintrag> = emptyList(),
     val einstiegKontext: EinstiegKontext = EinstiegKontext.KEINER,
 ) {

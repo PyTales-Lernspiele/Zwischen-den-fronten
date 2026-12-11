@@ -127,19 +127,23 @@ class BalanceSimulationTest {
                     "Kluge Wahl in $pfad/$modus liegt bei ${klug.quote1919}% (< $klugGrenze%).",
                 )
 
-                // 4. Im langen Verlauf gibt es bei zufälliger Wahl spürbares Risiko (kein Selbstläufer mit 100 %)
+                // Die neue Langfassung muss zusätzliche spielbare Stationen enthalten.
                 if (modus == SpielModus.LANG) {
+                    val kurz = ergebnisse.getValue(Triple(pfad, SpielModus.KURZ, Strategie.ZUFALL))
                     assertTrue(
-                        zufall.quote1919 < 98.0,
-                        "Zufällige Wahl in $pfad/$modus hat kaum Risiko (${zufall.quote1919}%).",
+                        zufall.durchschnittEreignisse > kurz.durchschnittEreignisse,
+                        "Der Langmodus enthält für $pfad keine zusätzlichen Entscheidungen.",
                     )
                 }
 
-                // 5. Verschiedene Ausgänge werden erreicht (echte Lebenslauf-Vielfalt)
-                assertTrue(
-                    zufall.verschiedeneAusgaenge.size >= 3,
-                    "Zu wenige verschiedene Ausgänge in $pfad/$modus: ${zufall.verschiedeneAusgaenge}",
-                )
+                // Für jede erreichbare Rolle müssen beide persönlichen Schlusswahlen vorkommen.
+                val rollen = when (pfad) {
+                    Pfad.FRONT -> listOf("front")
+                    Pfad.ETAPPE -> listOf("etappe", "lazarett")
+                    Pfad.HEIMAT -> content.herkunft.erwerbslagen.map { it.id }
+                }
+                val enden = rollen.flatMap { listOf("${it}_0", "${it}_1") }
+                assertEquals(enden.toSet(), zufall.verschiedeneAusgaenge, "Persönliche Enden für $pfad/$modus")
             }
         }
     }
@@ -199,7 +203,7 @@ class BalanceSimulationTest {
                             ereignisseGesamt++
                         }
                         val wahl = waehleOption(engine, state, phase, strategie, rng)
-                        state = engine.waehleOption(state, wahl)
+                        state = engine.waehleOption(engine.bearbeiteUebung(state, wahl), wahl)
                     }
 
                     is GamePhase.EreignisAusgang -> {
@@ -229,8 +233,8 @@ class BalanceSimulationTest {
                 val ausgang = assertNotNull(abschluss.lebenslauf.ausgang)
                 ausgaenge.add(ausgang.id)
                 assertTrue(
-                    state.hatMerkmal("wirtshaus_widersprochen") || state.hatMerkmal("wirtshaus_geschwiegen"),
-                    "Überlebender Durchgang muss wirtshaus_wahl abgeschlossen haben.",
+                    state.protokoll.last().ereignisId.matches(Regex("rolle_[a-z]+_1919")),
+                    "Überlebender Durchgang muss die persönliche Schlusswahl abgeschlossen haben.",
                 )
             }
         }

@@ -1,5 +1,6 @@
 package de.pytales.zdf.engine
 
+import kotlinx.serialization.Serializable
 import de.pytales.zdf.content.GameContent
 import de.pytales.zdf.model.AusgangBedingung
 import de.pytales.zdf.model.AusgangDefinition
@@ -15,6 +16,7 @@ import de.pytales.zdf.model.WertSchluessel
  * 2: Was du entschieden hast
  * 3: Wie es ausging
  */
+@Serializable
 data class LebenslaufFachErgebnis(
     val fachIndex: Int,
     val titel: String,
@@ -26,6 +28,7 @@ data class LebenslaufFachErgebnis(
 /**
  * Chronologischer Eintrag auf der Lebenslauf-Zeitleiste.
  */
+@Serializable
 data class LebenslaufZeitleistenEintrag(
     val jahr: Int,
     val datum: String,
@@ -41,6 +44,7 @@ data class LebenslaufZeitleistenEintrag(
  * Erreichen des Epilog-Finales 1919 als auch beim respektvollen Auffangnetz
  * nach einem vorzeitigen Abbruch.
  */
+@Serializable
 data class LebenslaufErgebnis(
     val istVorzeitigerAbbruch: Boolean,
     val hartesEnde: HartesEndeErgebnis?,
@@ -213,6 +217,46 @@ class LebenslaufCalculator(
         val stufen = metrics.alleStufen(state.werte)
         val merkmalSet = state.merkmale.toSet()
         val werteBilanz = metrics.werteAnzeige(state.werte, state.letzteAenderungen)
+
+        val rolle = content.rolle(state)
+        val stationen = state.protokoll.filter { it.station.isNotBlank() && it.nachklang != null }
+        if (rolle != null && stationen.isNotEmpty()) {
+            val person = requireNotNull(state.person)
+            val erste = stationen.first()
+            val letzte = stationen.last()
+            val zeitleiste = state.protokoll.mapNotNull { eintrag ->
+                eintrag.nachklang?.let { notiz ->
+                    LebenslaufZeitleistenEintrag(notiz.jahr, notiz.datum, notiz.text, eintrag.wahl, monat = notiz.monat)
+                }
+            }.toMutableList()
+            val schluss = hartesEnde?.let { ende ->
+                Nachklang(ende.jahr, ende.titel, ende.text)
+            } ?: requireNotNull(letzte.nachklang)
+            if (hartesEnde != null) {
+                zeitleiste += LebenslaufZeitleistenEintrag(schluss.jahr, schluss.datum, schluss.text, hartesEnde.titel)
+            }
+            val eintraege = listOf(
+                Nachklang(1914, person.herkunftTitel, "${person.vollerName}, Jahrgang ${person.jahrgang}. ${person.friedensberuf}."),
+                Nachklang(1914, erste.station, "${rolle.person} · ${rolle.frage.replace("{name}", person.vorname)}"),
+                stationen.getOrNull(stationen.lastIndex - 1)?.nachklang ?: erste.nachklang,
+                schluss,
+            )
+            val faecher = lebenslaufKonf.faecher.mapIndexed { index, fach ->
+                val eintrag = eintraege[index]
+                LebenslaufFachErgebnis(index, fach.titel, null, eintrag?.datum, eintrag)
+            }
+            val ausgang = if (hartesEnde == null) AusgangDefinition(
+                id = "${rolle.id}_${letzte.optionIndex}", titel = letzte.station, rang = 0,
+                bedingung = AusgangBedingung(immer = true), deutung = rolle.frage.replace("{name}", person.vorname),
+                eintrag = schluss, lehrplan = "",
+            ) else null
+            val fazit = if (hartesEnde == null) schluss.text else {
+                "Am ersten Morgen ging es um diese Frage: »${rolle.frage.replace("{name}", person.vorname)}« " +
+                    "Zuletzt hast du dich so entschieden: " +
+                    requireNotNull(letzte.nachklang).text
+            }
+            return LebenslaufErgebnis(hartesEnde != null, hartesEnde, ausgang, faecher, zeitleiste, fazit, werteBilanz)
+        }
 
         if (hartesEnde != null) {
             return berechneAuffangnetzLebenslauf(state, hartesEnde, werteBilanz)

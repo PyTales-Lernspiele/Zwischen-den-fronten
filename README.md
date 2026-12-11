@@ -1,8 +1,12 @@
 # Zwischen den Fronten
 
-Ein historisches **Zwei-Entscheidungs-Lernspiel** über den Alltag im Ersten Weltkrieg (1914–1919), entwickelt für die **8. Klasse an der Oberschule** (13–14 Jahre).
+Ein historisches Lernspiel über den Alltag im Ersten Weltkrieg für die 8. Klasse an der Oberschule. Der Weg einer Figur führt vom August 1914 bis in die Nachkriegszeit 1919.
 
-Das Spiel wird von Grund auf entschlackt und als moderne **Kotlin-Multiplatform-App** (Compose Multiplatform) für **Android, Windows und Web (`wasmJs` + JS-Fallback)** neu aufgebaut — ohne Briefsystem, Merkbuch, Minispiele oder Dialogbühne, dafür mit vollem Fokus auf klare Entscheidungen, die eine respektvolle und greifbare Geschichte erzählen.
+Im ersten spielbaren Morgen begegnest du einem Menschen, dem du etwas versprichst. Im Haushalt bringst du zum Beispiel eine Kanne zwischen zwei Küchen auf den Weg. Ob du selbst gehst oder die Nachbarin bittest, verändert, von wem deine Tante im nächsten Jahr Hilfe erwarten kann. Andere Rollen arbeiten mit Briefen, Auskünften, Schichtzetteln oder Besuchszeiten. Die Figur kann einen eigenen Rufnamen tragen. Das Spiel merkt sich den letzten Stand auf dem verwendeten Gerät.
+
+Android, Desktop und die Webfassung mit WebAssembly und JavaScript-Fallback verwenden dieselbe Kotlin-Spielengine und dieselben deutschen Spieltexte.
+
+Die [Spielprobe](docs/SPIELPROBE.md) dokumentiert die durchgespielte Ausgangsfassung, zwei gegensätzliche Wege pro Rolle und einen Briefwechsel zum Nachspielen.
 
 > **Archiv:** Der ursprüngliche Ren'Py-Arbeitsstand ist vollständig im Branch `archiv/renpy-2026` gesichert.
 
@@ -14,9 +18,10 @@ content/                      Single Source of Truth für alle Spielinhalte & We
   herkunft.json               4 Herkünfte, 6 Erwerbslagen, Musterung, Jahrgänge, Namen
   kapitel.json                6 Kapitel (1914–1919) mit Leitfragen, Rückblick & Wirkungen
   merkmale.json               37 erreichbare Merkmale, 4-Fächer-Lebenslauf & Ausgänge
-  ereignisse.json             104 geprüfte Zwei-Entscheidungs-Ereignisse mit 104/104 historischen Vollbelegen (Front/Etappe/Heimat)
+  rollen_*.json               Persönliche Jahresgeschichten mit Entscheidungen, Übungen und Folgen
+  ereignisse.json             Bestehender Ereigniskatalog für Front, Etappe und Heimat
   sprachregeln.json           Tabu- & Prüfbegriffe sowie Lesbarkeitsgrenzen (Klasse 8)
-  medienplan.json             Bildplan (Stil A): 40 Live-Emotions-Portraits, 6 Kapitel, 17 Schauplätze und 104 individuelle Ereignisszenen
+  medienplan.json             Bildplan (Stil A): 40 Live-Emotions-Portraits, 6 Kapitel, 17 Schauplätze, 104 bestehende Ereignisbilder und 18 neue Rollenillustrationen
   media/                      Optimierte WebP-Assets (`portraits/`, `kapitel/`, `schauplaetze/`, `szenen/`)
 composeApp/                   Kotlin-Multiplatform- & Compose-Multiplatform-Kernmodul
   src/commonMain/             Datenmodelle, ContentLoader, GameEngine, SpielController (inkl. Zurück-Leitplanke & einklappbarer Kopfleiste), Archivpapier-Theme (Buchdruck-Optik, WCAG-Kontrast & Landscape-First-Metriken), Multiplatform-Bild-Loader (`ui.media`), Klassenzimmer-Export/Druckaufbereitung (`ui.export`), dezentes Audio-Regelwerk mit harter Musiksperre an Front & Etappe (`audio`) sowie alle aufgeräumten Spiel-Screens (1914–1919)
@@ -40,7 +45,7 @@ docs/
 ## Prüfen & Bauen
 
 ```bash
-# 1. JSON-Inhalte, 2-Wahl-Regel, 104/104 Vollbelege, Sprachmaß (Klasse 8) & WebP-Assets prüfen
+# 1. JSON-Inhalte, Rollenverzweigungen, Übungsfelder, Quellenverweise und WebP-Assets prüfen
 python3 tools/validate_content.py --require-all-stufe1
 
 # 2. Neue Stil-A-Rohbilder als optimierte WebP-Assets aufbereiten & Medienplan abgleichen
@@ -67,7 +72,7 @@ python3 tools/prepare_media.py --input <ordner_oder_dateien> --save-master --upd
 - **CI bei jedem Pull Request:** Alle Prüfungen, Tests sowie Android Debug/Release, Desktop JVM und WebApp laufen automatisch über [`.github/workflows/content-ci.yml`](.github/workflows/content-ci.yml).
 
 ### Webfassung (GitHub Pages)
-- **Direkt im Browser spielen:** <https://pytales-lernspiele.github.io/Zwischen-den-fronten/> — ohne Installation, ohne Anmeldung und ohne Tracking. Moderne Browser laden die WebAssembly-Fassung, ältere automatisch den JavaScript-Fallback.
+- **Direkt im Browser spielen** <https://pytales-lernspiele.github.io/Zwischen-den-fronten/> — ohne Installation, ohne Anmeldung und ohne Tracking. Moderne Browser laden die WebAssembly-Fassung, ältere automatisch den JavaScript-Fallback.
 - **Automatische Veröffentlichung:** Jeder Push auf `main` baut die Webfassung neu und veröffentlicht sie über [`.github/workflows/web-pages.yml`](.github/workflows/web-pages.yml) (vorher Inhalts- und Medienprüfung). Ein manueller Start ist unter *Actions → „Web — GitHub Pages“ → Run workflow* möglich.
 - **Für PC & große Tablets optimiert:** Auf großen Bildschirmen wächst die gesamte Oberfläche automatisch und gestochen scharf mit (`AnzeigeSkalierung`: Bezugsfläche 1120 × 680 dp, Faktor 1,0–1,75 – z. B. ×1,35 im Full-HD-Browserfenster, ×1,2 auf dem iPad Pro). Die Webfassung zeichnet zusätzlich mit Auflösungsreserve, sodass auch Browser-Zoom bis 200 % und der Wechsel auf einen anderen Monitor scharf bleiben. Mit der Maus zeigen alle bedienbaren Elemente den Hand-Zeiger.
 - **Einmalige Einrichtung:** Unter *Settings → Pages → Build and deployment → Source* muss **„GitHub Actions“** ausgewählt sein.

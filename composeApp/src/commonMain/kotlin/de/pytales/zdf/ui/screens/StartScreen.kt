@@ -270,8 +270,8 @@ private fun StartModusKarte(
     val flaeche = if (ausgewaehlt) farben.papierHell else farben.papierHell.copy(alpha = 0.62f)
     val rahmen = if (ausgewaehlt) farben.akzent else farben.linieFein.copy(alpha = 0.85f)
     val kurzInfo = when (modus) {
-        SpielModus.KURZ -> "${konf.zielzahl} Stationen · ca. 15–20 Min."
-        SpielModus.LANG -> "${konf.zielzahl} Stationen · ca. 25–35 Min."
+        SpielModus.KURZ -> "Ca. 15–20 Min."
+        SpielModus.LANG -> "Ca. 25–35 Min."
     }
 
     Surface(

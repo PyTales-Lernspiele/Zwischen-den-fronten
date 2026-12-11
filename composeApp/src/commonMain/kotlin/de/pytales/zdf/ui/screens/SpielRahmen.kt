@@ -411,6 +411,7 @@ internal fun EinstellungenDialog(
     onAudioToggle: () -> Unit,
     onKlaengeToggle: () -> Unit,
     onDirektwahlChange: (Boolean) -> Unit,
+    onZumStartmenue: () -> Unit,
     onSchliessen: () -> Unit,
 ) {
     val farben = ArchivTheme.farben
@@ -540,6 +541,14 @@ internal fun EinstellungenDialog(
                             aktiv = uiState.reduzierteAnimationen,
                             onToggle = onReduzierteAnimationenToggle,
                         )
+
+                        if (!imStartmenue) {
+                            ArchivSekundaerKnopf(
+                                label = "Durchgang zurücksetzen …",
+                                onClick = onZumStartmenue,
+                                modifier = Modifier.fillMaxWidth(),
+                            )
+                        }
 
                         // 5. Unterrichts-Direktwahl
                         if (direktwahlOption.aktiv) {
@@ -1163,11 +1172,7 @@ internal fun VerlassenSicherheitsDialog(
                             modifier = Modifier.archivUeberschrift(),
                         )
                         Text(
-                            text = if (istAbgeschlossen) {
-                                "Wenn du zum Startmenü wechselst oder die App schließt, wird dieser Durchgang zurückgesetzt."
-                            } else {
-                                "Entscheidungen lassen sich nicht rückgängig machen. Beim Verlassen geht der laufende Durchgang verloren."
-                            },
+                            text = "Mit „Zurücksetzen“ löschst du diesen Durchgang und kehrst zum Startmenü zurück. Beim Schließen der App bleibt er auf diesem Gerät gespeichert.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = farben.tinteMatt,
                         )
@@ -1188,7 +1193,7 @@ internal fun VerlassenSicherheitsDialog(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                             ) {
                                 ArchivSekundaerKnopf(
-                                    label = "Zum Startmenü",
+                                    label = "Zurücksetzen",
                                     onClick = onZumStartmenue,
                                     modifier = Modifier.weight(1f),
                                 )

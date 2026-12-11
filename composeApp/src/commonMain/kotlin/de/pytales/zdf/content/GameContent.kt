@@ -24,6 +24,7 @@ data class GameContent(
     val ereignisse: EreignisseDaten,
     val sprachregeln: Sprachregeln,
     val medienplan: Medienplan,
+    val rollen: Map<String, de.pytales.zdf.model.Rollenbogen>,
 ) {
     val ereignisById: Map<String, Ereignis> = ereignisse.ereignisse.associateBy { it.id }
     val kapitelByJahr: Map<Int, Kapitel> = kapitel.kapitel.associateBy { it.jahr }

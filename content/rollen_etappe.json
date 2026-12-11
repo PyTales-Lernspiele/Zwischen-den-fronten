@@ -1,0 +1,176 @@
+{
+  "id": "etappe",
+  "person": "Louise Darras, Fuhrhalterin",
+  "frage": "Was bleibt Louise in der Hand, wenn ihre Stute fort ist?",
+  "ort": "Louises Stalltor in Nordfrankreich",
+  "jahre": [
+    {
+      "titel": "Die weiße Blesse",
+      "text": "Dein erster Morgen beim Pferdedepot im besetzten Nordfrankreich. »{name}, nimm Papier mit«, hat der Korporal gesagt. Vor einem Stalltor hält Louise Darras eine graue Stute am Halfter. Das Heer fordert das Pferd für den Fuhrpark. Die Stute hat einen weißen Streifen auf der Stirn. Louise fährt mit dem Finger darüber, dann über das leere Papier in deiner Hand. »Grise«, sagt sie. Die Nachbarin übersetzt: »Sie fragt, was ihr bleibt, wenn ihr die Stute mitnehmt.« Du versprichst Louise eine Abschrift, an der sie ihr Pferd wiedererkennen kann.",
+      "a": [
+        "Die Blesse abzeichnen",
+        "Du zeichnest den schiefen Streifen neben die Beschreibung. Louise dreht das Blatt und verbessert die Spitze mit deinem Bleistift. Unter die Zeichnung setzt du »{name}«.",
+        "Die Abschrift mit der Blesse hängt in Louises Küche. Selbst die kleine Tochter kann auf dem Blatt zeigen, was aus ihrem Stall geholt wurde."
+      ],
+      "b": [
+        "Louise den Eintrag diktieren lassen",
+        "Die Nachbarin übersetzt: »Graue Stute. Am linken Ohr fehlt ein Stück.« Louise nimmt deine Abschrift entgegen und spricht deinen Namen langsam nach: »{name}.«",
+        "Louise hat den Eintrag ihrer Nachbarin noch einmal auf Französisch vorgesagt. Beide bewahren eine Beschreibung der Stute mit dem eingekerbten Ohr auf."
+      ],
+      "ort": "Stallhof in Nordfrankreich"
+    },
+    {
+      "titel": "Was die Quittung wert ist",
+      "text": "Louise schiebt jetzt einen Handwagen an eurem Depot vorbei. Früher brachte Grise das Mehl bis an die Türen der Bäcker. Heute geht der Wagen nur bis zur Ecke, wo der Weg ansteigt. Louise lässt den Griff los und zeigt dir eine Quittung der Besatzungsbehörde. Für das Pferd hat sie immer noch kein Geld bekommen. Die Nachbarin, die euch im Hof half, besucht gerade ihre kranke Schwester. Louise wartet auf dein Zeichen.",
+      "a": [
+        "Mit ihr zur Schreibstube gehen",
+        "Am Schalter dolmetscht ein Schreiber. Er bestätigt nur den Empfang der Nachfrage. Louise faltet seine Antwort so klein, dass sie in ihre Schürzentasche passt.",
+        "Louise kennt jetzt die Tür, an der nach ihrer ersten Nachfrage ein Datum vermerkt wurde. Über eine Zahlung steht dort noch kein Wort."
+      ],
+      "b": [
+        "Den Weg am Hang mitgehen",
+        "Du fasst die zweite Deichsel und schiebst bis zur Bäckerei. Beim Abladen siehst du, wie wenig Mehl Louise jetzt auf einmal fahren kann. Die Quittung steckt sie wieder ein.",
+        "Der Bäcker hebt Louise inzwischen die kleinen Säcke auf. Bei einer einzigen Fuhre bleibt trotzdem weit mehr im Lager als früher."
+      ],
+      "ort": "Steigung vor der Dorfbäckerei",
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Ein Stall, zwei Rechnungen",
+      "text": "Louise hat dich zu sich gebeten. In der Küche liegt das Schubkarrenrad zum Flicken. Der Mann vom Depot hat in seinem Heft nur Platz für den Wert eines Pferdes. Louise will, dass du ihr erklärst, warum ihre eigenen Zahlen viel höher sind. Als du die Rechnung der Fuhrhalterin neben den Auszug aus dem Depotbuch legst, findest du in beiden dieselbe Woche.",
+      "uebung": {
+        "art": "spuren",
+        "titel": "Vergleiche, was beide Seiten zählen",
+        "felder": [
+          [
+            "Depotauszug · graue Stute",
+            "Spielakte. Eine Stute übernommen, geschätzt nach Alter und Zustand. Hinter »gezahlt« ist Platz für eine Zahl. Die Stelle ist leer."
+          ],
+          [
+            "Louises Rechnungsheft · Bäcker",
+            "Spielakte. Für die Woche vor dem 4. stehen vier Fahrten mit der Stute. In derselben Woche ein Jahr später hat Louise zu Fuß zwei kleine Säcke gebracht. Zum Hufschmied muss sie nicht mehr, ihre Schuhe brauchen neue Sohlen."
+          ]
+        ]
+      },
+      "a": [
+        "Die fehlenden Fahrten danebenstellen",
+        "Die Nachbarin übersetzt für euch. Du zeichnest die Räder eines Fuhrwerks neben die vier Fahrten. Louise zieht zwei kleine Schuhe neben die andere Zahl. »Voilà.« Das Blatt bleibt bei ihr.",
+        "Louise kann mit euren Zeichnungen noch immer zeigen, wie aus vier Fahrten zwei Säcke wurden. Der Depotschreiber hält an seiner Schätzung fest."
+      ],
+      "b": [
+        "Nach der leeren Spalte fragen",
+        "Du gehst mit Louises Frage zurück ins Depot. Die leere Spalte heißt, dass dort keine Zahlung eingetragen ist. Du schreibst ihr den Satz auf. Einen Auszahlungstag kannst du ihr nicht nennen.",
+        "Louise hat deine Auskunft zum leeren Zahlungsfeld aufbewahrt. Jedes Mal, wenn sie das Heft öffnet, findet sie diesen Satz."
+      ],
+      "ort": "Louises Küche"
+    },
+    {
+      "titel": "Die zweite Unterschrift",
+      "text": "Louises Tochter Madeleine ist nun groß genug, den Handwagen mit anzuschieben. Sie holt dich ans Stalltor, weil du bei der Abholung dabei warst. Der Bäcker bietet ihrer Mutter regelmäßige Arbeit im Laden. Ihm ist daran gelegen, dass jemand anderes die schweren Säcke holt. Louise würde lieber weiter selbst fahren. Auf dem Tisch liegt ihr Heft, daneben ein gespitzter Stift.",
+      "a": [
+        "Den Bäcker zum Stalltor bitten",
+        "Er sieht, wie kurz der Handwagen ist, und verspricht kleinere Säcke gegen denselben Fuhrlohn. Louise bittet Madeleine, die erste Lieferung mit aufzuschreiben.",
+        "Madeleine hat die kleinen Lieferungen während des ganzen Winters eingetragen. An Regentagen reicht der Fuhrlohn kaum für trockene Schuhe."
+      ],
+      "b": [
+        "Louise nach der Arbeit im Laden fragen",
+        "Die Nachbarin übersetzt eure Fragen. Für drei Tage in der Woche kommt Louise mit dem Bäcker überein. Sie legt den Ladenschlüssel an den Nagel, an dem früher Grises Halfter hing.",
+        "Louise hat im Laden regelmäßig verdient. Madeleine hat inzwischen gelernt, allein mit dem leeren Handwagen die enge Tür zum Hof zu nehmen."
+      ],
+      "ort": "Hof der Fuhrhalterin",
+      "vertiefung": {
+        "ort": "Louises Hof",
+        "titel": "Ein Wort im Wasserfleck",
+        "text": "Nach einem Platzregen hängt Louises Quittung zum Trocknen an einem Faden. Madeleine hat mit ihrem Ärmel einen Tropfen erwischt. Die Tinte hat einen Hof bekommen. Gerade das Wort über der Summe lässt sich kaum noch lesen. Die Schätzung steht fest. Eine bezahlte Summe würde etwas anderes bedeuten.",
+        "a": [
+          "Mit Madeleine beide Wörter aufschreiben",
+          "»Geschätzt« und »bezahlt«. Du legst zwei Zettel auf den Tisch. Madeleine fragt für jeden nach dem französischen Wort, bis sie ihn selbst beschriften kann. Die Quittung lässt sie hängen, bis sie trocken ist.",
+          "Madeleine hat die zwei Zettel in ihr Heft geklebt. Sie kann nun selbst erklären, was die Summe auf der Quittung bedeutet."
+        ],
+        "b": [
+          "Louises Abschrift dazulegen",
+          "Louise bringt ihr Heft. Du schreibst neben den Wasserfleck auf ein eigenes Blatt, was im Heft noch deutlich steht. Beide Frauen lesen deine Ergänzung, ehe du gehst.",
+          "Deine Ergänzung zu dem Wasserfleck ist im Heft geblieben. Den alten Beleg und deine spätere Notiz kann Louise einzeln vorzeigen."
+        ]
+      },
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": -1
+      }
+    },
+    {
+      "titel": "Der letzte Blick durchs Stalltor",
+      "text": "Die deutsche Besatzung rückt ab. Vor dem Depot hängen die Türen schief. Einer behauptet, er habe Louises Stute noch im Sommer gesehen. Eine graue sei es gewesen. Mehr weiß er nicht. Du hast Louise gerade deine Heimatanschrift auf einen Umschlag geschrieben. Sie drückt dir den Bleistift in die Hand und wartet. Dein eigener Name steht seit vier Jahren unter dem ersten Blatt.",
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Den Verlauf der weißen Blesse könntest du noch heute zeichnen. Der Mann aus dem Depot erinnert sich an keinen Streifen.",
+        "b": "Du fragst nach Grises linkem Ohr. Der Mann hat die graue Stute nur von hinten gesehen."
+      },
+      "a": [
+        "Das Gerücht ausdrücklich als Gerücht übergeben",
+        "Die Nachbarin hilft dir beim Übersetzen. »Ein Mann erinnert sich an eine graue Stute. Ob es Ihre war, weiß er nicht.« Louise schreibt den Tag dazu. Sie will selbst entscheiden, wem sie das Blatt zeigt.",
+        "Louise hat den unsicheren Hinweis aufgehoben. Anders als deine Anschrift hat er ihr bei der Suche nach einem Zeugen nie geholfen."
+      ],
+      "b": [
+        "Nur das selbst Gesehene bezeugen",
+        "Du schreibst nieder, wie Grise aus dem Stall geführt wurde. Da endet dein Satz. Louise hält das Blatt lange fest. Dann steckt sie es zu ihrer Quittung.",
+        "Louise hat dein Blatt mit den Angaben zur Abholung aufbewahrt. Über spätere Wege der Stute enthält es kein Wort."
+      ],
+      "ort": "Stalltor beim Abzug",
+      "wirkungA": {
+        "belastung": 1
+      },
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Madeleine im Backhaus",
+          "ort": "Backhaus nahe dem Depot",
+          "text": "Während das Heer abzieht, hilft Louise ihrer Schwester im Nachbarort. Das Stalltor daheim ist zu. Madeleine hat bei der Bäckerin auf dich gewartet. Die Abschrift mit der Beschreibung von Grise hat sie unter ihrer Schürze mitgebracht. »Maman braucht das wieder.« An einer Falte fehlt inzwischen Papier. Madeleine zeigt auf die Lücke. Deine Heimatanschrift schreibst du ihr schon einmal auf die Rückseite.",
+          "a": [
+            "Madeleine das fehlende Stück diktieren lassen",
+            "Madeleine kennt die Worte ihrer Mutter über Grises linkes Ohr. Du schreibst ihr Diktat auf ein eigenes Blatt. Die beschädigte Abschrift legt sie darüber. Man sieht, wer wann ergänzt hat.",
+            "Louise und Madeleine haben die Ergänzung aus dem Backhaus bei sich behalten. Die Tochter hat unter die Worte über Grises Ohr ihren eigenen Namen gesetzt."
+          ],
+          "b": [
+            "Die Bäckerin als Zeugin anhören",
+            "»An dem Tor stand ich, als die Stute fortging.« Die Bäckerin zeigt auf Grises Namen und unterschreibt einen eigenen Satz. Für den Verlust der Fuhrhalterin gibt es nun noch jemanden, der damals zugesehen hat.",
+            "Madeleine hat ihrer Mutter die Aussage aus dem Backhaus gebracht. Die Bäckerin kann den Tag beschreiben, an dem die Stute fortgeführt wurde."
+          ],
+          "wirkungA": {
+            "rueckhalt": 1
+          },
+          "wirkungB": {
+            "belastung": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Ein Brief aus dem leeren Stall",
+      "text": "Zu Hause findest du deinen Namen in großen Buchstaben auf einem Umschlag. Madeleine hat geschrieben, ein Bekannter hat für dich übersetzt. Die Stute ist nie zurückgekommen. Louise will den Verlust anmelden. Den Wert des Tieres hat sie im Heft. Was du gesehen hast, kannst nur du ihr bestätigen. »{name}, Sie hatten uns im Hof etwas versprochen«, steht unter der Unterschrift. Die Quittung allein hat Louise ihr Auskommen nicht zurückgegeben.",
+      "rueckgriff": {
+        "jahr": 1915,
+        "a": "Du erinnerst dich an den Schalter, den Vermerk zum Empfang und das kleine gefaltete Blatt in Louises Schürzentasche.",
+        "b": "In deinen Händen sitzt noch das Gewicht des Wagens am Hang. Du hast selbst bis zur Backstube geschoben."
+      },
+      "a": [
+        "Louise eine Zeugenaussage schicken",
+        "Du schreibst über den Morgen am Stalltor und unterschreibst mit deinem vollen Namen. Louise hat jetzt außer der Quittung die erreichbare Anschrift eines Zeugen. Ob sie bezahlt wird, entscheidet sich anderswo.",
+        "Louise konnte ihre Anmeldung um die Aussage eines namentlich erreichbaren Zeugen ergänzen."
+      ],
+      "b": [
+        "Louises eigene Rechnung beilegen",
+        "Du schickst ihr eine unterschriebene Beschreibung von Handwagen und Hof. »Legen Sie Ihre Rechnung dazu. Was Sie an Arbeit verloren haben, können Sie genauer sagen als ich.« Ob das Amt ihren Verlust anerkennt, bleibt offen. Beschreiben kann Louise ihn nun mit ihren eigenen Zahlen.",
+        "Neben dem bescheinigten Wert der Stute blieb Louises Rechnung über ihre Arbeit erhalten."
+      ],
+      "ort": "Zimmer in der Heimat"
+    }
+  ]
+}

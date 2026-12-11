@@ -1,0 +1,175 @@
+{
+  "id": "landwirtschaft",
+  "person": "Hanne vom Nachbarhof",
+  "frage": "Wer behält genug Korn für die nächste Aussaat?",
+  "ort": "Die Scheunentür zwischen den beiden Höfen",
+  "jahre": [
+    {
+      "titel": "Eine Schaufel Roggen",
+      "text": "Am ersten Morgen auf dem Hof steht Hanne vom Nachbarhof vor der Scheune. Ihr Sohn Emil ist einberufen worden. Er hatte immer den Roggen für die Aussaat zur Seite gelegt. Jetzt nimmt Hanne ihre kleine blaue Schaufel und schiebt sie dir in die Hand. »{name}, ich habe heute nur Zeit für die Ernte. Versprichst du mir, dass nach dem Dreschen etwas zum Säen bleibt?« Du gibst ihr dein Wort. Hinter dir werden schon die ersten Säcke zur Mühle getragen.",
+      "a": [
+        "Einen Sack getrennt abstellen",
+        "Du hängst die blaue Schaufel an den Sack beim Türpfosten. Hanne erkennt ihren Roggen im Vorbeigehen. Beim Tragen fehlt deine Hand.",
+        "Der Sack am Türpfosten hat für Hannes Acker gereicht. Seitdem schaut sie bei jedem Besuch zuerst nach dem blauen Griff."
+      ],
+      "b": [
+        "Mit Hanne die Menge abmessen",
+        "Ihr messt mit der Schaufel ab, was ihr braucht. Die Zahl ritzt Hanne ins Holz. Ein Teil der Garben bleibt bis morgen liegen.",
+        "Am Türpfosten steht noch Hannes erste Zahl. Inzwischen kann sie den Rest im Sack selbst abschätzen, wenn sie die Schaufel eintaucht."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Der Schreiber kommt",
+      "text": "Für das Brotgetreide verlangt die Gemeinde Angaben über die Vorräte. Hanne kennt ihre Menge. Sie fürchtet, jemand könnte den Roggen für die nächste Saat mit dem Korn für die Mühle zusammenzählen. Früher ging Emil für den Hof ins Dorf. Diesmal hast du Hanne beim Trennen der Säcke geholfen. Sie bittet dich mitzugehen.",
+      "a": [
+        "Mit der Schaufel im Hof bleiben",
+        "Du zeigst dem Schreiber vor Ort, welchen Haufen ihr zur Aussaat braucht. Hanne spricht selbst. Er schreibt die Mengen auf zwei Zeilen.",
+        "Hanne kennt jetzt den Mann, der die Vorräte aufnahm. Bei Fragen kommt er zuerst an ihre Scheunentür."
+      ],
+      "b": [
+        "Hanne zur Gemeindestube begleiten",
+        "Du schreibst beide Mengen auf ein Blatt. In der Stube liest Hanne sie laut vor. Ihr müsst einen Vormittag auf dem Hof nachholen.",
+        "Hanne hebt das kleine Blatt aus der Gemeindestube im Schrank auf. Wer ihren Vorrat wissen will, kann die beiden Zeilen nachlesen."
+      ],
+      "vertiefung": {
+        "titel": "Der leere Platz am Abendbrot",
+        "text": "Am Abend nach dem Eintragen der Vorräte stellt Hanne gewohnheitsmäßig auch Emils Schale auf den Tisch. Sie braucht für die Ernte noch eine Hand. »Wen frage ich, wenn er bis zum Dreschen nicht wieder da ist?« Durch die offene Scheunentür hörst du den Nachbarn sein Werkzeug richten.",
+        "a": [
+          "Dem Nachbarn beim Dreschen helfen",
+          "Du gehst hinüber und packst einen Abend bei ihm an. Er sagt Hanne im Gegenzug einen Morgen zu. An diesem Abend bleibt ihre Schale für dich warm.",
+          "Der Nachbar hat seine Zusage eingelöst. Hanne merkt sich die Arbeitstage beider Höfe."
+        ],
+        "b": [
+          "Mit Hanne die Arbeiten aufteilen",
+          "Ihr schreibt auf, was bis morgen warten kann. Hanne möchte das Dreschen selbst führen und bittet dich für den Morgen zum Tragen.",
+          "An der Tür hängt jetzt Hannes eigene Liste. Sie weiß, welche Arbeiten ohne Emil länger dauern."
+        ]
+      },
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": 1
+      }
+    },
+    {
+      "titel": "Was noch aufgeht",
+      "text": "Nach dem Regen riecht es in Hannes Scheune muffig. Sie kippt eine Schaufel Roggen auf den Tisch. Einige Körner sind weich, andere fest. Zum ersten Mal fragt sie dich, ob es überhaupt etwas nützt, den Sack aufzuheben. Die Vorräte werden kleiner. Was heute für die Saat beiseiteliegt, fehlt in der Küche. Hanne will wissen, was an ihrem Entschluss hängt.",
+      "a": [
+        "Ein paar Körner auf feuchtes Tuch legen",
+        "Ihr legt zwei kleine Proben ans Fenster. Nach Tagen sieht Hanne, aus welcher Reihe mehr Keime kommen. Während ihr wartet, bleibt der ganze Sack stehen.",
+        "Hanne hat das Keimtuch gewaschen und gefaltet. Den Roggen für dieses Frühjahr hat sie nach den beiden Proben ausgewählt."
+      ],
+      "b": [
+        "Mit Hanne zur Nachbarin gehen",
+        "Die Nachbarin vergleicht eure Körner mit ihren trockenen. Für eine kleine Fläche überlässt sie Hanne einen Teil ihrer Saat. Die drei Höfe teilen jetzt auch das Risiko.",
+        "Die erste Reihe wächst aus dem Roggen der Nachbarin. Drei Höfe kommen an Hannes Feld vorbei, um zu sehen, wie sie steht."
+      ],
+      "uebung": {
+        "art": "spuren",
+        "titel": "Den Sack öffnen",
+        "felder": [
+          [
+            "Unter Hannes Hand",
+            "Hanne zerdrückt eines der weichen Körner. »Wenn ich die ganze Reihe damit säe und sie bleibt leer, war das Warten umsonst.«"
+          ],
+          [
+            "Unter dem Scheunenfenster",
+            "Die Nachbarin zeigt auf die trockene Kruste am Sack. Sie glaubt, dass nur eine Seite nass geworden ist. Von außen lässt sich der Schaden kaum abschätzen."
+          ]
+        ]
+      },
+      "wirkungA": {
+        "versorgung": -1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "ort": "Hannes Scheune"
+    },
+    {
+      "titel": "Der Schein am Haken",
+      "text": "An der Scheunentür klebt ein Zettel mit der Menge, die zur Ablieferung bereitstehen soll. Hannes neue Nachbarin Minna übernimmt die Fahrt zur Sammelstelle. Sie will alles auf einmal aufladen, weil ihr Zugtier nur heute frei ist. Ein Teil der Säcke ist noch ungemessen. »Warte einen Augenblick, {name}.« Hanne stellt die blaue Schaufel quer auf den Wagen.",
+      "a": [
+        "Mit Minna nachmessen",
+        "Zu dritt leert und füllt ihr die Säcke. Minna kommt spät zur Sammelstelle. Hanne weiß am Abend, wie viel bei ihr geblieben ist.",
+        "Der Wagen hat bei der nächsten Fahrt einen Strich für jeden gemessenen Sack. Minna lässt den letzten Platz frei, bis Hanne nickt."
+      ],
+      "b": [
+        "Mit dem Zettel zur Sammelstelle gehen",
+        "Du klärst dort, welche Menge heute erwartet wird. Minna fährt zuerst mit dem abgemessenen Teil. Eine zweite Fahrt kostet sie einen halben Tag.",
+        "Minna hat den zweiten Weg noch in den Knochen. Bevor sie wieder anspannt, schickt sie dir den Zettel zum Lesen."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "versorgung": -1
+      }
+    },
+    {
+      "titel": "Emils Handschrift",
+      "text": "Im November kommt eine Karte von Emil. Er lebt und will nach Hause, weiß aber noch keinen Tag. Hanne hält die Karte unter das Scheunenfenster. Seit vier Jahren hat sie entschieden, wann gemessen und gesät wird. »Er schreibt, ich kann ihm seinen Platz wieder freimachen, {name}. Welchen Platz meint er?« Sie fragt dich, ob du ihr beim Antworten hilfst.",
+      "a": [
+        "Hanne ihren Alltag schildern lassen",
+        "Du schreibst nach ihrem Diktat von den Säcken und den Fahrten. Unter den Brief setzt sie selbst ihren Namen. Emil wird beim Lesen Zeit brauchen.",
+        "Hanne erkennt ihren Brief in Emils Antwort wieder. Er fragt sie nach dem nassen Sack und nach dem Mann mit der Liste."
+      ],
+      "b": [
+        "Emil zur ersten Aussaat einladen",
+        "Du hältst das Papier, Hanne schreibt. Sie lädt Emil ein, bei der Aussaat neben ihr zu gehen. Wer an welchem Ende anfängt, will sie am Feld klären.",
+        "Emil hat die Einladung gefaltet im Mantel. Wenn er von daheim spricht, sagt er jetzt, Hanne warte zur Aussaat auf ihn."
+      ],
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Die letzte Zeile",
+          "text": "Der Müller hat nach Hanne geschickt. Als du mit ihr zur Mühle kommst, steht ihr Sohn Emil vor der Waage. Auf dem Heimweg ist er schon dort abgestiegen. Hanne stellt die blaue Schaufel auf den Tisch. »Du warst dabei, {name}, als ich die erste Zahl ins Holz geritzt habe. Jetzt soll ich dem Müller sagen, wer künftig unsere Säcke abholt.« Emil sieht müde aus. Er hört zu und sagt nichts.",
+          "a": [
+            "Hanne den Eintrag selbst machen lassen",
+            "Du rückst das Tintenfass zu Hanne. Sie schreibt ihren Namen vor den von Emil. Der Müller weiß jetzt, wen er zuerst fragen muss. Emil will die Zahlen an der Scheunentür sehen.",
+            "Emil hat die erste Nacht daheim durchgeschlafen. Am Morgen fragt er Hanne, was die beiden Namen im Buch der Mühle für ihre Arbeit bedeuten."
+          ],
+          "b": [
+            "Mit Emil einen Sack zurücktragen",
+            "Du nimmst den Sack an einem Ende. Auf dem kurzen Weg erzählst du Emil von Hannes Maß. Als ihr zurückkommt, bittet er sie, ihm die Schaufel für die Aussaat zu zeigen.",
+            "Seit eurem Gang von der Mühle kommt Emil mit, wenn Hanne den Vorrat misst. Die blaue Schaufel hängt weiterhin an ihrem Platz."
+          ],
+          "ort": "Am Tisch der Dorfmühle",
+          "wirkungA": {
+            "rueckhalt": 1
+          },
+          "wirkungB": {
+            "belastung": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Wessen Hand am Sack ist",
+      "text": "Emil steht wieder in der Scheunentür. Er greift nach der kleinen Schaufel und fährt mit dem Daumen die Zahlen am Holz nach. Hanne schaut von ihm zu dir. »Du wolltest darauf achten, dass etwas zum Säen bleibt. Wer von uns trägt den Sack nun hinaus?« Draußen ist der Abend mild genug für eine erste Reihe.",
+      "a": [
+        "Hanne das Maß nehmen lassen",
+        "Hanne greift selbst nach der Schaufel. Sie zeigt Emil, wie tief sie für den ersten Acker hineinfassen muss. Du trägst den Sack zur Tür. Das Korn für morgen liegt in ihrer Hand.",
+        "Hanne nahm selbst das Maß für die Aussaat."
+      ],
+      "b": [
+        "Mit beiden eine Reihe säen",
+        "Du schlägst vor, die erste Reihe gemeinsam abzuschreiten. Hanne misst, Emil trägt, du ziehst die Furche. Noch am Feldrand verabreden sie, wer die zweite Reihe übernimmt.",
+        "Hanne und Emil teilten sich die erste Aussaat."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Genau hier hing damals die Schaufel an dem Sack, den du vom Korn für die Mühle getrennt hast.",
+        "b": "Neben dem Riegel ist noch die erste Zahl zu lesen, die Hanne eingeritzt hat, als ihr zusammen das Saatgut abgemessen habt."
+      },
+      "ort": "An der Scheunentür vor der Aussaat"
+    }
+  ]
+}

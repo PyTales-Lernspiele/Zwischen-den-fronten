@@ -30,10 +30,12 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import de.pytales.zdf.engine.rolle
 import de.pytales.zdf.engine.GameEngine
 import de.pytales.zdf.engine.GamePhase
 import de.pytales.zdf.model.WertSchluessel
 import de.pytales.zdf.ui.components.ArchivTrennlinie
+import de.pytales.zdf.ui.components.QuellenEinordnungBox
 import de.pytales.zdf.ui.components.archivUeberschrift
 import de.pytales.zdf.ui.state.SpielUiState
 import de.pytales.zdf.ui.state.UiStateMapper
@@ -63,6 +65,8 @@ fun KapitelAbschlussScreen(
     val zeigeRandLeiste = uiState.kopfleisteEingeklappt && metrik.kopfNebeneinander
     val gameState = uiState.gameState
 
+    val rolle = engine.content.rolle(gameState)
+    val letzteWahl = gameState.protokoll.lastOrNull { it.jahr == gameState.jahr && it.station.isNotBlank() }
     val abschlussUi = remember(engine, phase, gameState.pfad, gameState.werte) {
         UiStateMapper.mapKapitelAbschluss(
             content = engine.content,
@@ -167,6 +171,10 @@ fun KapitelAbschlussScreen(
                                         )
                                     }
 
+                                    phase.kapitel.rueckblickQuelle?.let { beleg ->
+                                        QuellenEinordnungBox(UiStateMapper.mapQuelle(beleg), "jahr_${phase.kapitel.jahr}")
+                                    }
+
                                     // Ruhiges persönliches Jahresende-Zitat
                                     Row(
                                         modifier = Modifier
@@ -199,14 +207,14 @@ fun KapitelAbschlussScreen(
                                     verticalArrangement = Arrangement.spacedBy(12.dp),
                                 ) {
                                     BogenHinweisNotiz(
-                                        titel = "Dein Ziel in diesem Jahr",
-                                        text = abschlussUi.leitfrage,
+                                        titel = rolle?.person ?: "Dein Ziel in diesem Jahr",
+                                        text = rolle?.frage?.replace("{name}", gameState.person?.vorname.orEmpty()) ?: abschlussUi.leitfrage,
                                         hervorgehoben = false,
                                     )
 
                                     BogenHinweisNotiz(
-                                        titel = "Was ${abschlussUi.jahr} kippt · ${abschlussUi.pfadMarke}",
-                                        text = abschlussUi.kipppunkt,
+                                        titel = letzteWahl?.wahl ?: "Was ${abschlussUi.jahr} kippt · ${abschlussUi.pfadMarke}",
+                                        text = letzteWahl?.nachklang?.text ?: abschlussUi.kipppunkt,
                                         hervorgehoben = true,
                                     )
                                 }

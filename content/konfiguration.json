@@ -216,14 +216,14 @@
       "bezeichnung": "Kurzer Verlauf",
       "zielzahl": 8,
       "nurKern": true,
-      "umfang": "Acht Entscheidungen entlang der wichtigsten Stationen von 1914 bis 1918, dazu der Epilog 1919.",
+      "umfang": "Vom ersten Morgen 1914 bis ins Jahr 1919. Jedes Jahr führt deine Geschichte weiter.",
       "dauer": "Etwa 15 bis 20 Minuten. Passt in eine Einzelstunde mit Zeit für den Lebenslauf."
     },
     "lang": {
       "bezeichnung": "Langer Verlauf",
       "zielzahl": 11,
       "nurKern": false,
-      "umfang": "Elf Entscheidungen aus dem gesamten Vorrat von 1914 bis 1918, dazu zwei im Epilog 1919.",
+      "umfang": "Du spielst dieselben Jahre und nimmst dir unterwegs mehr Zeit für Begegnungen und Aufgaben aus deinem Alltag.",
       "dauer": "Etwa 25 bis 35 Minuten. Ideal für eine Doppelstunde oder Vertiefung."
     }
   },
@@ -237,8 +237,8 @@
       },
       {
         "id": "spielstand",
-        "satz": "Es gibt keinen Spielstand.",
-        "mehr": "Du kannst nicht speichern und nicht laden: Ein Durchgang wird von Anfang bis Ende in einem Zug gespielt."
+        "satz": "Dein Durchgang bleibt auf diesem Gerät.",
+        "mehr": "Beim nächsten Öffnen spielst du an derselben Stelle weiter. In den Einstellungen kannst du deinen Durchgang zurücksetzen."
       },
       {
         "id": "antwort",

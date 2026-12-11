@@ -1,0 +1,54 @@
+# Spielprobe · Zwischen den Fronten
+
+## Was beim Spielen auffiel
+
+Die Ausgangsfassung im Commit `d61af10` wurde über den Spielcontroller bis zum regulären Ende gespielt, jeweils einmal in Kurz- und Langfassung für Front, Etappe und Heimat. Im vorhandenen Web-Build wurden außerdem zwei reguläre Einstiege mit Chromium durchgespielt. Beim Haushalt (Arbeiterschaft, 35 Jahre) folgte der Abschied von einem Mann, den die Figur im Spiel noch nie getroffen hatte. Der Weg endete 1918 im Zusammenbruch. Der Lazarettdienst (Bürgertum, 18 Jahre, Entscheidung für die Heimat) führte über austauschbare Versorgungsszenen zum Hungertod 1917.
+
+| Gespielte Figur im alten Kurzmodus | Beobachtung |
+| --- | --- |
+| Gustav Keßler an der Front | 1915, 1916 und 1918 wählte er während des Beschusses „Einen Brief schreiben“. Jedes Mal schrieb er dieselben drei Seiten. Weder die Person, die sie las, noch deren Antwort kam vor. |
+| Viktoria von Quernheim im Etappenlazarett | 1916 wählte sie „Am Zaun vorbeigehen“. 1918 erklärte das Spiel ihre Versetzung in den Innendienst mit ihrer Erschöpfung beim Tragen am Verwundetenzug. Im Durchlauf hatte sie den Zaun nie überschritten. |
+
+## Ein Übergang zum Nachspielen
+
+Mit der Unterrichts-Direktwahl zur Front, männlich, 35 Jahre, Rufname **Jona**. Am ersten Morgen bindet Jonas Schwester Lene einen roten Faden um leere Karten. Sie bittet Jona, ihr ein Beispiel zu zeigen. Wer „Mit dem Datum anfangen“ wählt, erfährt 1916 beim Öffnen von zwei Umschlägen, was Lene anhand des Datums wissen konnte. Ihre erste Nachricht schrieb sie, bevor Jonas Dezemberkarte bei ihr eintraf. Wer „Einen Augenblick erzählen“ wählt, hat über einen Becher geschrieben. Lene erkennt die Handschrift wieder, kann die Nachricht aber zeitlich kaum einordnen.
+
+1919 legt Lene die Karte vom 6. Februar 1915 auf den Tisch. Wer ihr vom Wachliegen erzählt hatte, hört, dass sie diesen Brief für sich behielt. Wer vom geteilten Apfel geschrieben hatte, sieht die vom Vorlesen glänzende Stelle. Die Entscheidung über diese Karte steht im eigenen Protokoll und lässt sich mit Lenes Erinnerung vergleichen.
+
+Die beiden Umschläge und Lenes Worte sind Spieltexte. Franz Marc zählt im Brief vom 22. September 1914 eingetroffene Päckchen und fehlende Briefe auf. Diese Beobachtung trägt das historische Motiv der verzögerten Nachrichten. [Franz Marc, Briefe, Aufzeichnungen und Aphorismen, Band I, S. 8–9](https://www.gutenberg.org/files/53845/53845-h/53845-h.htm#chapter-1-8)
+
+## Wege durch die überarbeitete Fassung
+
+Die beiden Spalten geben die Titel der tatsächlich erreichbaren unterschiedlichen Begegnungen an. In beiden Durchläufen bleiben Herkunft, Geschlecht, Alter, Rufname und Zufallsstart gleich. Ein Weg wählt durchgehend die erste, der andere die zweite Antwort. Beide kehren 1919 zur Frage des ersten Morgens zurück.
+
+| Rolle | Gegenüber am ersten Morgen | Verzweigung | Erster Weg | Zweiter Weg |
+| --- | --- | --- | --- | --- |
+| Musketier | Lene, deine Schwester | 1917 | Etwas, das hierbleibt | Die Delle im Becher |
+| Offiziersaspirant | Julius, Fotografengeselle und Soldat | 1918 | Julius gibt das Bild zurück | Ein anderer Blick auf Ferdinand |
+| Militärischer Etappendienst | Louise Darras, Fuhrhalterin | 1918 | Der letzte Blick durchs Stalltor | Madeleine im Backhaus |
+| Lazarettdienst | Anton und seine Schwester Ida | 1917 | Wer darf das wissen? | Die vielen Rückadressen |
+| Rüstungsbetrieb | Lene und ihr Sohn Paul | 1917 | Der freie Stuhl | Wenn das Fenster dunkel bleibt |
+| Hof und Feld | Hanne vom Nachbarhof | 1918 | Emils Handschrift | Die letzte Zeile |
+| Kontor und Amtsstube | Rebekka Salomon | 1918 | Ein Brief ohne Entlassungstag | Jemand, der die Stufen kennt |
+| Haushalt und Heimarbeit | Tante Rosa | 1917 | Der Henkel ist ab | Die Kanne bei Mieke |
+| Kriegsfürsorge | Luise aus der Vereinsküche | 1918 | Bertas eigener Dienst | Drei Töpfe vor einer Tür |
+
+## Technische Spielproben
+
+| Prüfung | Beobachtung |
+| --- | --- |
+| Desktop-JVM und Android-Unit | 75 bzw. 73 bestandene Prüfungen. Darunter sind alle neun Rollen, die Verlegung ins Etappenlazarett sowie der reguläre Offizierseinstieg mit Musterung. |
+| Rufname und Spielstand | „Jona“ erscheint beim Kennenlernen. Ein Kaltstart mit dem gespeicherten Stand erhält die Figur, Entscheidungen, geöffnete Szene und Einstellung für reduzierte Animationen. Bei „Lîse-Marie“ bleiben Sonderzeichen und Bindestrich erhalten. |
+| Versorgung im Haushalt | Beide Wege und beide Kontakte kombiniert. Nach Wahl des Weges neu geladen. Jede der vier Kombinationen führte zu ihrem eigenen Ergebnis. |
+| Erreichbarkeit | Für jede Kombination aus Herkunft, Geschlecht, Alter und angebotener Erwerbslage über die direkte Heimatwahl mindestens einen Weg bis 1919 gefunden. Bei 12.000 Durchläufen beider Modi kamen alle vorgesehenen persönlichen Enden der direkt gestarteten Rollen vor. |
+| Vorzeitiges Ende | Arbeiterschaft, 35, Haushalt, langer Verlauf. Den ersten Gang zu Rosa selbst übernehmen, 1915 für sie anstehen und auf der ergänzenden Brotkarte den eigenen Anteil abgeben. Der Weg endet mit aufgebrauchten Vorräten. Das Auffangnetz und der erreichte Lebenslauf bleiben zugänglich. |
+
+Die Versorgungsaufgabe folgt der Erfahrung, dass eine Brotkarte den Zugriff auf eine bestimmte Menge ermöglichte. Sie sparte den Menschen den Weg in die Schlange nicht. Mary Ethel McAuley beschreibt die Berliner Brotkarte aus eigener Anschauung. [Germany in War Time, 1917, S. 49–53](https://www.gutenberg.org/files/46186/46186-h/46186-h.htm#Page_49)
+
+## Reproduzieren
+
+```sh
+python3 tools/validate_content.py --require-all-stufe1
+./gradlew :composeApp:desktopTest :composeApp:testDebugUnitTest
+./gradlew :composeApp:composeCompatibilityBrowserDistribution
+```

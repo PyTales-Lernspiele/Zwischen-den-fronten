@@ -17,18 +17,21 @@ import de.pytales.zdf.ui.theme.Schriftgroesse
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.update
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.Transient
 
 /**
  * Zwischenstand der Auswahl auf dem Bildschirm `HerkunftWahl`, bevor die Figur
  * verbindlich erzeugt wird (gestraffter 2–3-Klick-Einstieg).
  */
 @Immutable
+@Serializable
 data class HerkunftEntwurf(
     val herkunftId: String? = null,
     val geschlecht: Geschlecht? = null,
     val alter: Int? = null,
     val direktwahlPfad: Pfad? = null,
+    val rufname: String = "",
 ) {
     fun istVollstaendig(direktwahlAktiv: Boolean): Boolean =
         herkunftId != null &&
@@ -61,6 +64,7 @@ enum class ZurueckErgebnis {
  * Unveränderlicher Gesamt-UI-Zustand rund um [GameState] und globale UI-Einstellungen.
  */
 @Immutable
+@Serializable
 data class SpielUiState(
     val gameState: GameState,
     val schriftgroesse: Schriftgroesse = Schriftgroesse.MITTEL,
@@ -70,15 +74,16 @@ data class SpielUiState(
     /** Kurze Archiv-Klangeffekte (Papier, Stift, Stempel); unabhängig von der Hintergrundmusik. */
     val klaengeAktiv: Boolean = true,
     val kopfleisteEingeklappt: Boolean = false,
-    val einstellungenOffen: Boolean = false,
-    val grundsaetzeOffen: Boolean = false,
-    val aufgeklappteGrundsaetze: Set<String> = emptySet(),
-    val ausgewaehlterWert: WertSchluessel? = null,
-    val emotionDetailsOffen: Boolean = false,
-    val verlassenDialogOffen: Boolean = false,
+    @Transient val einstellungenOffen: Boolean = false,
+    @Transient val grundsaetzeOffen: Boolean = false,
+    @Transient val aufgeklappteGrundsaetze: Set<String> = emptySet(),
+    @Transient val ausgewaehlterWert: WertSchluessel? = null,
+    @Transient val emotionDetailsOffen: Boolean = false,
+    @Transient val verlassenDialogOffen: Boolean = false,
     val herkunftEntwurf: HerkunftEntwurf = HerkunftEntwurf(),
     val ausgewaehlterErwerbId: String? = null,
     val auffangnetzBestaetigt: Boolean = false,
+    @Transient val speicherHinweis: String? = null,
 ) {
     val istImAuffangnetz: Boolean
         get() {
@@ -123,7 +128,7 @@ data class SpielUiState(
  *
  * Setzt die pädagogischen Leitplanken strikt durch:
  * - **Kein Zurück:** Alle Spielschritte laufen ausschließlich vorwärts durch die [GamePhase]-Kette.
- * - **Kein Speichern/Laden:** Ein Durchgang wird von Anfang bis Ende in einem Zug gespielt.
+ * - Speichert abgeschlossene Spielschritte und begonnene Übungen auf dem jeweiligen Gerät.
  * - **Genau zwei Entscheidungen:** Nur die zwei Optionen (Index 0 oder 1) des aktuellen Ereignisses sind wählbar.
  * - **Robuste Phasen-Prüfung:** Doppelklicks oder phasenfremde Aufrufe werden sicher ignoriert (`false`),
  *   statt den Durchgang abzubrechen.
@@ -135,6 +140,7 @@ class SpielController(
     initialAudioAktiv: Boolean = false,
     initialAudioLautstaerke: Float = AudioRegelwerk.STANDARD_LAUTSTAERKE,
     initialKopfleisteEingeklappt: Boolean = false,
+    private val speicher: SpielstandSpeicher? = null,
 ) {
     constructor(
         content: GameContent,
@@ -144,8 +150,10 @@ class SpielController(
         initialAudioAktiv: Boolean = false,
         initialAudioLautstaerke: Float = AudioRegelwerk.STANDARD_LAUTSTAERKE,
         initialKopfleisteEingeklappt: Boolean = false,
+        speicher: SpielstandSpeicher? = null,
     ) : this(
         engine = GameEngine(content, random),
+        speicher = speicher,
         initialSchriftgroesse = initialSchriftgroesse,
         initialReduzierteAnimationen = initialReduzierteAnimationen,
         initialAudioAktiv = initialAudioAktiv,
@@ -156,16 +164,44 @@ class SpielController(
     val content: GameContent
         get() = engine.content
 
-    private val _uiState = MutableStateFlow(
-        SpielUiState(
-            gameState = engine.neuesSpiel(),
-            schriftgroesse = initialSchriftgroesse,
-            reduzierteAnimationen = initialReduzierteAnimationen,
-            audioAktiv = initialAudioAktiv,
-            audioLautstaerke = AudioRegelwerk.begrenzeLautstaerke(initialAudioLautstaerke),
-            kopfleisteEingeklappt = initialKopfleisteEingeklappt,
-        ),
+    private val startZustand = SpielUiState(
+        gameState = engine.neuesSpiel(),
+        schriftgroesse = initialSchriftgroesse,
+        reduzierteAnimationen = initialReduzierteAnimationen,
+        audioAktiv = initialAudioAktiv,
+        audioLautstaerke = AudioRegelwerk.begrenzeLautstaerke(initialAudioLautstaerke),
+        kopfleisteEingeklappt = initialKopfleisteEingeklappt,
     )
+
+    private var letzterSpielstand: String? = null
+    private val _uiState = MutableStateFlow(
+        runCatching {
+            speicher?.lesen()?.let { text ->
+                Spielstand.dekodieren(text).also { letzterSpielstand = text }
+            } ?: startZustand
+        }.getOrElse { startZustand.copy(speicherHinweis = "Der letzte Spielstand konnte nicht geladen werden.") }
+    )
+
+    // Schreiben und Veröffentlichen erfolgen im selben UI-Aufruf, auch direkt vor einem Reload.
+    private var zustand: SpielUiState
+        get() = _uiState.value
+        set(neu) {
+            val fehler = runCatching {
+                if (speicher != null) {
+                    val text = Spielstand.kodieren(neu)
+                    if (text != letzterSpielstand) {
+                        speicher.schreiben(text)
+                        letzterSpielstand = text
+                    }
+                }
+            }.isFailure
+            val hinweis = if (fehler) "Das Gerät konnte diesen Spielstand nicht sichern." else null
+            _uiState.value = neu.copy(speicherHinweis = hinweis)
+        }
+
+    private fun aendereZustand(aenderung: (SpielUiState) -> SpielUiState) {
+        zustand = aenderung(zustand)
+    }
 
     val uiState: StateFlow<SpielUiState> = _uiState.asStateFlow()
 
@@ -177,48 +213,48 @@ class SpielController(
     // -------------------------------------------------------------------------
 
     fun setzeSchriftgroesse(schriftgroesse: Schriftgroesse) {
-        _uiState.update { it.copy(schriftgroesse = schriftgroesse) }
+        aendereZustand { it.copy(schriftgroesse = schriftgroesse) }
     }
 
     fun setzeReduzierteAnimationen(aktiv: Boolean) {
-        _uiState.update { it.copy(reduzierteAnimationen = aktiv) }
+        aendereZustand { it.copy(reduzierteAnimationen = aktiv) }
     }
 
     fun toggleReduzierteAnimationen() {
-        _uiState.update { it.copy(reduzierteAnimationen = !it.reduzierteAnimationen) }
+        aendereZustand { it.copy(reduzierteAnimationen = !it.reduzierteAnimationen) }
     }
 
     fun setzeAudioAktiv(aktiv: Boolean) {
-        _uiState.update { it.copy(audioAktiv = aktiv) }
+        aendereZustand { it.copy(audioAktiv = aktiv) }
     }
 
     fun toggleAudioAktiv() {
-        _uiState.update { it.copy(audioAktiv = !it.audioAktiv) }
+        aendereZustand { it.copy(audioAktiv = !it.audioAktiv) }
     }
 
     fun setzeKlaengeAktiv(aktiv: Boolean) {
-        _uiState.update { it.copy(klaengeAktiv = aktiv) }
+        aendereZustand { it.copy(klaengeAktiv = aktiv) }
     }
 
     fun toggleKlaengeAktiv() {
-        _uiState.update { it.copy(klaengeAktiv = !it.klaengeAktiv) }
+        aendereZustand { it.copy(klaengeAktiv = !it.klaengeAktiv) }
     }
 
     fun setzeAudioLautstaerke(lautstaerke: Float) {
         val begrenzt = AudioRegelwerk.begrenzeLautstaerke(lautstaerke)
-        _uiState.update { it.copy(audioLautstaerke = begrenzt) }
+        aendereZustand { it.copy(audioLautstaerke = begrenzt) }
     }
 
     fun setzeKopfleisteEingeklappt(eingeklappt: Boolean) {
-        _uiState.update { it.copy(kopfleisteEingeklappt = eingeklappt) }
+        aendereZustand { it.copy(kopfleisteEingeklappt = eingeklappt) }
     }
 
     fun toggleKopfleisteEingeklappt() {
-        _uiState.update { it.copy(kopfleisteEingeklappt = !it.kopfleisteEingeklappt) }
+        aendereZustand { it.copy(kopfleisteEingeklappt = !it.kopfleisteEingeklappt) }
     }
 
     fun einstellungenOeffnen() {
-        _uiState.update {
+        aendereZustand {
             it.copy(
                 einstellungenOffen = true,
                 grundsaetzeOffen = false,
@@ -231,14 +267,14 @@ class SpielController(
     fun einstellungenSchliessen(): Boolean {
         val aktuell = _uiState.value
         if (!aktuell.einstellungenOffen) return false
-        _uiState.value = aktuell.copy(einstellungenOffen = false)
+        zustand = aktuell.copy(einstellungenOffen = false)
         return true
     }
 
     fun grundsaetzeOeffnen(): Boolean {
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.Start) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             grundsaetzeOffen = true,
             einstellungenOffen = false,
         )
@@ -248,12 +284,12 @@ class SpielController(
     fun grundsaetzeSchliessen(): Boolean {
         val aktuell = _uiState.value
         if (!aktuell.grundsaetzeOffen) return false
-        _uiState.value = aktuell.copy(grundsaetzeOffen = false)
+        zustand = aktuell.copy(grundsaetzeOffen = false)
         return true
     }
 
     fun waehleWertErklaerung(schluessel: WertSchluessel?) {
-        _uiState.update {
+        aendereZustand {
             it.copy(
                 ausgewaehlterWert = schluessel,
                 emotionDetailsOffen = if (schluessel != null) false else it.emotionDetailsOffen,
@@ -262,7 +298,7 @@ class SpielController(
     }
 
     fun setzeEmotionDetailsOffen(offen: Boolean) {
-        _uiState.update {
+        aendereZustand {
             it.copy(
                 emotionDetailsOffen = offen,
                 ausgewaehlterWert = if (offen) null else it.ausgewaehlterWert,
@@ -277,7 +313,7 @@ class SpielController(
     fun schliesseErklaerKarten(): Boolean {
         val aktuell = _uiState.value
         if (!aktuell.hatOffeneErklaerKarte) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
         )
@@ -297,22 +333,22 @@ class SpielController(
         val aktuell = _uiState.value
         return when {
             aktuell.verlassenDialogOffen -> {
-                _uiState.value = aktuell.copy(verlassenDialogOffen = false)
+                zustand = aktuell.copy(verlassenDialogOffen = false)
                 ZurueckErgebnis.DIALOG_GESCHLOSSEN
             }
 
             aktuell.einstellungenOffen -> {
-                _uiState.value = aktuell.copy(einstellungenOffen = false)
+                zustand = aktuell.copy(einstellungenOffen = false)
                 ZurueckErgebnis.DIALOG_GESCHLOSSEN
             }
 
             aktuell.grundsaetzeOffen -> {
-                _uiState.value = aktuell.copy(grundsaetzeOffen = false)
+                zustand = aktuell.copy(grundsaetzeOffen = false)
                 ZurueckErgebnis.DIALOG_GESCHLOSSEN
             }
 
             aktuell.hatOffeneErklaerKarte -> {
-                _uiState.value = aktuell.copy(
+                zustand = aktuell.copy(
                     ausgewaehlterWert = null,
                     emotionDetailsOffen = false,
                 )
@@ -322,7 +358,7 @@ class SpielController(
             aktuell.gameState.phase is GamePhase.Start -> ZurueckErgebnis.SYSTEM_STANDARD
 
             else -> {
-                _uiState.value = aktuell.copy(verlassenDialogOffen = true)
+                zustand = aktuell.copy(verlassenDialogOffen = true)
                 ZurueckErgebnis.SICHERHEITSABFRAGE_GEOEFFNET
             }
         }
@@ -331,7 +367,7 @@ class SpielController(
     fun verlassenDialogSchliessen(): Boolean {
         val aktuell = _uiState.value
         if (!aktuell.verlassenDialogOffen) return false
-        _uiState.value = aktuell.copy(verlassenDialogOffen = false)
+        zustand = aktuell.copy(verlassenDialogOffen = false)
         return true
     }
 
@@ -343,7 +379,7 @@ class SpielController(
     fun durchgangNachBestaetigungVerlassen(): Boolean {
         val aktuell = _uiState.value
         if (!aktuell.verlassenDialogOffen) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = engine.neuesSpiel(
                 modus = aktuell.gameState.modus,
                 direktwahlAktiv = aktuell.gameState.direktwahlAktiv,
@@ -367,7 +403,7 @@ class SpielController(
     fun waehleModus(modus: SpielModus): Boolean {
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.Start) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = engine.neuesSpiel(
                 modus = modus,
                 direktwahlAktiv = aktuell.gameState.direktwahlAktiv,
@@ -381,7 +417,7 @@ class SpielController(
         if (aktuell.gameState.phase !is GamePhase.Start) return false
         val erlaubt = content.herkunft.direktwahlOption.aktiv
         val effektiv = aktiv && erlaubt
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = engine.neuesSpiel(
                 modus = aktuell.gameState.modus,
                 direktwahlAktiv = effektiv,
@@ -401,7 +437,7 @@ class SpielController(
         } else {
             aktuell.aufgeklappteGrundsaetze + grundsatzId
         }
-        _uiState.value = aktuell.copy(aufgeklappteGrundsaetze = neu)
+        zustand = aktuell.copy(aufgeklappteGrundsaetze = neu)
         return true
     }
 
@@ -413,7 +449,7 @@ class SpielController(
             modus = aktuell.gameState.modus,
             direktwahlAktiv = aktuell.gameState.direktwahlAktiv,
         )
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             einstellungenOffen = false,
             grundsaetzeOffen = false,
@@ -435,17 +471,29 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.HerkunftWahl) return false
         if (herkunftId !in content.herkunftById) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             herkunftEntwurf = aktuell.herkunftEntwurf.copy(herkunftId = herkunftId),
         )
         return true
     }
 
+    fun setzeRufname(rufname: String) {
+        if (zustand.gameState.phase is GamePhase.HerkunftWahl) {
+            val bereinigt = rufname.filterNot(Char::isISOControl).take(48)
+            zustand = zustand.copy(herkunftEntwurf = zustand.herkunftEntwurf.copy(rufname = bereinigt))
+        }
+    }
+
     fun waehleGeschlechtEntwurf(geschlecht: Geschlecht): Boolean {
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.HerkunftWahl) return false
-        _uiState.value = aktuell.copy(
-            herkunftEntwurf = aktuell.herkunftEntwurf.copy(geschlecht = geschlecht),
+        zustand = aktuell.copy(
+            herkunftEntwurf = aktuell.herkunftEntwurf.copy(
+                geschlecht = geschlecht,
+                direktwahlPfad = aktuell.herkunftEntwurf.direktwahlPfad.takeUnless {
+                    it == Pfad.FRONT && geschlecht == Geschlecht.WEIBLICH
+                },
+            ),
         )
         return true
     }
@@ -454,7 +502,7 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.HerkunftWahl) return false
         if (content.herkunft.jahrgaenge.none { it.alter == alter }) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             herkunftEntwurf = aktuell.herkunftEntwurf.copy(alter = alter),
         )
         return true
@@ -464,7 +512,8 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.HerkunftWahl) return false
         if (!aktuell.gameState.direktwahlAktiv) return false
-        _uiState.value = aktuell.copy(
+        if (pfad == Pfad.FRONT && aktuell.herkunftEntwurf.geschlecht == Geschlecht.WEIBLICH) return false
+        zustand = aktuell.copy(
             herkunftEntwurf = aktuell.herkunftEntwurf.copy(direktwahlPfad = pfad),
         )
         return true
@@ -480,6 +529,7 @@ class SpielController(
             herkunftId = requireNotNull(entwurf.herkunftId),
             geschlecht = requireNotNull(entwurf.geschlecht),
             alter = requireNotNull(entwurf.alter),
+            rufname = entwurf.rufname,
             direktwahlPfad = if (aktuell.gameState.direktwahlAktiv) entwurf.direktwahlPfad else null,
         )
     }
@@ -489,6 +539,7 @@ class SpielController(
         geschlecht: Geschlecht,
         alter: Int,
         direktwahlPfad: Pfad? = null,
+        rufname: String = "",
     ): Boolean {
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.HerkunftWahl) return false
@@ -501,14 +552,16 @@ class SpielController(
             direktwahlPfad
         }
 
+        if (effektiverDirektPfad == Pfad.FRONT && geschlecht == Geschlecht.WEIBLICH) return false
         val naechster = engine.waehlePerson(
             state = aktuell.gameState,
             herkunftId = herkunftId,
             geschlecht = geschlecht,
             alter = alter,
             direktwahlPfad = effektiverDirektPfad,
+            rufname = rufname,
         )
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -522,7 +575,7 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.MusterungErgebnis) return false
         val naechster = engine.bestaetigeMusterung(aktuell.gameState)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -536,7 +589,7 @@ class SpielController(
         val aktuell = _uiState.value
         val phase = aktuell.gameState.phase as? GamePhase.ErwerbWahl ?: return false
         if (phase.optionen.none { it.id == erwerbId }) return false
-        _uiState.value = aktuell.copy(ausgewaehlterErwerbId = erwerbId)
+        zustand = aktuell.copy(ausgewaehlterErwerbId = erwerbId)
         return true
     }
 
@@ -550,7 +603,7 @@ class SpielController(
         val phase = aktuell.gameState.phase as? GamePhase.ErwerbWahl ?: return false
         if (phase.optionen.none { it.id == erwerbId }) return false
         val naechster = engine.waehleErwerb(aktuell.gameState, erwerbId)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -568,7 +621,7 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.KapitelStart) return false
         val naechster = engine.starteKapitel(aktuell.gameState)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -578,12 +631,22 @@ class SpielController(
         return true
     }
 
+    fun untersucheFeld(index: Int): Boolean {
+        val aktuell = zustand
+        if (aktuell.gameState.phase !is GamePhase.EreignisAnzeige) return false
+        val neu = engine.untersucheFeld(aktuell.gameState, index)
+        if (neu == aktuell.gameState) return false
+        zustand = aktuell.copy(gameState = neu)
+        return true
+    }
+
     fun waehleOption(optionIndex: Int): Boolean {
         val aktuell = _uiState.value
         val phase = aktuell.gameState.phase as? GamePhase.EreignisAnzeige ?: return false
         if (optionIndex !in phase.ereignis.optionen.indices) return false
+        if (phase.ereignis.uebung?.fertig(aktuell.gameState.uebungsSpur) == false) return false
         val naechster = engine.waehleOption(aktuell.gameState, optionIndex)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -597,7 +660,7 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.EreignisAusgang) return false
         val naechster = engine.weiterNachAusgang(aktuell.gameState)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -611,7 +674,7 @@ class SpielController(
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.KapitelAbschluss) return false
         val naechster = engine.naechstesKapitelStarten(aktuell.gameState)
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = naechster,
             ausgewaehlterWert = null,
             emotionDetailsOffen = false,
@@ -628,7 +691,7 @@ class SpielController(
         val aktuell = _uiState.value
         val phase = aktuell.gameState.phase as? GamePhase.Abgeschlossen ?: return false
         if (phase.hartesEnde == null || aktuell.auffangnetzBestaetigt) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             auffangnetzBestaetigt = true,
             verlassenDialogOffen = false,
         )
@@ -644,7 +707,7 @@ class SpielController(
     fun neuerDurchgang(): Boolean {
         val aktuell = _uiState.value
         if (aktuell.gameState.phase !is GamePhase.Abgeschlossen) return false
-        _uiState.value = aktuell.copy(
+        zustand = aktuell.copy(
             gameState = engine.neuesSpiel(
                 modus = aktuell.gameState.modus,
                 direktwahlAktiv = aktuell.gameState.direktwahlAktiv,

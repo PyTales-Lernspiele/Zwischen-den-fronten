@@ -4,6 +4,7 @@ import de.pytales.zdf.model.EreignisseDaten
 import de.pytales.zdf.model.HerkunftDaten
 import de.pytales.zdf.model.KapitelDaten
 import de.pytales.zdf.model.Konfiguration
+import de.pytales.zdf.model.Rollenbogen
 import de.pytales.zdf.model.Medienplan
 import de.pytales.zdf.model.MerkmaleDaten
 import de.pytales.zdf.model.Sprachregeln
@@ -30,7 +31,7 @@ object ContentLoader {
         FILE_EREIGNISSE,
         FILE_SPRACHREGELN,
         FILE_MEDIENPLAN,
-    )
+    ) + Rollenbogen.ids.map { "rollen_${it}.json" }
 
     val json: Json = Json {
         ignoreUnknownKeys = false
@@ -44,6 +45,7 @@ object ContentLoader {
         merkmale = json.decodeFromString<MerkmaleDaten>(readFile(FILE_MERKMALE)),
         ereignisse = json.decodeFromString<EreignisseDaten>(readFile(FILE_EREIGNISSE)),
         sprachregeln = json.decodeFromString<Sprachregeln>(readFile(FILE_SPRACHREGELN)),
+        rollen = Rollenbogen.ids.associateWith { id -> json.decodeFromString<Rollenbogen>(readFile("rollen_${id}.json")) },
         medienplan = json.decodeFromString<Medienplan>(readFile(FILE_MEDIENPLAN)),
     )
 

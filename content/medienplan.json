@@ -1975,5 +1975,79 @@
       "stufe": 2,
       "status": "vorhanden"
     }
-  ]
+  ],
+  "rollenIllustrationen": {
+    "rolle_front_frueh": {
+      "unterschrift": "Das Briefbündel im Quartier",
+      "alt": "Ein Soldat zieht am Schreibtisch einen roten Wollfaden um einen Stapel Feldpost. Neben den Karten stehen Becher und Tintenfass."
+    },
+    "rolle_front_spaet": {
+      "unterschrift": "Lenes Briefbündel daheim",
+      "alt": "Lene hebt am Küchentisch den roten Faden vom Stapel beschriebener Karten. Durch das Fenster fällt Licht auf die Tischdecke."
+    },
+    "rolle_etappe_frueh": {
+      "unterschrift": "Louise und Grise vor dem Stall",
+      "alt": "Louise hält die graue Stute mit der weißen Blesse am Kopf. Hinter ihnen steht das hölzerne Stalltor offen."
+    },
+    "rolle_etappe_spaet": {
+      "unterschrift": "Der Beleg vor dem leeren Stall",
+      "alt": "Louise lehnt sich über ein Fass und glättet darauf einen Beleg. Das offene Stalltor hinter ihr ist leer."
+    },
+    "rolle_offizier_frueh": {
+      "unterschrift": "Julius beim Gruppenbild",
+      "alt": "Julius stellt die Kamera vor dem grauen Fototuch ein. Auf einer Staffelei steht ein Gruppenbild mit Männern in Uniform."
+    },
+    "rolle_offizier_spaet": {
+      "unterschrift": "Der Abzug in Julius’ Händen",
+      "alt": "Julius vergleicht den Abzug mit einem beschrifteten Blatt. Neben ihm stehen zwei leere Sitze vor dem grauen Fototuch."
+    },
+    "rolle_verwaltung_frueh": {
+      "unterschrift": "Rebekka am Amtsschalter",
+      "alt": "Rebekka hat das violette Blatt auf den Holztisch gelegt. Hinter der Scheibe beugt ein Mann den Kopf über seine Arbeit."
+    },
+    "rolle_verwaltung_spaet": {
+      "unterschrift": "Rebekka vor der leeren Schreibstube",
+      "alt": "Rebekka wartet mit einem dunklen Tuch um die Schultern am Schalter. Ihre Hand ruht auf dem violetten Blatt. Der Stuhl hinter der Scheibe ist leer."
+    },
+    "rolle_haushalt_frueh": {
+      "unterschrift": "Tante Rosa mit der blauen Kanne",
+      "alt": "Im offenen Hoftor hält Rosa eine Emaillekanne vor ihrer Schürze. Hinter ihr hängt Wäsche zwischen den Häusern."
+    },
+    "rolle_haushalt_spaet": {
+      "unterschrift": "Die Kanne im verschneiten Hinterhof",
+      "alt": "Rosa wickelt ein gestreiftes Tuch um die blaue Kanne und drückt sie an die Brust. Im Hof liegt Schnee."
+    },
+    "rolle_wohlfahrt_frueh": {
+      "unterschrift": "Luise am Ausgabefenster",
+      "alt": "Luise hält die Blechkelle am Holzgriff in die Höhe. Durch das Fenster sind hinter ihr die großen dampfenden Kochtöpfe zu sehen."
+    },
+    "rolle_wohlfahrt_spaet": {
+      "unterschrift": "Eine Portion aus Luises Kelle",
+      "alt": "Luise beugt sich in ihrem grauen Schultertuch aus dem Küchenfenster. Sie streckt die Kelle über die Schale in den Händen eines Wartenden."
+    },
+    "rolle_landwirtschaft_frueh": {
+      "unterschrift": "Hannes Schaufel am Scheunentor",
+      "alt": "Hanne legt eine Hand an den Rand eines Sacks und fasst mit der anderen die Schaufel voller Korn. Draußen picken Hühner im Hof."
+    },
+    "rolle_landwirtschaft_spaet": {
+      "unterschrift": "Hannes Saatvorrat im Winter",
+      "alt": "Hanne hat ein Wolltuch umgelegt. Sie beugt sich mit der Schaufel über den offenen Sack. Vor dem Scheunentor liegt Schnee."
+    },
+    "rolle_ruestung_frueh": {
+      "unterschrift": "Lene mit der roten Haarnadel",
+      "alt": "Lene sitzt mit aufgestützten Armen an einer Werkbank. Eine rote Haarnadel hält ihr Haar zurück. Im Hintergrund stehen Männer an Maschinen."
+    },
+    "rolle_ruestung_spaet": {
+      "unterschrift": "Lenes Striche auf der Werkbank",
+      "alt": "Lene senkt den Kopf und zählt mit dem Finger die Strichgruppen im Holz. Neben ihr stehen derselbe Blechbecher und die Dose."
+    },
+    "rolle_lazarett_frueh": {
+      "unterschrift": "Anton und die grüne Mappe",
+      "alt": "Anton sitzt mit verbundenem Arm am Fensterbett. Mit der freien Hand hält er ein Blatt an die offene grüne Mappe."
+    },
+    "rolle_lazarett_spaet": {
+      "unterschrift": "Anton liest am Fenster",
+      "alt": "Anton hält das Blatt vor sich und liest. Die grüne Mappe liegt auf seinen Knien. Die Blumen am Bett sind verdorrt."
+    }
+  }
 }

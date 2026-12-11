@@ -190,7 +190,7 @@ class SpielControllerTest {
                 assertTrue(controller.waehleDirektPfadEntwurf(pfad))
                 assertTrue(controller.bestaetigePerson())
 
-                val ergebnis = spieleBisAbschlussMitUiPruefung(controller, riskant = false)
+                val ergebnis = spieleBisAbschlussMitUiPruefung(controller)
                 if (!ergebnis.lebenslauf.istVorzeitigerAbbruch) {
                     abgeschlossenerController = controller
                     break
@@ -214,8 +214,8 @@ class SpielControllerTest {
                 abschluss.lebenslauf.zeitleiste.map { it.jahr },
             )
             assertTrue(
-                fertig.aktuellerZustand.gameState.gespielteEreignisse.contains(GameEngine.EREIGNIS_FINALE_WIRTSHAUS),
-                "Epilog-Finale wirtshaus_wahl muss vor Abschluss 1919 gespielt worden sein.",
+                fertig.aktuellerZustand.gameState.protokoll.last().ereignisId.matches(Regex("rolle_[a-z]+_1919")),
+                "Der Epilog muss mit der persönlichen Schlusswahl enden.",
             )
 
             // Auf Front & Etappe greift auch am Ende die harte Musiksperre
@@ -228,7 +228,9 @@ class SpielControllerTest {
             }
 
             val protokollUi = UiStateMapper.mapProtokollEintraege(content, fertig.aktuellerZustand.gameState.protokoll)
-            assertTrue(protokollUi.size >= 8, "Protokoll muss alle getroffenen Stationen enthalten.")
+            assertEquals(fertig.aktuellerZustand.gameState.protokoll.size, protokollUi.size)
+            val jahreskarten = fertig.aktuellerZustand.gameState.protokoll.filter { it.ereignisId.matches(Regex("rolle_[a-z]+_\\d{4}")) }
+            assertEquals((1914..1919).toList(), jahreskarten.map { it.jahr })
             assertTrue(protokollUi.all { it.station.isNotBlank() && it.wahl.isNotBlank() })
 
             // Neuer Durchgang nach Abschluss bewahrt globale Unterrichts- & Zugänglichkeits-Einstellungen
@@ -301,7 +303,7 @@ class SpielControllerTest {
         assertEquals(1914, start1914.kapitel.jahr)
         assertEquals("Offiziersaspirant", controller.aktuellerZustand.gameState.person?.stand)
 
-        val abschluss = spieleBisAbschlussMitUiPruefung(controller, riskant = false)
+        val abschluss = spieleBisAbschlussMitUiPruefung(controller)
         assertEquals(4, abschluss.lebenslauf.faecher.size)
         assertTrue(controller.neuerDurchgang())
     }
@@ -341,7 +343,7 @@ class SpielControllerTest {
         val erwerbPhase = assertIs<GamePhase.ErwerbWahl>(controller.aktuellerZustand.gameState.phase)
         assertTrue(erwerbPhase.optionen.isNotEmpty())
         assertTrue(controller.waehleErwerb(erwerbPhase.optionen.first().id))
-        assertIs<GamePhase.EreignisAnzeige>(controller.aktuellerZustand.gameState.phase)
+        assertIs<GamePhase.KapitelStart>(controller.aktuellerZustand.gameState.phase)
     }
 
     @Test
@@ -399,37 +401,28 @@ class SpielControllerTest {
 
     @Test
     fun hartesEndeMitRespektvollemAuffangnetzUndErreichtemLebenslauf() {
-        // Suche deterministisch einen Durchgang im langen Verlauf (riskante Wahlstrategie), der
-        // in ein echtes hartes Ende läuft — komplett über SpielController gesteuert.
-        var abbruchController: SpielController? = null
-        for (seed in 1..200) {
-            val pfad = when (seed % 3) {
-                0 -> Pfad.FRONT
-                1 -> Pfad.HEIMAT
-                else -> Pfad.ETAPPE
-            }
-            val controller = SpielController(content, KotlinRandomSource(Random(5000 + seed)))
-            controller.waehleModus(SpielModus.LANG)
-            controller.setzeDirektwahlAktiv(true)
-            controller.durchgangBeginnen()
-            controller.waehlePerson(
-                herkunftId = "arbeiterschaft",
-                geschlecht = if (pfad == Pfad.FRONT) Geschlecht.MAENNLICH else Geschlecht.WEIBLICH,
-                alter = 35,
-                direktwahlPfad = pfad,
-            )
+        // Reproduzierbarer Verlauf aus der Balanceprobe: Mit dem eigenen Anteil am
+        // Wochenbrot gibt die Heimarbeiterin ihre verbleibende Versorgung ab.
+        val controller = SpielController(content, KotlinRandomSource(Random(1915)))
+        assertTrue(controller.waehleModus(SpielModus.LANG))
+        assertTrue(controller.setzeDirektwahlAktiv(true))
+        assertTrue(controller.durchgangBeginnen())
+        assertTrue(controller.waehlePerson("arbeiterschaft", Geschlecht.WEIBLICH, 35, direktwahlPfad = Pfad.HEIMAT))
+        assertTrue(controller.waehleErwerb("haushalt"))
+        assertTrue(controller.starteKapitel())
 
-            val abschluss = spieleBisAbschlussMitUiPruefung(controller, riskant = true)
-            if (abschluss.hartesEnde != null) {
-                abbruchController = controller
-                break
-            }
+        fun treffeErsteWahl(id: String) {
+            val szene = assertIs<GamePhase.EreignisAnzeige>(controller.aktuellerZustand.gameState.phase)
+            assertEquals(id, szene.ereignis.id)
+            controller.bearbeiteUebung()
+            assertTrue(controller.waehleOption(0))
+            assertTrue(controller.weiterNachAusgang())
         }
-
-        val controller = assertNotNull(
-            abbruchController,
-            "Riskante Wahlstrategie im langen Verlauf muss zuverlässig mindestens ein hartes Ende auslösen.",
-        )
+        treffeErsteWahl("rolle_haushalt_1914")
+        assertTrue(controller.naechstesKapitelStarten())
+        assertTrue(controller.starteKapitel())
+        treffeErsteWahl("rolle_haushalt_1915")
+        treffeErsteWahl("heimat_1915_brotkarte")
 
         // 1. Direkt nach Abbruch: respektvolles Auffangnetz aktiv
         assertTrue(controller.aktuellerZustand.istImAuffangnetz)
@@ -440,7 +433,11 @@ class SpielControllerTest {
         assertNull(abschluss.lebenslauf.ausgang)
         assertTrue(hartesEnde.titel.isNotBlank())
         assertTrue(hartesEnde.text.isNotBlank())
-        assertTrue(abschluss.lebenslauf.fazit.contains("kein persönliches Versagen"))
+        val letzteSzene = controller.aktuellerZustand.gameState.protokoll.last()
+        assertEquals("heimat_1915_brotkarte", letzteSzene.ereignisId)
+        val letzteFolge = assertNotNull(letzteSzene.nachklang)
+        assertTrue(letzteFolge.text in abschluss.lebenslauf.fazit)
+        assertTrue(abschluss.lebenslauf.zeitleiste.any { it.text == letzteFolge.text && it.quelle == letzteSzene.wahl })
         assertEquals(4, abschluss.lebenslauf.faecher.size)
         assertEquals(hartesEnde.titel, abschluss.lebenslauf.faecher[3].merkmalName)
 
@@ -582,7 +579,7 @@ class SpielControllerTest {
         assertTrue(controller.setzeDirektwahlAktiv(true))
         assertTrue(controller.durchgangBeginnen())
         assertTrue(controller.waehlePerson("landbevoelkerung", Geschlecht.WEIBLICH, 18, direktwahlPfad = Pfad.HEIMAT))
-        spieleBisAbschlussMitUiPruefung(controller, riskant = false)
+        spieleBisAbschlussMitUiPruefung(controller)
 
         val abschluss = assertIs<GamePhase.Abgeschlossen>(controller.aktuellerZustand.gameState.phase)
         assertFalse(controller.aktuellerZustand.istImLaufendenDurchgang)
@@ -605,7 +602,6 @@ class SpielControllerTest {
 
     private fun spieleBisAbschlussMitUiPruefung(
         controller: SpielController,
-        riskant: Boolean,
     ): GamePhase.Abgeschlossen {
         var sicherheitsSchritte = 0
         while (sicherheitsSchritte < 160) {
@@ -626,11 +622,7 @@ class SpielControllerTest {
                 is GamePhase.ErwerbWahl -> {
                     val optionenUi = UiStateMapper.mapErwerbOptionen(controller.engine, gameState, phase.optionen)
                     assertTrue(optionenUi.isNotEmpty())
-                    val zielId = if (riskant && optionenUi.any { it.id == "ruestung" }) {
-                        "ruestung"
-                    } else {
-                        optionenUi.first().id
-                    }
+                    val zielId = optionenUi.first().id
                     assertTrue(controller.markiereErwerb(zielId))
                     assertTrue(controller.bestaetigeAusgewaehltenErwerb())
                 }
@@ -656,7 +648,8 @@ class SpielControllerTest {
                         pfad = gameState.pfad,
                     )
                     assertEquals(2, karteUi.optionen.size)
-                    val optionIndex = waehleStrategischeOption(controller.engine, gameState, phase.ereignis, riskant)
+                    val optionIndex = waehleStrategischeOption(controller.engine, gameState, phase.ereignis)
+                    controller.bearbeiteUebung()
                     assertTrue(controller.waehleOption(optionIndex))
                 }
 
@@ -694,7 +687,6 @@ class SpielControllerTest {
         engine: GameEngine,
         state: de.pytales.zdf.engine.GameState,
         ereignis: Ereignis,
-        riskant: Boolean,
     ): Int {
         fun bewerte(optionIndex: Int): Int {
             val option = ereignis.optionen[optionIndex]
@@ -709,10 +701,6 @@ class SpielControllerTest {
         }
         val score0 = bewerte(0)
         val score1 = bewerte(1)
-        return if (riskant) {
-            if (score0 <= score1) 0 else 1
-        } else {
-            if (score0 >= score1) 0 else 1
-        }
+        return if (score0 >= score1) 0 else 1
     }
 }

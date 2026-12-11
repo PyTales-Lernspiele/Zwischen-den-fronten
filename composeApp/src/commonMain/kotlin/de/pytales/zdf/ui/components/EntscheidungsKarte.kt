@@ -58,6 +58,10 @@ import de.pytales.zdf.model.Kartentyp
 import de.pytales.zdf.ui.state.EntscheidungsKarteUiState
 import de.pytales.zdf.ui.state.EntscheidungsOptionUiState
 import de.pytales.zdf.ui.state.EreignisAusgangUiState
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.withLink
+import androidx.compose.ui.text.style.TextDecoration
 import de.pytales.zdf.ui.state.QuelleUiState
 import de.pytales.zdf.ui.theme.ArchivTheme
 import de.pytales.zdf.ui.theme.ArchivUebergaenge
@@ -196,7 +200,7 @@ private fun KartenKopfNachTyp(karte: EntscheidungsKarteUiState) {
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(
-                        text = karte.kartentypBezeichnung,
+                        text = "Spielszene",
                         style = MaterialTheme.typography.labelMedium,
                         fontFamily = FontFamily.Serif,
                         color = farben.akzent,
@@ -227,7 +231,7 @@ private fun KartenKopfNachTyp(karte: EntscheidungsKarteUiState) {
                 ) {
                     Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
                         Text(
-                            text = "Feldpostbrief",
+                            text = "Feldpost · Spieltext",
                             style = MaterialTheme.typography.titleMedium,
                             color = farben.tinte,
                             fontWeight = FontWeight.SemiBold,
@@ -750,6 +754,17 @@ fun QuellenEinordnungBox(
                         style = MaterialTheme.typography.bodySmall,
                         color = farben.tinte,
                     )
+
+                    quelle.url?.let { url ->
+                        Text(
+                            text = buildAnnotatedString {
+                                withLink(LinkAnnotation.Url(url)) { append("Digitale Fundstelle öffnen") }
+                            },
+                            textDecoration = TextDecoration.Underline,
+                            style = MaterialTheme.typography.labelLarge,
+                            color = farben.akzent,
+                        )
+                    }
 
                     if (quelle.vertiefung != null) {
                         Text(

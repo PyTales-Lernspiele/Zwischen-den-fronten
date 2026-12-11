@@ -1,0 +1,203 @@
+{
+  "id": "wohlfahrt",
+  "person": "Luise aus der Vereinsküche",
+  "frage": "Wie bekommt jemand Essen, der sich nicht ans Ausgabefenster stellen kann?",
+  "ort": "Die Küche hinter dem Vereinssaal",
+  "jahre": [
+    {
+      "titel": "Die Kelle am Nagel",
+      "text": "Am ersten Morgen im Vereinshaus wirst du für die Essensausgabe eingeteilt. Luise, die Köchin, klopft den lockeren Holzgriff ihrer Blechkelle fest. Vor dem Fenster warten Leute mit Töpfen. »Meine Nachbarin Berta kann mit ihrem kranken Bein hier keine halbe Stunde stehen«, sagt Luise. »{name}, kannst du ihr heute trotzdem ein Mittagessen bringen?« Du versprichst es. Als Luise den ersten Deckel hebt, merkst du, dass du Berta noch nie gesehen hast.",
+      "a": [
+        "Mit der ersten Portion losgehen",
+        "Luise beschreibt dir die Tür mit der Glaskugel. Du klopfst an, bis Berta selbst hereinsagt. Am Fenster muss Luise währenddessen allein austeilen.",
+        "Berta kennt deine Schritte auf ihrer Stiege. Luise wartet am Fenster auf dein Zeichen, wenn du mit dem leeren Topf zurückkommst."
+      ],
+      "b": [
+        "Bertas Nachbarin um Begleitung bitten",
+        "Eine Frau aus Bertas Haus wartet am Fenster. Du lässt dir den Stock zeigen und stellst dich Berta vor. Ihre Nachbarin will morgen auf dem Rückweg wieder mitkommen.",
+        "Im Haus kennt jetzt noch jemand den Weg mit dem Topf. Berta verlangt, dass ihr vor jedem Besuch zuerst klopft."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Der Name auf dem Deckel",
+      "text": "Berta schickt ihren Deckel zurück. Auf dem Rand steht groß ihr Name. Heute ist er bis zur Straße zu lesen. »Ich habe meine Gründe, {name}, aber die gehören mir«, sagt sie, als du wiederkehrst. Luise muss nach der Ausgabe noch wissen, welcher Topf in welches Haus kommt. Du hast beide Frauen darum gebeten, sich auf deinen Gang zu verlassen.",
+      "a": [
+        "Ein vereinbartes Zeichen einritzen",
+        "Berta wählt den kleinen Halbmond, der auch an ihrer Tür hängt. Luise erkennt den Topf im Stapel. Wer neu in der Küche ist, muss nach dem Zeichen fragen.",
+        "Im Topfstapel sucht Luise jetzt nach dem Halbmond. Berta kann ihr Gefäß auch von jemand anderem bringen lassen."
+      ],
+      "b": [
+        "Den Namen unter den Deckel setzen",
+        "Du wischst den Rand blank und legst einen Zettel innen auf den umgedrehten Deckel. Beim Austeilen muss Luise ihn anheben. Von der Straße aus sieht man den Namen nicht mehr.",
+        "Berta schickt inzwischen selbst kleine Nachrichten unter dem Deckel. Luise hebt ihn auch an, wenn sie den Topf längst erkennt."
+      ]
+    },
+    {
+      "titel": "Am Ende der Reihe",
+      "text": "Mehr Leute essen in der Kriegsküche. Luise steht am großen Kessel, du am Ausgabefenster. Als du eine Portion für Berta beiseitestellst, sagt ein Mann ganz hinten, für Leute vor dem Fenster bleibe dann wohl nichts übrig. Berta hört ihn von der Bank vor der Tür. Heute hat sie den Weg gewagt, stehen kann sie immer noch kaum. Sie winkt dich zu sich.",
+      "a": [
+        "Berta ihren Platz wählen lassen",
+        "Berta setzt sich neben die Letzten. Du rufst sie auf, als ihre Reihe dran ist. Sie bleibt sichtbar und muss dafür länger in der Kälte sitzen.",
+        "Berta kann den Platz auf der Bank zeigen, von dem aus sie das Fenster sieht. Andere warten dort inzwischen mit ihr."
+      ],
+      "b": [
+        "Mit Luise die Töpfe vorab zählen",
+        "Ihr zählt die Gefäße für Hausbesuche, bevor das Fenster öffnet, und sagt die Zahl draußen an. Am Abend bittet noch jemand um einen solchen Besuch.",
+        "Luise kennt vor der Ausgabe die Zahl der Wege mit dem Topf. An manchen Tagen fehlen ihr mehr Hände als Portionen."
+      ],
+      "uebung": {
+        "art": "spuren",
+        "titel": "Der Blick aus der Reihe",
+        "felder": [
+          [
+            "Den letzten Wartenden anhören",
+            "»Ich sah, wie ihr den Deckel draufgesetzt habt. Keiner sagte, dass draußen auf der Bank noch jemand saß.« Er hält einen Topf für drei Personen."
+          ],
+          [
+            "Bei Berta auf der Bank sitzen",
+            "»Ich konnte alle Töpfe vorbeiwandern sehen. Bloß mein Bein konnte ich nicht mehr unter den Körper kriegen, um euch zuzuwinken.«"
+          ]
+        ]
+      },
+      "vertiefung": {
+        "titel": "Die Kelle splittert",
+        "text": "Nach der Ausgabe zieht Luise einen Splitter aus der Hand. Der Griff der Kelle ist rau geworden. Im Vereinshaus könnte jemand eine neue Kelle beschaffen. Berta streicht mit dem Daumen über das Holz. »Ich kenne jemanden, der den alten Griff glätten kann.«",
+        "a": [
+          "Den alten Griff mit Berta herrichten",
+          "Berta hält die Kelle, während du das Holz glättest. Luise braucht morgen keine neue Kelle zu suchen. Eure Essenspause wird kurz.",
+          "Im Holz ist eine flache Stelle geblieben, an der Berta die Kelle beim Glätten festhielt."
+        ],
+        "b": [
+          "Luise eine zweite Kelle besorgen",
+          "Die Nachbarküche leiht dir eine Kelle für zwei Tage. Luise kann die alte in Ruhe herrichten. Du musst das Leihstück zurücktragen.",
+          "Im Kessel hörst du noch, wie anders die Leihkelle gegen den Rand schlug. Luise hat ihren alten Griff weiter benutzt."
+        ]
+      },
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "belastung": 1
+      },
+      "ort": "Das Ausgabefenster der Kriegsküche"
+    },
+    {
+      "titel": "Wessen Weg zählt?",
+      "text": "Bertas Bein tut in der Kälte wieder mehr weh. Gleichzeitig ist die Frau, die gewöhnlich zwei Töpfe aus der Küche trägt, mit Husten zu Hause. Heute muss von der Küche aus erst der eine, dann der andere Hof erreicht werden. Luise kann vom Kessel kaum weg. Mit dem Finger ziehst du Wege auf die beschlagene Fensterscheibe. Wer übernimmt unterwegs Verantwortung?",
+      "a": [
+        "Die erste Strecke selbst tragen",
+        "Du lässt den Kessel bei Luise und bringst beide Töpfe hinaus. Als du zurückkommst, wartet die Schlange noch immer im Wind.",
+        "Auf deinem nächsten Rundgang erkennt dich ein Kind am leeren Topf. Luise hat an solchen Nachmittagen niemanden für das Fenster."
+      ],
+      "b": [
+        "An beiden Türen abholen lassen",
+        "Du bleibst am Fenster, rufst die verabredeten Namen und achtest auf die Rückmeldung. Für Berta wird jetzt wichtig, ob ihr Haus den letzten Treppenabsatz mitdenkt.",
+        "Von beiden Türen kommt inzwischen ein kurzes Zeichen zurück. Fehlt eines, weiß Luise, dass sie jemanden nachschicken muss."
+      ],
+      "uebung": {
+        "art": "wege",
+        "titel": "Zwei Höfe auf einem Gang",
+        "felder": [
+          [
+            "Durch den Vereinshof",
+            "Der kurze Durchgang bleibt nur bis zum Ende der Ausgabe offen."
+          ],
+          [
+            "Am Waschhaus vorbei",
+            "Der Weg führt außen herum. Dort kann man die Töpfe auf einer Steinbank abstellen."
+          ],
+          [
+            "Den Hausmeister gewinnen",
+            "Er schließt den Vereinshof ab. Er kann dort eine Weile auf euch warten."
+          ],
+          [
+            "Die Wäscherin einbeziehen",
+            "Sie spült bis in den Abend und wartet mit einem Tuch auf der Bank am Waschhaus."
+          ]
+        ],
+        "kombinationen": [
+          "Der Hausmeister wartet am offenen Gatter. Der erste Topf erreicht den Hinterhof noch warm.",
+          "Am Gatter fehlt jemand für die Übergabe. Du musst mit dem vollen Topf weiter bis zur Bank gehen.",
+          "Der Hausmeister steht am Hof, während du am Waschhaus wartest. Erst als jemand hinüberläuft, kommt die Kette in Gang.",
+          "An der Bank wickelt die Wäscherin den zweiten Topf ins Tuch. Er kühlt auf der letzten Strecke langsamer aus."
+        ]
+      },
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Bertas eigener Dienst",
+      "text": "Eine der Frauen in der Küche ist krank. Luise schöpft so hastig, dass der Holzgriff wieder wackelt. Berta kommt mit einem Stock ins Vereinshaus. »Sitzen kann ich längst«, sagt sie. »Ihr habt nie gefragt, was ich sonst noch kann.« Sie möchte selbst einen Dienst übernehmen und will dafür auch an Tagen mitessen, an denen ihr Bein sie im Stich lässt.",
+      "a": [
+        "Berta die Rückmeldungen überlassen",
+        "Du stellst ihr einen Stuhl neben die Tür. Berta fragt nach, welcher Topf noch unterwegs ist. Zwei Wege fallen euch rechtzeitig wieder ein.",
+        "Auf Bertas Stuhl liegen jetzt die Rückmeldungen von den Häusern. Sie merkt als Erste, wenn jemand mit seinem Topf ausbleibt."
+      ],
+      "b": [
+        "Mit Berta am Fenster austeilen",
+        "Du klemmst ein Brett neben das Fenster und rückst einen Stuhl heran. Berta gibt die Deckel weiter. Zwischen zwei Portionen erzählt ihr der Mann vom Ende der Reihe, für wen er seinen Topf füllt.",
+        "Manche rufen Berta schon von der Straße aus beim Namen. Wenn sie fehlt, fragen die Leute am Fenster nach ihr."
+      ],
+      "wirkungA": {
+        "belastung": -1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Drei Töpfe vor einer Tür",
+          "text": "Die Nachbarin, die dich beim ersten Hausbesuch mit zu Berta nahm, steht vor der Tür mit der Glaskugel. Sie trägt drei volle Töpfe und sieht blass aus. Heute kann sie nicht auch noch die Treppen steigen. »Ich bin unten«, ruft Berta aus dem Erdgeschoss. Seit ihr Bein besser ist, hat die Hauswirtin ihr das kleine Zimmer an der Straße vermietet. »{name}, ich kenne inzwischen jedes Klopfen. Gebt mir eine Arbeit, die ich hier tun kann.«",
+          "a": [
+            "Berta die Übergabe anvertrauen",
+            "Du holst einen Stuhl vor ihre Tür. Berta fragt jede Person nach dem richtigen Topf. Die Nachbarin kann sich setzen und bekommt zum ersten Mal selbst eine Portion gebracht.",
+            "Von der Stufe aus hat Berta die Töpfe verteilt. Die Frau, die früher für sie ging, kennt die Ausgabe jetzt auch von der anderen Seite."
+          ],
+          "b": [
+            "Mit der Nachbarin die Gänge kürzen",
+            "Du lehnst den Deckelstapel an die Wand und setzt dich zu den beiden. Ihr verteilt die Stockwerke. Berta übernimmt unten die Rückmeldungen, du trägst oben aus. Nach einer Stunde sind die Töpfe leer.",
+            "Berta kennt die Wege im Haus auswendig. Seit du mit der Nachbarin die Treppen geteilt hast, braucht niemand drei Töpfe allein zu tragen."
+          ],
+          "ort": "An der Haustür mit der Glaskugel",
+          "wirkungA": {
+            "rueckhalt": 1
+          },
+          "wirkungB": {
+            "belastung": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Zu Tisch",
+      "text": "Luise hebt die alte Kelle vom Nagel. Im Vereinshaus steht ein kleiner Tisch zur Entscheidung. Man könnte an ihm Suppe ausgeben, aber auch mit den Leuten essen, die von der Straße kommen. Berta hat statt ihres Topfes drei Löffel mitgebracht. »{name}, wer kümmert sich heute um den Menschen vor dem Fenster?« Du kennst mittlerweile die Stiege, die Bank und die Gesichter auf beiden Seiten.",
+      "a": [
+        "Den Tisch vor das Fenster tragen",
+        "Du und Luise tragen den Tisch hinaus. Berta legt drei Löffel auf die erste Seite und bittet die Wartenden, sich zu setzen. Um Hilfe zu bitten heißt heute, an einen Tisch zu kommen, an dem sie selbst mitentscheidet.",
+        "Berta lud am Tisch vor dem Fenster zum Essen ein."
+      ],
+      "b": [
+        "Mit Berta die letzte Portion bringen",
+        "Luise hält drei Schalen warm. Berta zeigt dir eine Tür, an der noch niemand gefragt hat. Ihr klopft und wartet. Als ihr zurückkommt, hat Luise auch für euch gedeckt.",
+        "An der letzten Tür des Tages klopfte Berta selbst."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "An die Tür mit der Glaskugel erinnerst du dich. Du hast damals die erste Portion über Bertas Schwelle getragen.",
+        "b": "Bei deinem ersten Hausbesuch hattest du noch jemanden gebraucht, der dir Bertas Stockwerk zeigt."
+      },
+      "ort": "Der Tisch im Vereinshaus"
+    }
+  ]
+}

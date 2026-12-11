@@ -31,11 +31,14 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import de.pytales.zdf.engine.szene
+import de.pytales.zdf.engine.rolle
 import de.pytales.zdf.engine.GameEngine
 import de.pytales.zdf.engine.GamePhase
 import de.pytales.zdf.model.WertSchluessel
 import de.pytales.zdf.ui.components.ArchivStempel
 import de.pytales.zdf.ui.components.ArchivTrennlinie
+import de.pytales.zdf.ui.components.QuellenEinordnungBox
 import de.pytales.zdf.ui.components.archivUeberschrift
 import de.pytales.zdf.ui.state.SpielUiState
 import de.pytales.zdf.ui.state.UiStateMapper
@@ -64,6 +67,7 @@ fun KapitelStartScreen(
     val metrik = ArchivTheme.metrik
     val kompakt = metrik.kompakteHoehe
     val zeigeRandLeiste = uiState.kopfleisteEingeklappt && metrik.kopfNebeneinander
+    val rolle = engine.content.rolle(uiState.gameState)
     val kapitelUi = remember(engine, phase, uiState.gameState.pfad) {
         UiStateMapper.mapKapitelStart(engine, phase, uiState.gameState.pfad)
     }
@@ -135,6 +139,10 @@ fun KapitelStartScreen(
                         color = farben.tinte,
                     )
 
+                    phase.kapitel.quelle?.let { beleg ->
+                        QuellenEinordnungBox(UiStateMapper.mapQuelle(beleg), "jahr_${phase.kapitel.jahr}")
+                    }
+
                     // Ruhige Leitfrage mit linker Akzentlinie
                     if (!kapitelUi.leitfrage.isNullOrBlank()) {
                         Row(
@@ -150,7 +158,7 @@ fun KapitelStartScreen(
                                     .background(farben.akzentMatt),
                             )
                             Text(
-                                text = "„${kapitelUi.leitfrage}“",
+                                text = if (rolle == null) "„${kapitelUi.leitfrage}“" else "${rolle.person} · ${rolle.szene(uiState.gameState).titel}",
                                 style = MaterialTheme.typography.bodyMedium,
                                 fontFamily = FontFamily.Serif,
                                 fontStyle = FontStyle.Italic,

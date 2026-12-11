@@ -3,6 +3,10 @@ package de.pytales.zdf.ui.state
 import androidx.compose.runtime.Immutable
 import de.pytales.zdf.content.GameContent
 import de.pytales.zdf.engine.EinstiegKontext
+import de.pytales.zdf.model.SpielModus
+import de.pytales.zdf.engine.szene
+import de.pytales.zdf.engine.rolle
+import de.pytales.zdf.engine.zusatzAlltag
 import de.pytales.zdf.engine.GameEngine
 import de.pytales.zdf.engine.GamePhase
 import de.pytales.zdf.engine.GameState
@@ -10,6 +14,7 @@ import de.pytales.zdf.engine.Lebenslage
 import de.pytales.zdf.engine.ProtokollEintrag
 import de.pytales.zdf.engine.WirkungZeile
 import de.pytales.zdf.model.Ereignis
+import de.pytales.zdf.model.Bildlegende
 import de.pytales.zdf.model.Erwerbslage
 import de.pytales.zdf.model.Kapitel
 import de.pytales.zdf.model.Kartentyp
@@ -82,6 +87,7 @@ data class SzenenbildUiState(
     val fallbackRessourcenPfad: String,
     val istStufe1Verfuegbar: Boolean,
     val istStufe2Geplant: Boolean,
+    val legende: Bildlegende? = null,
 )
 
 @Immutable
@@ -100,6 +106,7 @@ data class QuelleUiState(
     val artLabel: String,
     val einordnung: String,
     val vertiefung: String?,
+    val url: String? = null,
 )
 
 @Immutable
@@ -365,6 +372,7 @@ object UiStateMapper {
         val dateityp = content.medienplan.format.dateityp
         val hatStufe1 = content.medienplan.schauplatzbilder.any { it.id == ereignis.schauplatzBild }
         val hatStufe2 = content.medienplan.einzelSzenenbilder.any { it.id == ereignis.bildId }
+        val legende = content.medienplan.rollenIllustrationen[ereignis.bildId]
 
         return SzenenbildUiState(
             bildId = ereignis.bildId,
@@ -376,7 +384,8 @@ object UiStateMapper {
             szenenRessourcenPfad = "szenen/${ereignis.bildId}.$dateityp",
             fallbackRessourcenPfad = "schauplaetze/${ereignis.schauplatzBild}.$dateityp",
             istStufe1Verfuegbar = hatStufe1,
-            istStufe2Geplant = hatStufe2,
+            istStufe2Geplant = hatStufe2 || legende != null,
+            legende = legende,
         )
     }
 
@@ -420,6 +429,7 @@ object UiStateMapper {
         artLabel = formatQuellenArt(quelle.art),
         einordnung = quelle.einordnung,
         vertiefung = quelle.vertiefung?.trim()?.ifBlank { null },
+        url = quelle.url,
     )
 
     fun mapEreignisAusgang(
@@ -673,6 +683,13 @@ object UiStateMapper {
                 -> "In das Jahr 1914"
             }
         }
+        val rolle = engine.content.rolle(state)
+        if (rolle != null) {
+            val jahr = rolle.szene(state)
+            val zusatz = state.modus == SpielModus.LANG && state.ziehungenImKapitel == 1 &&
+                (jahr.vertiefung != null || engine.zusatzAlltag(state, rolle) != null)
+            return if (zusatz) "Weiter" else "Zum Jahresrückblick ${state.jahr}"
+        }
         if (engine.metrics.pruefeHartesEnde(state.werte, state.jahr, engine.content.kapitel.epilogJahr) != null) {
             return "Weiter"
         }
@@ -711,7 +728,8 @@ object UiStateMapper {
 
             is GamePhase.KapitelAbschluss -> "Jahresrückblick · ${phase.kapitel.ueberschrift}"
             is GamePhase.EreignisAnzeige -> when {
-                phase.istEinstieg -> "Einstieg · August 1914"
+                phase.ereignis.szenenTitel.isNotBlank() -> "${state.jahr} · ${state.person?.stand.orEmpty()}"
+                phase.istEinstieg -> "Einstieg · 1914"
                 phase.istFinale -> "Epilog · Abschluss 1919"
                 else -> {
                     val nummer = (state.ziehungenImKapitel + 1).coerceAtMost(sollZiehungen)
@@ -721,7 +739,8 @@ object UiStateMapper {
             }
 
             is GamePhase.EreignisAusgang -> when {
-                phase.istEinstieg -> "Einstieg · August 1914"
+                phase.ereignis.szenenTitel.isNotBlank() -> "${state.jahr} · ${state.person?.stand.orEmpty()}"
+                phase.istEinstieg -> "Einstieg · 1914"
                 phase.istFinale -> "Epilog · Abschluss 1919"
                 else -> {
                     val nummer = state.ziehungenImKapitel.coerceIn(1, sollZiehungen)
@@ -741,7 +760,7 @@ object UiStateMapper {
         content: GameContent,
         protokoll: List<ProtokollEintrag>,
     ): List<ProtokollUiEintrag> = protokoll.map { eintrag ->
-        val station = when (eintrag.ereignisId) {
+        val station = eintrag.station.ifBlank { when (eintrag.ereignisId) {
             "herkunft" -> "Herkunft & Figur"
             "musterung" -> "Musterung"
             "erwerb" -> "Erwerbslage 1914"
@@ -754,6 +773,7 @@ object UiStateMapper {
                     eintrag.ereignisId
                 }
             }
+        }
         }
         ProtokollUiEintrag(
             jahr = eintrag.jahr,

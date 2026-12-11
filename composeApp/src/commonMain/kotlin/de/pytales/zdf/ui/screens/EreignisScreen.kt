@@ -22,6 +22,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshotFlow
@@ -63,6 +66,7 @@ fun EreignisScreen(
     engine: GameEngine,
     uiState: SpielUiState,
     onOptionWaehlen: (Int) -> Unit,
+    onUntersucheFeld: (Int) -> Unit,
     onWeiterNachAusgang: () -> Unit,
     onAudioToggle: () -> Unit,
     onEinstellungenOeffnen: () -> Unit,
@@ -82,6 +86,12 @@ fun EreignisScreen(
         is GamePhase.EreignisAnzeige -> phase.ereignis
         is GamePhase.EreignisAusgang -> phase.ereignis
         else -> return
+    }
+
+    val uebung = ereignis.uebung
+    var blattOffen by remember(ereignis.id) { mutableStateOf(false) }
+    if (blattOffen && uebung != null) {
+        Arbeitsblatt(uebung, gameState.uebungsSpur, onUntersucheFeld) { blattOffen = false }
     }
 
     val aufgeloesterText = remember(phase, gameState.jahr, gameState.pfad, gameState.merkmale) {
@@ -183,7 +193,9 @@ fun EreignisScreen(
                 AktionsLeiste(
                     frage = if (ausgangUi == null) "Wie entscheidest du dich?" else null,
                 ) {
-                    if (ausgangUi == null) {
+                    if (ausgangUi == null && uebung?.fertig(gameState.uebungsSpur) == false) {
+                        ArchivPrimaerKnopf(uebung.titel, { blattOffen = true }, Modifier.fillMaxWidth(), akzentStil = true)
+                    } else if (ausgangUi == null) {
                         EntscheidungsOptionenGruppe(
                             optionen = kartenUi.optionen,
                             ausgewaehlteOptionIndex = ausgewaehlt,
@@ -204,6 +216,9 @@ fun EreignisScreen(
 
             // Erzählung, Quelle und (nach der Wahl) der Ausgang – frei scrollbar
             val erzaehlung: @Composable () -> Unit = {
+                if (ereignis.szenenTitel.isNotEmpty()) {
+                    Text(ereignis.szenenTitel, style = MaterialTheme.typography.headlineSmall, fontFamily = FontFamily.Serif)
+                }
                 EntscheidungsKarte(
                     karte = kartenUi,
                     ausgewaehlteOptionIndex = ausgewaehlt,
@@ -212,6 +227,9 @@ fun EreignisScreen(
                     mitOptionen = false,
                 )
 
+                if (uebung != null && phase is GamePhase.EreignisAnzeige && uebung.fertig(gameState.uebungsSpur)) {
+                    ArchivSekundaerKnopf(uebung.titel, { blattOffen = true })
+                }
                 AnimatedVisibility(
                     visible = ausgangUi != null,
                     enter = ArchivUebergaenge.aufklappEnter(reduziert),

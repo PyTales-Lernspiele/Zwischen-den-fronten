@@ -430,7 +430,7 @@ private fun LebenslaufAnsicht(
                                     text = if (lebenslauf.istVorzeitigerAbbruch) {
                                         "Vorzeitiger Einschnitt · $endJahr"
                                     } else {
-                                        "Historischer Ausgang · 1919"
+                                        "Deine Geschichte · 1919"
                                     },
                                     style = MaterialTheme.typography.labelMedium,
                                     fontFamily = FontFamily.Serif,

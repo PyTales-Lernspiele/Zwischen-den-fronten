@@ -35,6 +35,8 @@ data class Ereignis(
     val monatImJahr: Map<Int, Int> = emptyMap(),
     val nurAlsErsteStation: Boolean = false,
     val nurAlsLetzteStation: Boolean = false,
+    val uebung: Uebung? = null,
+    val szenenTitel: String = "",
     val thema: String = "",
     val anlass: String = "",
     val ersetztMerkmale: Map<String, String> = emptyMap(),
@@ -90,4 +92,5 @@ data class Quelle(
     val art: String,
     val einordnung: String,
     val vertiefung: String? = null,
+    val url: String? = null,
 )

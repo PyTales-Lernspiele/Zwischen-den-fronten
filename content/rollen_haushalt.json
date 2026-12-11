@@ -1,0 +1,190 @@
+{
+  "id": "haushalt",
+  "person": "Tante Rosa",
+  "frage": "Wer merkt, wenn in einer der beiden Küchen der Topf leer bleibt?",
+  "ort": "Zwei Höfe, drei Straßen voneinander entfernt",
+  "jahre": [
+    {
+      "titel": "Die Kanne ohne Deckel",
+      "text": "Am ersten Morgen an der Nähmaschine klopft Tante Rosa mit dem Fuß an deine Tür. Die Hände hat sie voll. Aus ihrer blauen Emaillekanne dampft Graupensuppe. Rosa wohnt beim Kohlenhändler im Hinterhaus. Die Treppe schafft sie langsam. »{name}, wenn bei dir oder mir der Topf leer bleibt, wie erfahren wir voneinander?« Du versprichst, heute noch einen Weg zwischen euren Küchen einzurichten. Draußen ruft schon der Mann, der die fertigen Hemden abholt.",
+      "a": [
+        "Mit der leeren Kanne zurückgehen",
+        "Du lieferst die Hemden später ab. In Rosas Küche stellt ihr fest, dass ihr beide für morgen nur Zwiebeln habt. Ihr verabredet einen festen Gang am Donnerstag.",
+        "Seit jenem Herbst hält Rosa dir donnerstags den Platz am Herd frei. Ein solcher Gang kostet dich den Lohn für zwei Säume."
+      ],
+      "b": [
+        "Die Nachbarin um einen Halt bitten",
+        "Du holst Mieke aus dem Vorderhaus. Sie geht ohnehin bei Rosa vorbei. Eine leere Kanne vor der Tür soll heißen, dass jemand nachsehen muss.",
+        "Mieke nimmt eure Kanne inzwischen auf dem Weg zur Wäscherei mit. An Waschtagen kommt sie spät. Dann wisst ihr beide bis abends nichts voneinander."
+      ],
+      "wirkungA": {
+        "versorgung": -1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Brot in zwei Küchen",
+      "text": "Rosa hat morgens ihre Brotkarte zum Bäcker getragen und ist mit ihr wieder heimgekommen. Noch bevor sie dran war, musste sie sich setzen. Jetzt liegt die Karte unter ihrer Zuckerdose. Vor dir auf dem Tisch wartet ein Bündel Hemden, das du heute abgeben musst. »{name}, die Karte war beim Bäcker. Das Brot ist immer noch dort«, sagt sie.",
+      "a": [
+        "Rosas Einkauf übernehmen",
+        "Du stellst dich mit ihrer Karte an. Als du mit ihrem Brot zurückkommst, ist der Abholer für die Hemden fort.",
+        "Rosa legt ihre Karte seither schon abends unter die Dose. Deine Näharbeit bleibt an solchen Tagen bis in die Nacht liegen."
+      ],
+      "b": [
+        "Die Zeit vor dem Laden teilen",
+        "Du nähst deinen letzten Saum auf der Bank vor der Bäckerei. Mieke steht an, bis du ablösen kannst. Rosa bekommt ihr Brot erst zum Abend.",
+        "Für den Wechsel vor der Bäckerei kennt ihr drei jetzt eure Arbeitszeiten. Sobald eine anders eingeteilt wird, kommt der kleine Plan durcheinander."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Zwei Feuer für einen Topf",
+      "text": "Im Winter 1916 reicht Rosas Brennstoff kaum für einen Topf Rüben. Auf deinem Herd steht schon einer. Mieke kann heute nur einmal die Straße wechseln. Du hast Rosa einen warmen Abend versprochen. Auf dem Küchentisch zeichnest du den Weg der Kanne mit einem feuchten Finger nach. Wer ist zur rechten Zeit am richtigen Ende?",
+      "a": [
+        "Die erste Portion zu Rosa bringen",
+        "Rosa isst warm, während du auf dem Rückweg die Kälte in den Händen spürst. Für den nächsten Topf muss jemand wieder gehen.",
+        "Seit dem Rübenwinter hält Rosa ihre Tür zur Essenszeit offen. Sie hat erfahren, wie lange eine Portion in der blauen Kanne warm bleibt."
+      ],
+      "b": [
+        "Rosa zum gemeinsamen Herd holen",
+        "Rosa braucht bis zu dir zwei Pausen. Dafür reicht das Feuer für euch beide, und diesmal rührt sie die Suppe selbst um.",
+        "Rosa hat den kürzesten Weg zu deinem Herd im Kopf. Sie kennt auch jede Stelle, an der sie sich unterwegs setzen kann."
+      ],
+      "uebung": {
+        "art": "wege",
+        "titel": "Den Weg der blauen Kanne legen",
+        "felder": [
+          [
+            "Durch den Hinterhof",
+            "Der kürzere Weg endet an einer schweren Hoftür. Von innen kann sie jemand öffnen."
+          ],
+          [
+            "An der Straße entlang",
+            "Die Strecke ist länger. Vor der Wäscherei steht eine Bank für Rosa."
+          ],
+          [
+            "Mieke nach der Wäsche",
+            "Mieke kommt an der Bank vorbei. Vor Feierabend darf sie ihren Platz nicht verlassen."
+          ],
+          [
+            "Den Kohlenhändler bitten",
+            "Er wohnt über der Hoftür und ist bis Mittag dort. Danach fährt er seinen Wagen aus."
+          ]
+        ],
+        "kombinationen": [
+          "Der Hof spart Schritte. Bis Mieke nach der Wäsche kommt, musst du die Hoftür selbst halten.",
+          "Der Kohlenhändler verkeilt die Hoftür bis Mittag. Ihr bekommt die Kanne auf dem kurzen Weg hindurch.",
+          "Mieke erwartet euch nach Feierabend an der Bank. Dort könnt ihr die schwere Kanne kurz absetzen.",
+          "Der Händler wartet am Hof, während ihr an der Straße geht. Du musst jemanden zurückschicken, ehe er losfährt."
+        ]
+      },
+      "vertiefung": {
+        "titel": "Der Fleck auf dem Saum",
+        "text": "Nach eurem Gang merkt Rosa, dass von der Kanne ein Spritzer auf ein fertiges Hemd geraten ist. Beim Abholen würde er sofort auffallen. Du kannst waschen, Rosa kann nähen. Der Kessel ist noch warm.",
+        "a": [
+          "Den Fleck gleich auswaschen",
+          "Du wäschst den Saum, Rosa hält dir das Laken zum Trocknen hin. Das Hemd wird erst morgen mitgegeben.",
+          "Für diese Wäsche musstest du einen Tag länger auf deinen Lohn warten."
+        ],
+        "b": [
+          "Rosa um einen frischen Saum bitten",
+          "Rosa trennt das schmale Stück heraus. Du legst einen Stoffrest an. Zusammen werdet ihr fertig, aber der letzte brauchbare Rest ist verbraucht.",
+          "Rosa hat noch den Stoffrest vor Augen, den ihr für den frischen Saum aufgebraucht habt."
+        ]
+      },
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "versorgung": 1
+      },
+      "ort": "An deinem Herd"
+    },
+    {
+      "titel": "Der Henkel ist ab",
+      "text": "Auf der Treppe reißt ein Ende vom Henkel. Mieke hält noch den Draht und Rosa hält die Kanne. Keine Suppe ist verloren. Aber Mieke arbeitet jetzt auf der anderen Seite der Stadt. Sie kann eure Wege nur noch sonntags übernehmen. Rosa möchte mitbestimmen, wie die sechs anderen Tage aussehen.",
+      "a": [
+        "Den Herd nach Rosa verlegen",
+        "Du trägst die Nähsachen zu Rosa. In ihrer Küche wird gekocht und genäht. In deinem eigenen Haus sieht dich tagelang kaum jemand.",
+        "Am Fenster bei Rosa hängen jetzt deine Schnittmuster. Wenn dort der Topf leer bleibt, siehst du es selbst."
+      ],
+      "b": [
+        "Rosa die Abholtage bestimmen lassen",
+        "Rosa schlägt zwei feste Tage vor. Den übrigen Eintopf will sie selbst einteilen. Du richtest deine Aufträge nach ihren Tagen.",
+        "Rosas zwei Kreidestriche auf dem Türrahmen erinnern an die Abholtage. Sie streicht selbst einen aus, wenn sie zurechtkommt."
+      ],
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Die Kanne bei Mieke",
+          "text": "Am Ende der Gasse hält Miekes Tochter Grete eure blaue Kanne in den Händen. Seit dem ersten Gang für Rosa gehörte der Weg zwischen euren Küchen zu Miekes Waschtagen. Jetzt hat sie Arbeit auf der anderen Seite der Stadt. Während Grete dir erklärt, dass sie morgens in der Schule sitzt, löst sich der Henkel. Die Kanne scheppert auf die Stufe. »{name}, soll ich dafür jetzt auch noch von der Schule weg?«",
+          "a": [
+            "Die Runde auf den Waschtag legen",
+            "Du setzt dich zu Mieke. Gemeinsam findet ihr einen Nachmittag, an dem sie ohnehin bei Rosa vorbei kann. Für die anderen Tage trägst du selbst. Grete hat die Schulwoche frei.",
+            "Mieke nimmt sonnabends die geflickte Kanne mit. An den anderen Tagen musst du selbst an Rosas Herd nachsehen."
+          ],
+          "b": [
+            "Rosa mit Grete über den Plan sprechen lassen",
+            "Du gehst nach Schulschluss mit Grete zu Rosa. Grete möchte gern zweimal mit ihr essen, sofern jemand anders den schweren Topf trägt. Rosa holt für morgen einen zweiten Löffel.",
+            "Zweimal in der Woche kommt Grete nach der Schule zu Rosa. Bleibt die Tür zu, weiß Grete, bei wem sie klopfen kann."
+          ],
+          "ort": "Am Küchentisch über der Wäscherei",
+          "wirkungA": {
+            "belastung": 1
+          },
+          "wirkungB": {
+            "rueckhalt": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Rosa bleibt unten",
+      "text": "Rosa liegt mit Fieber im unteren Zimmer beim Kohlenhändler. Im Hinterhaus bleibt ihre Tür zu. Als du sie findest, steht auf der Bettkante eine Tasse mit kalter Suppe. »Alle meinen es gut, {name}. Aber aufstehen und die Tasse nehmen, das muss ich selber können.« Im Vorderhaus warten die genähten Hemden auf dich.",
+      "a": [
+        "Bis zu ihrem Abendessen bleiben",
+        "Du stellst den Stuhl ans Bett und bleibst, bis Rosa selbst trinken kann. Die fertigen Hemden trägst du erst am Morgen fort.",
+        "Rosa erinnert sich vom Fieberabend an deinen Ärmel auf dem Stuhl. Sie wusste, dass du noch da warst."
+      ],
+      "b": [
+        "Mit dem Händler Essenszeiten teilen",
+        "Du bringst ihm den zweiten Stuhl. Er bleibt mittags am Bett, du kommst abends. Rosa rückt die Tasse dahin, wo ihre Hand sie findet.",
+        "Auf dem Stuhl am Bett ist ein heller Ring von der Tasse geblieben. Rosa stellte sie für jeden Besuch selbst zurecht."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "ort": "Im unteren Zimmer beim Kohlenhändler"
+    },
+    {
+      "titel": "Was die Kanne sagt",
+      "text": "Im Frühjahr sitzen du und Rosa auf der Stufe zwischen euren Höfen. Den Henkel hat jemand mit Draht geflickt. Rosa drückt die Kanne in deine Hand. »{name}, damals hab ich gefragt, wer einen leeren Topf bemerkt. Mittlerweile sitzt du wieder bis nachts über den Hemden. Wer schaut eigentlich nach dir?« Diesmal bringst du ihr eine ehrliche Antwort.",
+      "a": [
+        "Rosa um den ersten Besuch bitten",
+        "Am Donnerstag steht Rosa mit Kartoffelsuppe vor deiner Tür. Sie hat unterwegs zweimal gerastet. »Du hättest es auch früher sagen können.« Zum ersten Mal musst du die Kanne nur entgegennehmen.",
+        "Rosa brachte dir die Kanne selbst."
+      ],
+      "b": [
+        "Beide Küchen in den Plan schreiben",
+        "Auf ein Stück Schnittpapier malst du zwei Töpfe. Rosa setzt den ersten Strich unter deinen. Am Abend wartet Mieke vor deiner Tür, bis du den Riegel hebst.",
+        "Auf eurem Plan stand am Ende auch deine Küche."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Den ersten Donnerstag bei Rosa weißt du noch. Du hattest auf dem Hinweg geglaubt, nur einen leeren Topf zurückzubringen.",
+        "b": "Mieke kann die Stelle an der Tür noch zeigen, an die sie als Erste die leere Kanne stellen sollte."
+      },
+      "ort": "Auf der Stufe zwischen den Höfen"
+    }
+  ]
+}

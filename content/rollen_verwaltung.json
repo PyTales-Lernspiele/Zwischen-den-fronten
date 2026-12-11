@@ -1,0 +1,169 @@
+{
+  "id": "verwaltung",
+  "person": "Rebekka Salomon",
+  "frage": "Kann Frau Salomon selbst sehen, was mit ihrem Antrag geschieht?",
+  "ort": "Der Schalter mit dem violetten Löschpapier",
+  "jahre": [
+    {
+      "titel": "Die andere Seite des Schalters",
+      "text": "Am ersten Morgen im Gemeindeamt legst du ein frisches Stück violettes Löschpapier auf den Tisch. Rebekka Salomon steht am Schalter. Ihr Mann ist eingezogen worden. Sie hat wegen der Unterstützung für ihre Familie ein Blatt abgegeben und weiß nicht, bei wem es liegt. »{name}, kannst du mir einen Weg zeigen, auf dem ich selbst danach fragen kann?« Du versprichst es ihr. Hinter ihr klopft schon der Nächste an die Scheibe.",
+      "a": [
+        "Den Eingang für sie aufsuchen",
+        "Du findest das Blatt unter dem Datum von gestern. Auf einem Zettel notierst du ihr Datum und Zimmer. Sie steckt ihn neben das Haushaltsgeld.",
+        "Rebekka fragt jetzt mit Datum und Zimmer nach. Wenn der zuständige Schreiber wechselt, muss sie die Stufen dennoch zweimal steigen."
+      ],
+      "b": [
+        "Den Weg durch das Amt mitgehen",
+        "Du schließt den Schalter für einen Augenblick und gehst mit ihr bis zum richtigen Tisch. Die Leute in der Reihe rücken ungeduldig nach. Rebekka liest den Namen an der Tür selbst.",
+        "Rebekka findet den Tisch im oberen Stock allein. Eine andere Frau hat sich von ihr schon dorthin führen lassen."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Ein Platz am Tisch",
+      "text": "Der Betrag aus der Unterstützung deckt immer weniger von Rebekkas Einkäufen. Sie will der Gemeinde aufschreiben, was sie von ihrem Geld kaufen kann. Wenn du für sie schreibst, wird sie eigene Wörter durchstreichen dürfen? Sie legt ihren stumpfen Bleistift quer auf das Löschpapier. Die Mittagspause reicht für einen Entwurf.",
+      "a": [
+        "Rebekka selbst rechnen lassen",
+        "Sie setzt Brot, Miete und Brennstoff auf das Papier. Du zeigst ihr, an welche Stelle im Gesuch die Rechnung gehört. Für eine saubere Abschrift fehlt die Zeit.",
+        "Rebekka hat das Blatt mit ihren Zahlen behalten. Sie kann inzwischen die alte Rechnung neben die neuen Preise legen."
+      ],
+      "b": [
+        "Nach ihrem Diktat schreiben",
+        "Du schreibst groß genug, dass Rebekka mitlesen kann. Sie streicht den Satz von der Dankbarkeit. »Ich will wissen, was uns zusteht.« Du lässt die Zeile frei.",
+        "Rebekka erinnert sich an die gestrichene Zeile. Wenn andere am Schalter für sie sprechen, unterbricht sie sie inzwischen."
+      ]
+    },
+    {
+      "titel": "Zwei Lesarten einer Tür",
+      "text": "Während einer Sprechstunde fällt die Tür vor Rebekka ins Schloss. Auf dem Flur heißt es, man nehme heute keine Gesuche mehr an. Dein Kollege im Zimmer glaubt, alle Wartenden hätten den Aushang zur späteren Öffnung gelesen. Rebekka hat nur den Rücken der Leute vor dem Zettel gesehen. »{name}, soll ich morgen noch einmal anstehen?«, fragt sie dich.",
+      "a": [
+        "Die Öffnungszeit laut ansagen",
+        "Du öffnest die Tür und liest den Zettel vor. Wer gerade auf dem Flur steht, hört den neuen Termin. Rebekka bleibt, bis auch die hinterste Person ihn wiederholt hat.",
+        "Die Leute am Ende des Flurs kennen inzwischen deine Stimme. Wenn eine Tür zugeht, warten einige auf deine Ansage."
+      ],
+      "b": [
+        "Den Aushang vom Flur aus versetzen",
+        "Rebekka zeigt dir, wo sie den Zettel sehen kann. Ihr hängt ihn vor die erste Biegung. Heute sind einige Wartende schon nach Hause gegangen.",
+        "Neben dem Aushang an der Biegung ist ein heller Fleck im Putz. Rebekka zeigt den Zettel oft anderen, bevor sie selbst ansteht."
+      ],
+      "uebung": {
+        "art": "spuren",
+        "titel": "Vor der Tür und hinter der Tür",
+        "felder": [
+          [
+            "Mit Rebekka im Flur stehen",
+            "»Alle sahen die Klinke runtergehen. Hätte der Mann hinter mir nicht weitergemusst, stünde ich wohl noch hier.«"
+          ],
+          [
+            "Den Kollegen am Pult fragen",
+            "»Ich hörte Schritte im Flur und dachte, die Leute gehen nach dem Lesen. Bis über die Biegung kann ich aus dem Zimmer gar nicht schauen.«"
+          ]
+        ]
+      },
+      "vertiefung": {
+        "titel": "Papier für morgen",
+        "text": "Als der Flur leer ist, hebt Rebekka einen abgetretenen Zettel auf. Eine Wartende hat darauf ihre Frage aufgeschrieben und sie dann verloren. Ihr Name steht nicht dabei. Rebekka möchte, dass sie morgen mit der Frage wiederkommen kann, ohne dass der ganze Flur mitliest.",
+        "a": [
+          "Den Zettel am Pult verwahren",
+          "Du legst ihn verdeckt aufs Pult und schreibst an die Tür, dass hier ein Blatt gefunden wurde. Die Besitzerin muss sich selbst melden.",
+          "Neben dem Löschpapier ist inzwischen ein Platz für vergessene Blätter frei."
+        ],
+        "b": [
+          "Rebekka nach der Wartenden sehen lassen",
+          "Rebekka holt die Frau unten auf der Treppe ein und fragt leise nach. Noch vor der Haustür erkennt die Frau das Blatt an der abgerissenen Ecke.",
+          "Rebekka ist der Frau von der Treppe später noch einmal begegnet. Diesmal kannten sie ihre Namen."
+        ]
+      },
+      "wirkungA": {
+        "aufmerksamkeit": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "ort": "Der Flur vor der Amtsstube"
+    },
+    {
+      "titel": "Der geliehene Name",
+      "text": "Rebekka kommt mit ihrer neuen Nachbarin Adele. Adele möchte nach ihrem Antrag fragen, versteht aber die Wörter auf dem Blatt kaum. Der Schreiber spricht gleich Rebekka an. Rebekka legt die Hand aufs violette Papier. »Ich kann sie begleiten, {name}. Für sie unterschreiben will ich nicht.« Hinter den beiden wächst die Schlange.",
+      "a": [
+        "Das Blatt mit Adele durchgehen",
+        "Du liest Satz für Satz vor und fragst Adele, wie sie es selbst sagen würde. Rebekka stützt das Blatt. Am Nebenschalter muss ein Kollege eure Wartenden übernehmen.",
+        "Adele kommt jetzt mit einem eigenen Blatt zum Schalter. Rebekka begleitet sie nur noch, wenn sie darum bittet."
+      ],
+      "b": [
+        "Eine zweite Sprechzeit verabreden",
+        "Du gibst Adele einen eigenen Termin nach dem Andrang. Sie muss noch einmal den Weg machen, kann dort aber ohne Zuhörer sprechen.",
+        "Adele kennt den ruhigeren Teil der Sprechstunde. Für die zusätzliche Stunde braucht sie jemanden, der auf ihr Kind achtet."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      }
+    },
+    {
+      "titel": "Ein Brief ohne Entlassungstag",
+      "text": "Rebekkas Mann hat vom Heimweg geschrieben. Er weiß noch nicht, wann er entlassen wird. Im Amt ist sein Name nun mit einem Fragezeichen versehen. Rebekka will erfahren, ob die Unterstützung weiterläuft und welche Nachricht sie melden muss. Neben dir steht die Kiste mit den offenen Vorgängen. Du darfst über den Betrag nicht entscheiden. Was kannst du heute verlässlich tun?",
+      "a": [
+        "Eine schriftliche Auskunft erbitten",
+        "Du legst Rebekkas eigene Frage oben auf das Blatt und gibst ihr den Eingangstag mit. Auf die Antwort muss sie warten.",
+        "Rebekka hat ihre Frage schriftlich zurückbekommen, mit dem Namen eines Ansprechpartners. Die Antwort liegt bei ihren Papieren."
+      ],
+      "b": [
+        "Mit Rebekka zum Zuständigen gehen",
+        "Du bleibst neben Rebekka, während sie ihren Fall erklärt. Sie erfährt, mit welcher Stelle sie den tatsächlichen Heimkehrtag klären kann. Die Wartenden am Schalter zählen die Minuten.",
+        "Rebekka hat sich die Tür gemerkt, an der ihr zusammen standet. Nach der Heimkehr konnte sie dort selbst nachfragen."
+      ],
+      "ort": "Am Schalter im Gemeindeamt",
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Jemand, der die Stufen kennt",
+          "text": "Unten an der Treppe steht Rebekka, oben steht ein junger Mann mit einem Antrag. »Ich habe dem Herrn erzählt, wie du damals mit mir durchs Amt gegangen bist, {name}. Jetzt hat er schon drei Türen versucht.« Der Mann hat das Schreiben seiner Mutter mitgebracht. Ihr Mann ist im Dienst, die Familie zieht um. Sie will wissen, an welche Stelle sie sich künftig wenden soll. Der Schreiber von damals sitzt inzwischen in einem anderen Zimmer.",
+          "a": [
+            "Die beiden zum neuen Zimmer begleiten",
+            "Du klopfst an, bis die zuständige Person selbst herauskommt. Rebekka lässt den jungen Mann für seine Mutter fragen. An deinem Pult sammelt sich Arbeit an.",
+            "Der junge Mann hat seiner Mutter den Namen aus dem neuen Zimmer mitgebracht. Rebekka geht inzwischen mit, ohne die Fragen anderer zu übernehmen."
+          ],
+          "b": [
+            "Mit Rebekka einen Wegzettel zeichnen",
+            "Rebekka zeichnet zwei Treppenläufe und die Biegung auf einen Zettel. Du setzt die heutige Zimmernummer dazu. Der Mann fragt selbst und bringt euch den Zettel mit einer Korrektur zurück.",
+            "Rebekkas Zeichnung liegt noch am Schalter. In der oberen Ecke steht das Datum, damit niemand den Weg für unveränderlich hält."
+          ],
+          "ort": "Am Treppenabsatz im Gemeindeamt",
+          "wirkungA": {
+            "belastung": 1
+          },
+          "wirkungB": {
+            "rueckhalt": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Der Platz des Besuchers",
+      "text": "Rebekka steht noch einmal vor deiner Scheibe. Ihr Mann ist wieder da. In der Hand hat sie einen gefalteten Bogen mit drei Zeilen. Sie will einen Hinweis für Menschen schreiben, die zum ersten Mal ins Amt kommen. »Ich kenne jetzt die Wege. Aber mir hat am Anfang ein Satz gefehlt. Was hättest du mir auf die Tür geschrieben, {name}?«",
+      "a": [
+        "Rebekka den Hinweis schreiben lassen",
+        "Rebekka schreibt, wo man nach dem Verbleib eines Gesuchs fragen kann. Du hängst den Zettel auf Augenhöhe an. Daneben bleibt Platz für neue Fragen. Von deiner Seite des Schalters hättest du diesen Platz nie gesehen.",
+        "An der Tür hing Rebekkas eigener Hinweis."
+      ],
+      "b": [
+        "Ihr das leere Pult zeigen",
+        "Du setzt dich auf die Wartebank, Rebekka ans Pult. Sie prüft vom Stuhl aus, ob man den Fragenden ins Gesicht sehen kann. Dann dreht sie den Stuhl ein Stück zur Tür. So beginnt eure nächste Sprechstunde.",
+        "Rebekka veränderte den Blick vom Pult aus."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Zwischen ihren Papieren steckt noch dein erster Zettel mit Datum und Zimmer. Die Bleistiftzahl ist fast ausgerieben.",
+        "b": "Auf der Treppe bleibt sie kurz an der Stufe stehen, auf der ihr euch damals zum ersten Mal vorgestellt habt."
+      }
+    }
+  ]
+}

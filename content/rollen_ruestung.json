@@ -1,0 +1,176 @@
+{
+  "id": "ruestung",
+  "person": "Lene und ihr Sohn Paul",
+  "frage": "Wer holt Paul, wenn Lene nach Schichtende an der Bank bleiben muss?",
+  "ort": "Die Bank in der Werkhalle und das kleine Tor im Hof",
+  "jahre": [
+    {
+      "titel": "Die Haarnadel",
+      "text": "Am ersten Morgen im Werk zeigt dir Lene den Haken für deinen Mantel. Statt eines Bandes steckt eine rote Haarnadel in ihrer Kappe. »{name}, mein Paul wartet nach der Schule am kleinen Tor«, sagt sie. »Wenn sie uns länger hier behalten, wer sagt ihm Bescheid?« Du versprichst ihr, dafür zu sorgen, dass Paul am Tor jemanden findet. Heute hat Paul schulfrei. Lene hat ihn mitgebracht, damit er den Weg kennenlernt. Da ruft der Meister sie zu sich. Im Hof steht Paul mit einem viel zu großen Schlüssel um den Hals.",
+      "a": [
+        "Paul zum Pförtner bringen",
+        "Du gehst zu Paul. Der Pförtner erlaubt ihm, auf der Bank in seiner Stube zu warten. Lene findet euch dort, als endlich das Tor aufgeht.",
+        "Paul kennt die Pförtnerstube jetzt von innen. Im Winter hat er auf der Bank Hausaufgaben gemacht, bis Lene kam."
+      ],
+      "b": [
+        "Pauls Nachbarin holen",
+        "Paul zeigt dir das Fenster der Nachbarin gegenüber. Du bittest sie, ihn an langen Tagen hereinzurufen. Lene muss abends nur über die Straße.",
+        "Am Fenster gegenüber steht noch der zweite Becher für Paul. Solange dort Licht brennt, weiß Lene, wo sie ihn suchen muss."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "ort": "Das kleine Werktor"
+    },
+    {
+      "titel": "Der Lohnzettel",
+      "text": "Lene bekommt ihren Lohn nach Stückzahl. An einem der Tage, an denen sie Paul rechtzeitig abholen konnte, sind weniger fertige Teile gezählt worden. Auf dem Zettel ist die Summe klein. »Er braucht Brot genauso wie eine Mutter, die kommt«, sagt sie zu dir. Du arbeitest an der nächsten Bank und kennst beide Seiten der Rechnung.",
+      "a": [
+        "Eine Woche Striche für die Zeit führen",
+        "Du ritzt die Wartezeit neben der Bank ins Pausenbrett. Bald könnt ihr zeigen, wie viel Schichtzeit fürs Warten auf Material vergeht. Lene muss ihren Zettel offenlegen.",
+        "Die Striche für die verlorene Zeit sind im Pausenbrett geblieben. Lene kann mit dem Finger eine ganze Stunde nachfahren."
+      ],
+      "b": [
+        "Mit Lene die Abholung wechseln",
+        "Du holst Paul an zwei Abenden. Lene bleibt dafür einmal bei deiner Bank, wenn du zeitig hinausmusst. Der kleine Lohn vom ersten Zettel bleibt klein.",
+        "Paul kennt jetzt auch deine Schritte im Hof. An Tagen, an denen du ihn holst, nimmt Lene etwas mehr Lohn nach Hause."
+      ],
+      "vertiefung": {
+        "titel": "Der Schlüssel auf dem Küchentisch",
+        "text": "Nach der Schicht bringt Paul seinen Schlüssel zu Lene. Die Schnur scheuert ihm am Hals. »Ich will selber aufschließen«, sagt er. »Bloß soll nicht immer gleich jeder meinen Schlüssel sehen.« Lene holt ihre Nähsachen. In einer Stunde beginnt deine nächste Verabredung.",
+        "a": [
+          "Eine Tasche einnähen",
+          "Du hältst die Jacke, Lene näht eine kleine Innentasche. Paul probiert, ob er den Schlüssel allein herausbekommt. Dein anderer Termin muss warten.",
+          "Paul zeigt dir bisweilen noch die Innentasche, in der er seither den Schlüssel trägt."
+        ],
+        "b": [
+          "Paul eine kurze Schlaufe machen lassen",
+          "Du reichst Paul die Schnur. Er bindet sie selbst ans Knopfloch innen am Rock. Das erste Mal braucht er dich noch zum Lösen des Knotens.",
+          "An dem Knoten seines ersten Versuchs erkennt Paul seine Jacke unter vielen."
+        ]
+      },
+      "wirkungA": {
+        "aufmerksamkeit": 1
+      },
+      "wirkungB": {
+        "versorgung": 1
+      }
+    },
+    {
+      "titel": "Schweigen hinter Glas",
+      "text": "Im Hof steht Paul vor dem geschlossenen Fenster des Pförtners. Lene denkt, er sei wieder zu spät aus der Schule gekommen. Paul sagt, er sei die ganze Zeit da gewesen. Der alte Pförtner macht keinen Spätdienst mehr. Sein Nachfolger kann den Jungen noch kaum von den anderen am Tor unterscheiden. Paul möchte diesmal selbst erklären, was passiert ist.",
+      "a": [
+        "Paul den Weg zeigen lassen",
+        "Paul führt euch vom kleinen Tor bis zur Bank. Von innen verdeckt dort ein Stapel Kisten die Sicht. Der neue Pförtner rückt den Stuhl ans andere Fenster.",
+        "Wenn Lene vom Werk aus hinübersieht, erkennt sie jetzt den Stuhl am zweiten Fenster. Paul hat ihr den blinden Fleck gezeigt."
+      ],
+      "b": [
+        "Ein hörbares Zeichen verabreden",
+        "Paul probiert mit seinem Schlüssel zwei kurze Schläge gegen den hölzernen Rahmen. Lene hört sie sogar aus dem Hof. An lauten Tagen muss sie ans Fenster kommen.",
+        "Paul klopft zweimal, wenn er da ist. In einer stillen Minute hört Lene das Zeichen schon vom Mantelhaken aus."
+      ],
+      "uebung": {
+        "art": "spuren",
+        "titel": "Ein Tor aus zwei Blickwinkeln",
+        "felder": [
+          [
+            "Am Fenster des Pförtners",
+            "»Ich sah niemanden auf der Bank«, sagt der neue Pförtner. Er saß dort, wo die Kisten fast bis ans Fenster reichen."
+          ],
+          [
+            "Auf Pauls Bank",
+            "Paul streckt sich. Über den Kisten ist nur die Mütze des Pförtners zu sehen. »Aufs Holz habe ich geklopft, aber drinnen ging die Glocke.«"
+          ]
+        ]
+      }
+    },
+    {
+      "titel": "Der freie Stuhl",
+      "text": "Lene hat Nachtschicht. Am Tor steht morgens ein fremdes Mädchen neben Paul. Seine Mutter hat im Werk angefangen. »Ich hab ihr gesagt, dass hier immer jemand kommt«, erklärt Paul. Lene fährt sich mit der roten Nadel durch die Haare. Sie hat Paul einmal abgeholt. Für alle Kinder im Hof kann sie sich nach der Nachtschicht kaum wachhalten.",
+      "a": [
+        "Mit den Eltern die Zeiten tauschen",
+        "Du bleibst am Tor, während Lene schlafen geht. Am Nachmittag zeichnen zwei Eltern ihre Abholzeiten auf die Rückseite eines Lohnzettels. Ein Abend bleibt offen.",
+        "Der Zettel mit den Abholzeiten wandert von Mantel zu Mantel. Die freie Stelle wird jede Woche neu besprochen."
+      ],
+      "b": [
+        "Mit Paul das Mädchen nach Hause bringen",
+        "Du lässt Paul die Straße zeigen und lernst die Mutter des Mädchens kennen. Für diese beiden Kinder gibt es jetzt einen gemeinsamen Weg. Andere warten weiter am Tor.",
+        "Paul und das Mädchen haben ihren Heimweg eingeübt. Wenn ein anderes Kind mitwill, fragen sie zuerst bei dir nach."
+      ],
+      "wirkungA": {
+        "belastung": 1
+      },
+      "wirkungB": {
+        "rueckhalt": 1
+      },
+      "alternative": {
+        "jahr": 1914,
+        "szene": {
+          "titel": "Wenn das Fenster dunkel bleibt",
+          "text": "Paul zupft dich am Ärmel, ehe du die Halle betrittst. Am Fenster gegenüber hängt ein graues Tuch. Die Nachbarin, die du damals zu ihm geholt hast, packt ihre Sachen. Ihre Tochter nimmt sie zu sich. In der Stube zeigt sie Paul noch seinen Becher und fragt, ob er ihn behalten will. »Wo gehe ich morgen hin, {name}?«, fragt er, als die Tür hinter euch zufällt.",
+          "a": [
+            "Mit Paul seine Tante besuchen",
+            "Paul liest die Hausnummern bis zur Wohnung seiner Tante vor. Sie ist an zwei Nachmittagen zu Hause. Für die anderen verabredet ihr einen Treffpunkt bei Lene.",
+            "Paul kann jetzt den Weg zur Tante allein. Am Fenster gegenüber sucht er den Becher trotzdem noch manchmal."
+          ],
+          "b": [
+            "Den Becher mit an Lenes Tor nehmen",
+            "Du nimmst Paul zur Wachstube mit. Er stellt den Becher auf die Bank und fragt den neuen Pförtner, ob er dort auf Lene warten darf. Der Mann sagt für seine Schicht zu.",
+            "Wenn Lene durch die Scheibe sieht, erkennt sie Pauls Becher auf der Bank. Beim Wechsel der Wache muss sie weiter nach ihm sehen."
+          ],
+          "ort": "Im Zimmer gegenüber dem Werk",
+          "wirkungA": {
+            "belastung": 1
+          },
+          "wirkungB": {
+            "rueckhalt": 1
+          }
+        }
+      }
+    },
+    {
+      "titel": "Lene kommt vor der Glocke",
+      "text": "Seit den Umbrüchen im November reden die Leute in der Halle darüber, wer nach Kriegsende Arbeit haben wird. Heute hat man eine Bank stillgelegt. Lene kommt lange vor der Glocke aus dem Tor. Paul sieht die rote Nadel und läuft schon los. »{name}, morgen brauche ich vielleicht eine andere Arbeit. Aber wer steht dann hier am Tor?«",
+      "a": [
+        "Bei Lene und Paul zu Hause nachsehen",
+        "Du lässt die Halle hinter dir. Zu dritt zählt ihr das Geld im Küchenschrank. Jetzt weißt du, wie lange Lene sich die Zeit am Tor leisten kann.",
+        "Lene hat das Geld im Schrank weitergezählt. Zum Frühjahr sagt sie dir offen, an welchen Tagen sie am Tor fehlen wird."
+      ],
+      "b": [
+        "Die anderen Eltern zusammenrufen",
+        "Am kleinen Tor fragst du, wer noch Schichten hat und wer schon sucht. Manche antworten sofort, manche ziehen ihre Kinder an sich. Lene erfährt von einer freien Stelle.",
+        "Auf der Bank treffen sich inzwischen Eltern vor und nach der Schicht. Lene hat dort von Arbeit erfahren und von Tagen, an denen jemand fehlt."
+      ],
+      "wirkungA": {
+        "rueckhalt": 1
+      },
+      "wirkungB": {
+        "aufmerksamkeit": 1
+      },
+      "ort": "Vor der stillgelegten Werkhalle"
+    },
+    {
+      "titel": "Der Schlüssel passt noch",
+      "text": "Im Frühjahr legt Paul seinen großen Schlüssel auf die Bank. »{name}, ich kann schon allein heim«, sagt er. »Aber da drüben wartet einer, der das Tor noch gar nicht kennt.« Lene schiebt die rote Haarnadel zurecht. Damals wolltest du dafür sorgen, dass Paul nach der Schule jemanden findet. Jetzt steht er selbst an der Seite eines Kleineren und sieht zu dir auf.",
+      "a": [
+        "Paul die Vorstellung überlassen",
+        "Paul stellt den Jungen beim Namen vor. Du gehst einmal mit bis zum Fenster und wartest, bis eine erwachsene Person den Kleinen übernimmt. Paul nimmt seinen Schlüssel und geht heim. Er durfte selbst entscheiden, wann er dich noch braucht.",
+        "Paul zeigte einem anderen Kind den Weg."
+      ],
+      "b": [
+        "Selbst am Tor bleiben",
+        "Du setzt dich neben den Jungen und schickst Paul beruhigt nach Hause. Lene sieht durchs Fenster, wie er mit seinem Schlüssel aufschließt. Das Versprechen hat ihn bis an seine eigene Tür gebracht.",
+        "Am kleinen Tor blieb ein Platz für das nächste Kind."
+      ],
+      "rueckgriff": {
+        "jahr": 1914,
+        "a": "Genau hier saß Paul, als du ihn am ersten Morgen zum Pförtner mitnahmst. Seine Schuhe reichten noch nicht bis auf den Boden.",
+        "b": "Paul zeigt auf das Fenster der Nachbarin, zu der du ihn am ersten Morgen begleitet hast. Er weiß noch, dass sie ihm eine warme Tasse hingestellt hat."
+      },
+      "ort": "Auf der Bank beim kleinen Tor"
+    }
+  ]
+}
