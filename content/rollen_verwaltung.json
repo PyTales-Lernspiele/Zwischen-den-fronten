@@ -6,7 +6,7 @@
   "jahre": [
     {
       "titel": "Die andere Seite des Schalters",
-      "text": "Am ersten Morgen im Gemeindeamt legst du ein frisches Stück violettes Löschpapier auf den Tisch. Rebekka Salomon steht am Schalter. Ihr Mann ist eingezogen worden. Sie hat wegen der Unterstützung für ihre Familie ein Blatt abgegeben und weiß nicht, bei wem es liegt. »{name}, kannst du mir einen Weg zeigen, auf dem ich selbst danach fragen kann?« Du versprichst es ihr. Hinter ihr klopft schon der Nächste an die Scheibe.",
+      "text": "Am ersten Morgen im Gemeindeamt sitzt du hinter der Scheibe. Vor dir liegt das Buch, in das die Anträge eingetragen werden. Eine Frau legt die Hand auf das violette Löschpapier am Schalter. »Rebekka Salomon. Mein Mann ist eingezogen worden. Gestern habe ich hier um Geld für meine Familie gebeten. Wer hat jetzt mein Blatt?« Du stellst dich vor: »{vollerName}. Ich sehe nach.« Rebekka bleibt stehen. »Und wenn Sie morgen nicht hier sind?« Du versprichst ihr zu zeigen, wie sie ihren Antrag selbst wiederfindet. Hinter ihr wartet schon der Nächste.",
       "a": [
         "Den Eingang für sie aufsuchen",
         "Du findest das Blatt unter dem Datum von gestern. Auf einem Zettel notierst du ihr Datum und Zimmer. Sie steckt ihn neben das Haushaltsgeld.",
@@ -22,7 +22,8 @@
       },
       "wirkungB": {
         "rueckhalt": 1
-      }
+      },
+      "ort": "Gemeindeamt · Schalter für Familienunterstützung"
     },
     {
       "titel": "Ein Platz am Tisch",

@@ -31,9 +31,9 @@ fun GameContent.jahresSpur(state: GameState): String? {
     ).filter { it.isNotBlank() }.distinct().joinToString(" ").ifBlank { null }
 }
 
-fun GameContent.rollenkarte(state: GameState, rolle: Rollenbogen, szene: Rollenszene, zusatz: Boolean): Ereignis {
+fun GameEngine.rollenkarte(state: GameState, rolle: Rollenbogen, szene: Rollenszene, zusatz: Boolean): Ereignis {
     val name = requireNotNull(state.person).vorname
-    fun einsetzen(text: String) = text.replace("{name}", name)
+    fun einsetzen(text: String) = text.replace("{vollerName}", state.person.vollerName).replace("{name}", name)
     val jahr = state.jahr
     val id = rollenId(rolle, jahr)
     val rueckgriff = szene.rueckgriff?.let { frueher ->
@@ -43,7 +43,11 @@ fun GameContent.rollenkarte(state: GameState, rolle: Rollenbogen, szene: Rollens
             else -> null
         }
     }
-    val uebergang = if (zusatz) null else jahresSpur(state)
+    val uebergang = when {
+        zusatz -> null
+        jahr == 1914 -> einstiegsbruecke(state)
+        else -> content.jahresSpur(state)
+    }
     val text = listOfNotNull(uebergang, rueckgriff, szene.text).joinToString("\n\n", transform = ::einsetzen)
     fun option(daten: List<String>, wirkung: Map<WertSchluessel, Int>): EreignisOption {
         val ausgang = einsetzen(daten[1])

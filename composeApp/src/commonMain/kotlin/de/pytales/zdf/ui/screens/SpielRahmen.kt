@@ -53,8 +53,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
+import de.pytales.zdf.ui.components.ArchivDialog
+import de.pytales.zdf.ui.components.LocalDialogImSpiel
+import de.pytales.zdf.ui.components.WertErklaerKarte
+import de.pytales.zdf.ui.components.LiveEmotionDetailKarte
 import de.pytales.zdf.audio.Klang
 import de.pytales.zdf.audio.LocalKlangSpieler
 import de.pytales.zdf.content.GameContent
@@ -114,6 +116,23 @@ internal fun SpielBuehnenRahmen(
         UiStateMapper.mapLiveEmotion(engine, gameState)
     }
     val zeigeRandLeiste = uiState.kopfleisteEingeklappt && metrik.kopfNebeneinander
+
+    if (LocalDialogImSpiel.current && uiState.hatOffeneErklaerKarte) {
+        val schliessen = {
+            onWertErklaerungChange(null)
+            onEmotionDetailsOffenChange(false)
+        }
+        ArchivDialog(schliessen) {
+            Column(Modifier.widthIn(max = 520.dp).verticalScroll(rememberScrollState()).padding(16.dp)) {
+                if (uiState.emotionDetailsOffen) {
+                    LiveEmotionDetailKarte(emotion = emotionUi, onSchliessen = schliessen)
+                } else {
+                    WertErklaerKarte(werteUi.find { it.schluessel == uiState.ausgewaehlterWert }, schliessen)
+                }
+            }
+        }
+        return
+    }
 
     Column(
         modifier = modifier
@@ -420,14 +439,7 @@ internal fun EinstellungenDialog(
     val imStartmenue = uiState.gameState.phase is GamePhase.Start
     val direktwahlAktiv = uiState.gameState.direktwahlAktiv
 
-    Dialog(
-        onDismissRequest = onSchliessen,
-        properties = DialogProperties(
-            dismissOnBackPress = true,
-            dismissOnClickOutside = true,
-            usePlatformDefaultWidth = false,
-        ),
-    ) {
+    ArchivDialog(onSchliessen) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -586,14 +598,7 @@ internal fun GrundsaetzeDialog(
     val metrik = ArchivTheme.metrik
     val roemisch = listOf("I", "II", "III", "IV")
 
-    Dialog(
-        onDismissRequest = onSchliessen,
-        properties = DialogProperties(
-            dismissOnBackPress = true,
-            dismissOnClickOutside = true,
-            usePlatformDefaultWidth = false,
-        ),
-    ) {
+    ArchivDialog(onSchliessen) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -1117,14 +1122,7 @@ internal fun VerlassenSicherheitsDialog(
     val farben = ArchivTheme.farben
     val metrik = ArchivTheme.metrik
 
-    Dialog(
-        onDismissRequest = onBleiben,
-        properties = DialogProperties(
-            dismissOnBackPress = true,
-            dismissOnClickOutside = true,
-            usePlatformDefaultWidth = false,
-        ),
-    ) {
+    ArchivDialog(onBleiben) {
         Box(
             modifier = Modifier
                 .fillMaxWidth()

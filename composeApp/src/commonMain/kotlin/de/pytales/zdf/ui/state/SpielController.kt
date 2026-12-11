@@ -177,7 +177,18 @@ class SpielController(
     private val _uiState = MutableStateFlow(
         runCatching {
             speicher?.lesen()?.let { text ->
-                Spielstand.dekodieren(text).also { letzterSpielstand = text }
+                val geladen = Spielstand.dekodieren(text)
+                letzterSpielstand = text
+                val morgen = engine.aktualisiereOffenenMorgen(geladen.gameState)
+                if (morgen == geladen.gameState) geladen else {
+                    val neu = geladen.copy(gameState = morgen)
+                    val aktualisiert = Spielstand.kodieren(neu)
+                    runCatching { requireNotNull(speicher).schreiben(aktualisiert) }
+                        .fold(
+                            onSuccess = { letzterSpielstand = aktualisiert; neu },
+                            onFailure = { neu.copy(speicherHinweis = "Der aktualisierte Spielstand konnte nicht gesichert werden.") },
+                        )
+                }
             } ?: startZustand
         }.getOrElse { startZustand.copy(speicherHinweis = "Der letzte Spielstand konnte nicht geladen werden.") }
     )

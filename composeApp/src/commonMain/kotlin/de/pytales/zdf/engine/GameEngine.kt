@@ -320,6 +320,52 @@ class GameEngine(
     // Kapitel- & Ereignisschleife
     // -------------------------------------------------------------------------
 
+    fun einstiegsbruecke(state: GameState): String {
+        val person = state.person ?: return ""
+        val weg = when {
+            state.direktwahlPfad != null -> when (requireNotNull(state.direktwahlPfad)) {
+                Pfad.HEIMAT -> "Bei der Direktwahl hast du die Heimat gewählt."
+                Pfad.FRONT -> "Bei der Direktwahl hast du die Front gewählt. Jetzt steht deine Abfahrt bevor."
+                Pfad.ETAPPE -> "Bei der Direktwahl hast du die Etappe gewählt, das Gebiet hinter der Front."
+            }
+            person.vermerk == MusterungsVermerk.UK ->
+                "Bei der Musterung wurdest du als unabkömmlich eingestuft. Deine Arbeit wird in der Heimat gebraucht."
+            person.vermerk == MusterungsVermerk.ZURUECK ->
+                "Bei der Musterung wurdest du zurückgestellt. Dein Jahrgang ist noch nicht aufgerufen."
+            person.musterung == MusterungsGrad.AV ->
+                "Die Musterung ergab »arbeitsverwendungsfähig«. Du bleibst für eine Arbeit in der Heimat."
+            person.musterung == MusterungsGrad.DU ->
+                "Die Musterung ergab »dauernd untauglich«. Du wirst nicht zum Militär eingezogen."
+            person.musterung == MusterungsGrad.KV ->
+                "Nach der Musterung wurdest du einer Einheit an der Front zugeteilt."
+            person.musterung == MusterungsGrad.GV ->
+                "Nach der Musterung wurdest du zum Dienst hinter der Front eingeteilt."
+            else -> ""
+        }
+        val stelle = person.erwerbId?.let { content.erwerbById[it]?.titel }
+        val aufgabe = when {
+            person.erwerbId == "lazarett" && state.direktwahlPfad == Pfad.ETAPPE ->
+                "Dort beginnt dein Dienst im Lazarett."
+            person.erwerbId == "lazarett" && state.einstiegKontext == EinstiegKontext.KEINER &&
+                state.protokoll.any { it.ereignisId == EREIGNIS_EINSTIEG_ETAPPE } ->
+                if (state.pfad == Pfad.ETAPPE) "Du hast den Lazarettdienst gewählt und dich für das Etappenlazarett gemeldet."
+                else "Du hast den Lazarettdienst gewählt und bist im Lazarett in der Heimat geblieben."
+            stelle != null -> "Du hast dich für »$stelle« entschieden."
+            state.hatMerkmal("offizier") -> "Du hast die Offizierslaufbahn eingeschlagen."
+            else -> ""
+        }
+        return listOf(weg, aufgabe).filter { it.isNotBlank() }.joinToString(" ")
+    }
+
+    /** Noch offene Morgenkarten aus früheren Webfassungen behalten Person, Weg und Teilwahlen. */
+    fun aktualisiereOffenenMorgen(state: GameState): GameState {
+        val offen = state.phase as? GamePhase.EreignisAnzeige ?: return state
+        val rolle = content.rolle(state) ?: return state
+        if (state.jahr != 1914 || offen.ereignis.id != "rolle_${rolle.id}_1914") return state
+        val karte = rollenkarte(state, rolle, rolle.szene(state), false)
+        return state.copy(phase = offen.copy(ereignis = karte, aufgeloesterText = karte.text.standard))
+    }
+
     fun starteKapitel(state: GameState): GameState {
         require(state.phase is GamePhase.KapitelStart) {
             "starteKapitel() erfordert Phase KapitelStart, war aber ${state.phase}"
@@ -783,9 +829,9 @@ class GameEngine(
             val jahr = rolle.szene(state)
             val zusatz = state.ziehungenImKapitel != 0
             val karte = when {
-                !zusatz -> content.rollenkarte(state, rolle, jahr, false)
+                !zusatz -> rollenkarte(state, rolle, jahr, false)
                 state.modus != SpielModus.LANG || state.ziehungenImKapitel != 1 -> null
-                jahr.vertiefung != null -> content.rollenkarte(state, rolle, jahr.vertiefung, true)
+                jahr.vertiefung != null -> rollenkarte(state, rolle, jahr.vertiefung, true)
                 else -> zusatzAlltag(state, rolle)
             } ?: return kapitelAbschliessen(state)
             return ereignisAnzeigen(state, karte.id, istEinstieg = false,

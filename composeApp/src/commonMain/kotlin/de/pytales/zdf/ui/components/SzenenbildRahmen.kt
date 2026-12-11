@@ -159,7 +159,7 @@ fun SzenenbildRahmen(
 
             if (legende != null) {
                 Text(
-                    text = "Illustration · ${legende.unterschrift}",
+                    text = "Im Bild · ${legende.unterschrift}",
                     style = MaterialTheme.typography.labelSmall,
                     color = farben.tinte,
                     modifier = Modifier.padding(horizontal = 4.dp),

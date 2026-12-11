@@ -17,6 +17,14 @@ Mit der Unterrichts-Direktwahl zur Front, männlich, 35 Jahre, Rufname **Jona**.
 
 Die beiden Umschläge und Lenes Worte sind Spieltexte. Franz Marc zählt im Brief vom 22. September 1914 eingetroffene Päckchen und fehlende Briefe auf. Diese Beobachtung trägt das historische Motiv der verzögerten Nachrichten. [Franz Marc, Briefe, Aufzeichnungen und Aphorismen, Band I, S. 8–9](https://www.gutenberg.org/files/53845/53845-h/53845-h.htm#chapter-1-8)
 
+## Tom und Rebekka im Gemeindeamt
+
+Tom Pietsch, 35, aus der Arbeiterschaft, wartet den Einberufungsbefehl ab. In der Spielprobe lautet seine Beurteilung „arbeitsverwendungsfähig“. Bei der Erwerbswahl wählt er „Kontor und Amtsstube“. Die nächste Szene führt vom Musterungsbescheid und dieser Berufsentscheidung zu seinem ersten Arbeitstag im Gemeindeamt. Tom arbeitet als Kontorist hinter der Scheibe. Rebekka Salomon steht auf der Besucherseite. Sie hat einen Antrag auf Unterstützung abgegeben und will herausfinden, bei wem er liegt. Tom nennt ihr seinen Namen und verspricht ihr zu zeigen, wie sie den Antrag selbst wiederfindet.
+
+Wählt dieselbe Figur die Heimat im Unterrichtsmodus direkt, nennt der erste Morgen ausdrücklich die Direktwahl und Toms Berufsentscheidung. Das Bild trägt die Unterschrift „Rebekka Salomon auf der Besucherseite des Schalters“. In der Spielprobe wurden außerdem die Einstufungen „unabkömmlich“, „zurückgestellt“ und „dauernd untauglich“ durchgespielt. Ein bereits am Schalter gespeicherter Durchgang öffnet die überarbeitete Vorstellung. Wer danach die zweite Antwort wählt, findet diese einmal im Protokoll und kann den Ausgang wieder laden.
+
+Die Familienunterstützung am Schalter hat einen konkreten historischen Bezug. Der Reichstag beriet am 4. August 1914 unter anderem darüber, welche Kinder beim Unterhaltsanspruch berücksichtigt werden sollten. [Reichstag, zweite Sitzung, Drucksache Nr. 2, Zeilen 110–120](https://github.com/DominikBeese/DeuParl-v2/blob/845e10c718dce5d782de7a133293bc4d43166785/Reichstag%20Data/1910s/19140804-rtdkr-13.2-002.txt#L110-L120)
+
 ## Wege durch die überarbeitete Fassung
 
 Die beiden Spalten geben die Titel der tatsächlich erreichbaren unterschiedlichen Begegnungen an. In beiden Durchläufen bleiben Herkunft, Geschlecht, Alter, Rufname und Zufallsstart gleich. Ein Weg wählt durchgehend die erste, der andere die zweite Antwort. Beide kehren 1919 zur Frage des ersten Morgens zurück.

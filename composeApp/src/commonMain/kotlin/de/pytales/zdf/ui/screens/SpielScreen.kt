@@ -17,6 +17,7 @@ import de.pytales.zdf.audio.rememberKlangSpieler
 import de.pytales.zdf.engine.GameState
 import de.pytales.zdf.audio.erstellePlattformAudioAusgabe
 import de.pytales.zdf.engine.GamePhase
+import de.pytales.zdf.ui.components.LocalDialogImSpiel
 import de.pytales.zdf.ui.components.PlattformZurueckHandler
 import de.pytales.zdf.ui.state.SpielController
 import de.pytales.zdf.ui.theme.ArchivTheme
@@ -150,6 +151,12 @@ private fun SpielScreenInhalt(
         }
     }
 
+    val dialogErsetztSzene = LocalDialogImSpiel.current &&
+        (uiState.einstellungenOffen || uiState.grundsaetzeOffen || uiState.verlassenDialogOffen)
+    if (dialogErsetztSzene) {
+        SpielDialoge(controller, onAppBeenden)
+        return
+    }
     AnimatedContent(
         targetState = schluessel,
         transitionSpec = { ArchivUebergaenge.phasenTransitionSpec(reduzierteAnimationen) },
@@ -271,6 +278,12 @@ private fun SpielScreenInhalt(
         }
     }
 
+    SpielDialoge(controller, onAppBeenden)
+}
+
+@Composable
+private fun SpielDialoge(controller: SpielController, onAppBeenden: (() -> Unit)?) {
+    val uiState by controller.uiState.collectAsState()
     // Ruhiger Einstellungs-Dialog (jederzeit über das Zahnrad-Symbol erreichbar)
     if (uiState.einstellungenOffen) {
         EinstellungenDialog(

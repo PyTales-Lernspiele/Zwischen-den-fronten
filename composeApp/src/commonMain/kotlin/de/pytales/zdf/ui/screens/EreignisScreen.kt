@@ -90,9 +90,6 @@ fun EreignisScreen(
 
     val uebung = ereignis.uebung
     var blattOffen by remember(ereignis.id) { mutableStateOf(false) }
-    if (blattOffen && uebung != null) {
-        Arbeitsblatt(uebung, gameState.uebungsSpur, onUntersucheFeld) { blattOffen = false }
-    }
 
     val aufgeloesterText = remember(phase, gameState.jahr, gameState.pfad, gameState.merkmale) {
         when (phase) {
@@ -170,6 +167,11 @@ fun EreignisScreen(
         }
     }
 
+    if (blattOffen && uebung != null) {
+        Arbeitsblatt(uebung, gameState.uebungsSpur, onUntersucheFeld, schliessen = { blattOffen = false }, modifier = modifier)
+        return
+    }
+
     SpielBuehnenRahmen(
         engine = engine,
         uiState = uiState,
@@ -217,6 +219,10 @@ fun EreignisScreen(
             // Erzählung, Quelle und (nach der Wahl) der Ausgang – frei scrollbar
             val erzaehlung: @Composable () -> Unit = {
                 if (ereignis.szenenTitel.isNotEmpty()) {
+                    gameState.person?.let { person ->
+                        Text("Du spielst ${person.vollerName} · ${person.stand}",
+                            style = MaterialTheme.typography.labelLarge, color = ArchivTheme.farben.akzent)
+                    }
                     Text(ereignis.szenenTitel, style = MaterialTheme.typography.headlineSmall, fontFamily = FontFamily.Serif)
                 }
                 EntscheidungsKarte(
@@ -288,7 +294,7 @@ fun EreignisScreen(
                                 )
                             }
 
-                            BefindensNotizFluestern(zustandssatz = zustandssatz)
+                            if (gameState.jahr > 1914 || !ereignis.id.startsWith("rolle_")) BefindensNotizFluestern(zustandssatz = zustandssatz)
                         }
 
                         Column(
@@ -339,7 +345,7 @@ fun EreignisScreen(
                             ZeitleistenFortschritt(jahre = jahre, aktuellesJahr = gameState.jahr)
                             SzenenbildRahmen(szenenbild = kartenUi.szenenbild)
                             erzaehlung()
-                            BefindensNotizFluestern(zustandssatz = zustandssatz)
+                            if (gameState.jahr > 1914 || !ereignis.id.startsWith("rolle_")) BefindensNotizFluestern(zustandssatz = zustandssatz)
                             Spacer(modifier = Modifier.height(8.dp))
                         }
                     }

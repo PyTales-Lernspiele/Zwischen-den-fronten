@@ -18,6 +18,7 @@ jobs:
     name: Webfassung bauen
     outputs:
       rollen_hash: ${{ steps.paket.outputs.rollen_hash }}
+      runtime_hash: ${{ steps.paket.outputs.runtime_hash }}
     runs-on: ubuntu-latest
     steps:
       - name: Repository auschecken
@@ -63,6 +64,7 @@ jobs:
           ROLLE="$SITE/composeResources/de.pytales.zdf.resources/files/content/rollen_front.json"
           cmp content/rollen_front.json "$ROLLE"
           echo "rollen_hash=$(sha256sum "$ROLLE" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "runtime_hash=$(sha256sum "$SITE/originJsZwischenDenFronten.js" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           WEBP=$(find "$SITE" -name '*.webp' | wc -l | tr -d ' ')
           echo "Web-Paket: $(du -sh "$SITE" | cut -f1), ${WEBP} WebP-Bilder"
           {
@@ -99,6 +101,7 @@ jobs:
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
           ROLLEN_HASH: ${{ needs.build.outputs.rollen_hash }}
+          RUNTIME_HASH: ${{ needs.build.outputs.runtime_hash }}
         run: |
           set -euo pipefail
           base="${PAGE_URL%/}"
@@ -106,7 +109,9 @@ jobs:
             if curl --max-time 20 -fsSL "$base/?v=$GITHUB_SHA" -o index.live &&
                grep -q 'zwischenDenFronten.js' index.live &&
                curl --max-time 20 -fsSL "$base/composeResources/de.pytales.zdf.resources/files/content/rollen_front.json?v=$GITHUB_SHA" -o rolle.live &&
-               echo "$ROLLEN_HASH  rolle.live" | sha256sum --check; then
+               echo "$ROLLEN_HASH  rolle.live" | sha256sum --check &&
+               curl --max-time 40 -fsSL "$base/originJsZwischenDenFronten.js?v=$GITHUB_SHA" -o spiel.live &&
+               echo "$RUNTIME_HASH  spiel.live" | sha256sum --check; then
               echo "Startseite und Rollenfassung auf $PAGE_URL bestätigt." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
