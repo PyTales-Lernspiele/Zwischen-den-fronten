@@ -107,6 +107,12 @@ class RollendurchlaufTest {
                         titel[state.jahr] = phase.ereignis.szenenTitel
                         assertNull(szenen.put(state.jahr, phase.aufgeloesterText))
                         assertEquals(state.jahr == 1919, phase.istFinale)
+                        if (phase.istFinale) {
+                            assertEquals(phase.ereignis.text.standard, phase.aufgeloesterText,
+                                "Eine alte Einstiegskarte darf den persönlichen Rückblick nicht überlagern.")
+                            val alt = phase.copy(aufgeloesterText = "Du hast auf den Einberufungsbefehl gewartet.\n\n${phase.aufgeloesterText}")
+                            assertEquals(state, engine.aktualisiereRollenkarte(state.copy(phase = alt)))
+                        }
                         entscheidungen[state.jahr] = phase.ereignis.optionen[option].titel
                         option
                     }

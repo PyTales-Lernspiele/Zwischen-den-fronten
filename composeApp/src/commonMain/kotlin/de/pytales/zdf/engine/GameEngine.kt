@@ -369,7 +369,9 @@ class GameEngine(
         val id = "rolle_${rolle.id}_${state.jahr}"
         if (bisher.id != id && bisher.id != "${id}_vertiefung") return state
         val jahr = rolle.szene(state)
-        if (state.jahr == 1914 && phase is GamePhase.EreignisAnzeige && bisher.id == id) {
+        // Auch beim Wiedereinstieg beginnt der Epilog mit dem persönlichen Rückblick.
+        if (phase is GamePhase.EreignisAnzeige && bisher.id == id &&
+            (state.jahr == 1914 || (phase.istFinale && bisher.szenenTitel == jahr.titel))) {
             val karte = rollenkarte(state, rolle, jahr, false)
             return state.copy(phase = phase.copy(ereignis = karte, aufgeloesterText = karte.text.standard))
         }
@@ -956,10 +958,11 @@ class GameEngine(
             merkmale = state.merkmale,
             textPrioritaet = content.merkmale.textPrioritaet,
         )
-        // Nur an tatsächlich gespielte Entscheidungen zum aktuellen Konflikt erinnern.
+        // Persönliche Enden haben bereits den Rückblick aus der Rollengeschichte.
+        // Nur das alte Wirtshausfinale sucht unabhängig vom Thema im Ereigniskatalog.
         val erinnerung = state.protokoll.asReversed().firstNotNullOfOrNull { eintrag ->
             val frueher = content.ereignisById[eintrag.ereignisId] ?: return@firstNotNullOfOrNull null
-            if (!(istFinale || (ereignis.thema.isNotEmpty() && frueher.thema == ereignis.thema))) {
+            if (ereignisId != EREIGNIS_FINALE_WIRTSHAUS && (ereignis.thema.isEmpty() || frueher.thema != ereignis.thema)) {
                 return@firstNotNullOfOrNull null
             }
             frueher.optionen.find { it.titel == eintrag.wahl }?.erinnerung?.takeIf { it.isNotBlank() }
