@@ -6,7 +6,8 @@
   "jahre": [
     {
       "titel": "Die linke Hand",
-      "text": "Am ersten Morgen im Lazarett liegt am Fenster ein Mann mit verbundenem rechten Arm. Mit der Linken hat er ein großes I auf eine Postkarte gemalt. Mehr passt kaum noch daneben. Anton heißt er, das I ist für seine Schwester Ida. »{name}, kannst du ihr schreiben, bis ich den Stift wieder halten kann? Sie soll hören, wenn ich verlegt werde.« Du sagst es ihm zu. Am Ende des Saals wartet schon jemand auf dich.",
+      "bildId": "rolle_lazarett_frueh",
+      "text": "Am ersten Morgen im Lazarett sitzt ein Mann im Bett am Fenster. Sein rechter Arm ruht unter der Decke. Auf dem Tisch vor ihm steht eine grüne Mappe. Mit der Linken hat er ein großes I auf eine Postkarte gemalt. Mehr passt kaum noch daneben. Anton heißt er, das I ist für seine Schwester Ida. »{name}, kannst du ihr schreiben, bis ich den Stift wieder halten kann? Sie soll hören, wenn ich verlegt werde.« Du sagst es ihm zu. Am Ende des Saals wartet schon jemand auf dich.",
       "a": [
         "Antons Satz nach Diktat schreiben",
         "Du holst frisches Papier. Anton diktiert langsam, du liest jedes Wort zurück. Unter seinen Gruß schreibt er mit der Linken das große A.",
@@ -27,6 +28,7 @@
     },
     {
       "titel": "Bett vier ist leer",
+      "bildId": "rolle_lazarett_mitte",
       "text": "Beim Wäschewechsel findest du eine Postkarte unter der Matratze. Anton ist in ein anderes Lazarett gebracht worden. Idas Karte war unterwegs, während sein Bett schon neu bezogen wurde. Auf der Rückseite steht eine Frage an ihn. Die Schwester am Schreibtisch kann eine Nachsendung versuchen. Ob Anton schon angekommen ist, weiß sie noch nicht.",
       "a": [
         "Idas Karte nachsenden",
@@ -47,6 +49,7 @@
     },
     {
       "titel": "Zwei Karten, zwei Daten",
+      "bildId": "rolle_lazarett_mitte",
       "text": "Mit der Morgenpost bekommst du zwei Karten, die beide Ida an dich adressiert hat. Anton ist inzwischen in einer Werkstatt untergebracht und kann wieder einige Zeilen selbst schreiben. Du hast gestern noch geglaubt, Ida warte jeden Abend auf Post vom Bruder. Erst beim Umdrehen der Karten bemerkst du die verschiedenen Daten. Welche Nachricht braucht Anton jetzt von dir?",
       "a": [
         "Die jüngere Nachricht weiterleiten",
@@ -79,6 +82,7 @@
       },
       "vertiefung": {
         "titel": "Das Fach mit den Bändern",
+        "bildId": "rolle_lazarett_mitte",
         "text": "Nach dem Versand musst du den Ablagetisch für die Nacht freimachen. An der grünen Mappe hängt ein gerissenes Band. Die Nachtwache fragt, was sie mit neuer Post für ein leeres Bett tun soll, falls du dienstfrei hast.",
         "a": [
           "Mit der Nachtwache das Fach kennzeichnen",
@@ -95,7 +99,8 @@
     },
     {
       "titel": "Wer darf das wissen?",
-      "text": "Anton kann mittlerweile langsam schreiben. Er bittet dich um Hilfe bei einem längeren Brief. Neben seiner Unterschrift steht ein Satz, den er durchgestrichen hat. Es geht darum, wie schwer ihm das Arbeiten fällt. Ida hat dich gerade danach gefragt. Der Mann, der jetzt am Fenster liegt, spitzt die Ohren. Du schließt die grüne Mappe.",
+      "bildId": "rolle_lazarett_spaet",
+      "text": "Aus der Werkstatt kommt ein Umschlag von Anton. Er kann wieder langsam schreiben. Für einen längeren Brief an Ida bittet er dich um Hilfe. Neben seiner Unterschrift steht ein Satz, den er durchgestrichen hat. Es geht darum, wie schwer ihm das Arbeiten fällt. Ida hat dich gerade danach gefragt. Der Mann, der jetzt am Fenster liegt, spitzt die Ohren. Du schließt die grüne Mappe.",
       "a": [
         "Anton um einen eigenen Satz bitten",
         "Du schickst ein kleines Blatt Papier. Du fragst Anton, was Ida erfahren darf. Bis sein Satz kommt, wartet sie auf Antwort.",
@@ -110,6 +115,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Die vielen Rückadressen",
+          "bildId": "rolle_lazarett_mitte",
           "text": "Ida hat deine erste Rückadresse aufgehoben. Heute hat sie die Adresse an die Frau eines anderen Verwundeten weitergegeben. Der Patient ist von deiner Station schon fort. Im Schreibzimmer liest du den Brief der Frau. Sie bittet dich um Nachricht über seine Gesundheit. Über Antons Hand konntest du ihn selbst fragen. Diesen Mann hast du kaum gesprochen. Beim Lesen merkst du, was deine Unterschrift unter der ersten Karte inzwischen für Fremde bedeutet.",
           "a": [
             "Den Brief an die nächste Station senden",
@@ -133,7 +139,8 @@
     },
     {
       "titel": "Ein Platz in der Mappe",
-      "text": "Auf der Station fehlt eine Pflegerin mit Fieber. Zwischen zwei Gängen kommt ein Päckchen von Anton. Es enthält Postkarten mit großen Linien, die er in der Werkstatt gezogen hat. Sie sollen Leuten mit unsicherer Hand das Schreiben erleichtern. Die letzte Karte steckt er dir zu. »Für das Bett am Fenster«, steht darauf. Dort wartet heute ein anderer Mensch auf deine Hilfe.",
+      "bildId": "rolle_lazarett_spaet",
+      "text": "Auf der Station fehlt eine Pflegerin mit Fieber. Zwischen zwei Gängen kommt ein Päckchen von Anton. Es enthält Postkarten mit großen Linien, die er in der Werkstatt gezogen hat. Sie sollen Leuten mit unsicherer Hand das Schreiben erleichtern. Die letzte Karte hat er für dich in Papier gewickelt. »Für das Bett am Fenster«, steht darauf. Dort wartet heute ein anderer Mensch auf deine Hilfe.",
       "a": [
         "Die Karte einem Patienten geben",
         "Am Fenster hältst du die Karte fest. Der Mann setzt selbst den ersten Gruß darauf. Anton bekommt von dir nur eine Nachricht über die Karte, keinen fremden Namen.",
@@ -153,6 +160,7 @@
     },
     {
       "titel": "Ohne die dritte Handschrift",
+      "bildId": "rolle_lazarett_spaet",
       "text": "Nach dem Krieg wird Material aus dem Lazarett sortiert. Zwischen den Seiten der grünen Mappe kommt dir ein loser Bogen entgegen. Auf einer Seite schreibt Anton, auf der anderen Ida. Ida hat oben »Für {name}« geschrieben. Beide fragen nach dir. Antons große Buchstaben laufen am Rand schon wieder ein wenig nach oben. Darunter steht Platz für genau eine Antwort von dir.",
       "a": [
         "Mit dem eigenen Namen antworten",

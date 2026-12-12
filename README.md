@@ -4,7 +4,9 @@ Ein historisches Lernspiel über den Alltag im Ersten Weltkrieg für die 8. Klas
 
 Im ersten spielbaren Morgen begegnest du einem Menschen, dem du etwas versprichst. Im Haushalt bringst du zum Beispiel eine Kanne zwischen zwei Küchen auf den Weg. Ob du selbst gehst oder die Nachbarin bittest, verändert, von wem deine Tante im nächsten Jahr Hilfe erwarten kann. Andere Rollen arbeiten mit Briefen, Auskünften, Schichtzetteln oder Besuchszeiten. Die Figur kann einen eigenen Rufnamen tragen. Das Spiel merkt sich den letzten Stand auf dem verwendeten Gerät.
 
-Android, Desktop und die Webfassung mit WebAssembly und JavaScript-Fallback verwenden dieselbe Kotlin-Spielengine und dieselben deutschen Spieltexte.
+Android, Desktop und die [Webfassung](https://pytales-lernspiele.github.io/Zwischen-den-fronten/) mit WebAssembly und JavaScript-Fallback verwenden dieselbe Kotlin-Spielengine und dieselben deutschen Spieltexte.
+
+Öffne dein Porträt, wenn du nach einer Pause weiterspielst. Nach der ersten Rollenentscheidung siehst du dort, wem du etwas versprochen hast, welche Frage noch offen ist und was bei deiner letzten Wahl passiert ist. Briefe und Spuren lassen sich im Bild oder mit den beschrifteten Tasten darunter öffnen.
 
 Die [Spielprobe](docs/SPIELPROBE.md) dokumentiert die durchgespielte Ausgangsfassung, zwei gegensätzliche Wege pro Rolle und einen Briefwechsel zum Nachspielen.
 
@@ -21,7 +23,7 @@ content/                      Single Source of Truth für alle Spielinhalte & We
   rollen_*.json               Persönliche Jahresgeschichten mit Entscheidungen, Übungen und Folgen
   ereignisse.json             Bestehender Ereigniskatalog für Front, Etappe und Heimat
   sprachregeln.json           Tabu- & Prüfbegriffe sowie Lesbarkeitsgrenzen (Klasse 8)
-  medienplan.json             Bildplan (Stil A): 40 Live-Emotions-Portraits, 6 Kapitel, 17 Schauplätze, 104 bestehende Ereignisbilder und 18 neue Rollenillustrationen
+  medienplan.json             40 Figurenporträts, 6 Kapitelbilder, 17 Schauplätze, 104 Ereignisbilder und 30 Rollenillustrationen mit Bildlegenden und Fundstellen
   media/                      Optimierte WebP-Assets (`portraits/`, `kapitel/`, `schauplaetze/`, `szenen/`)
 composeApp/                   Kotlin-Multiplatform- & Compose-Multiplatform-Kernmodul
   src/commonMain/             Datenmodelle, ContentLoader, GameEngine, SpielController (inkl. Zurück-Leitplanke & einklappbarer Kopfleiste), Archivpapier-Theme (Buchdruck-Optik, WCAG-Kontrast & Landscape-First-Metriken), Multiplatform-Bild-Loader (`ui.media`), Klassenzimmer-Export/Druckaufbereitung (`ui.export`), dezentes Audio-Regelwerk mit harter Musiksperre an Front & Etappe (`audio`) sowie alle aufgeräumten Spiel-Screens (1914–1919)

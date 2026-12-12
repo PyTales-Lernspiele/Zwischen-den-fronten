@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -166,30 +165,15 @@ fun SzenenbildRahmen(
                 )
             }
 
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 4.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
+            // Rollenbilder tragen bereits eine Bildzeile. Ort und Jahr stehen im Kartenkopf.
+            if (legende == null) {
                 Text(
-                    text = (if (legende == null) "" else "Handlungsort · ") +
-                        "${szenenbild.ort} · ${szenenbild.jahr}",
+                    text = "${szenenbild.ort} · ${szenenbild.jahr} · ${szenenbild.pfadMarke}",
                     style = MaterialTheme.typography.bodySmall,
                     fontFamily = FontFamily.Serif,
                     fontStyle = FontStyle.Italic,
                     color = farben.tinte,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.weight(1f),
-                )
-                Text(
-                    text = szenenbild.pfadMarke,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = farben.tinteMatt,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(horizontal = 4.dp),
                 )
             }
         }

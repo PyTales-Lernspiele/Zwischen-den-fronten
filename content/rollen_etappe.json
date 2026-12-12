@@ -6,6 +6,7 @@
   "jahre": [
     {
       "titel": "Die weiße Blesse",
+      "bildId": "rolle_etappe_frueh",
       "text": "Dein erster Morgen beim Pferdedepot im besetzten Nordfrankreich. »{name}, nimm Papier mit«, hat der Korporal gesagt. Vor einem Stalltor hält Louise Darras eine graue Stute am Halfter. Das Heer fordert das Pferd für den Fuhrpark. Die Stute hat einen weißen Streifen auf der Stirn. Louise fährt mit dem Finger darüber, dann über das leere Papier in deiner Hand. »Grise«, sagt sie. Die Nachbarin übersetzt: »Sie fragt, was ihr bleibt, wenn ihr die Stute mitnehmt.« Du versprichst Louise eine Abschrift, an der sie ihr Pferd wiedererkennen kann.",
       "a": [
         "Die Blesse abzeichnen",
@@ -21,6 +22,7 @@
     },
     {
       "titel": "Was die Quittung wert ist",
+      "bildId": "rolle_etappe_spaet",
       "text": "Louise schiebt jetzt einen Handwagen an eurem Depot vorbei. Früher brachte Grise das Mehl bis an die Türen der Bäcker. Heute geht der Wagen nur bis zur Ecke, wo der Weg ansteigt. Louise lässt den Griff los und zeigt dir eine Quittung der Besatzungsbehörde. Für das Pferd hat sie immer noch kein Geld bekommen. Die Nachbarin, die euch im Hof half, besucht gerade ihre kranke Schwester. Louise wartet auf dein Zeichen.",
       "a": [
         "Mit ihr zur Schreibstube gehen",
@@ -42,6 +44,7 @@
     },
     {
       "titel": "Ein Stall, zwei Rechnungen",
+      "bildId": "rolle_etappe_mitte",
       "text": "Louise hat dich zu sich gebeten. In der Küche liegt das Schubkarrenrad zum Flicken. Der Mann vom Depot hat in seinem Heft nur Platz für den Wert eines Pferdes. Louise will, dass du ihr erklärst, warum ihre eigenen Zahlen viel höher sind. Als du die Rechnung der Fuhrhalterin neben den Auszug aus dem Depotbuch legst, findest du in beiden dieselbe Woche.",
       "uebung": {
         "art": "spuren",
@@ -71,6 +74,7 @@
     },
     {
       "titel": "Die zweite Unterschrift",
+      "bildId": "rolle_etappe_spaet",
       "text": "Louises Tochter Madeleine ist nun groß genug, den Handwagen mit anzuschieben. Sie holt dich ans Stalltor, weil du bei der Abholung dabei warst. Der Bäcker bietet ihrer Mutter regelmäßige Arbeit im Laden. Ihm ist daran gelegen, dass jemand anderes die schweren Säcke holt. Louise würde lieber weiter selbst fahren. Auf dem Tisch liegt ihr Heft, daneben ein gespitzter Stift.",
       "a": [
         "Den Bäcker zum Stalltor bitten",
@@ -84,8 +88,9 @@
       ],
       "ort": "Hof der Fuhrhalterin",
       "vertiefung": {
-        "ort": "Louises Hof",
         "titel": "Ein Wort im Wasserfleck",
+        "bildId": "rolle_etappe_spaet",
+        "ort": "Louises Hof",
         "text": "Nach einem Platzregen hängt Louises Quittung zum Trocknen an einem Faden. Madeleine hat mit ihrem Ärmel einen Tropfen erwischt. Die Tinte hat einen Hof bekommen. Gerade das Wort über der Summe lässt sich kaum noch lesen. Die Schätzung steht fest. Eine bezahlte Summe würde etwas anderes bedeuten.",
         "a": [
           "Mit Madeleine beide Wörter aufschreiben",
@@ -107,6 +112,7 @@
     },
     {
       "titel": "Der letzte Blick durchs Stalltor",
+      "bildId": "rolle_etappe_spaet",
       "text": "Die deutsche Besatzung rückt ab. Vor dem Depot hängen die Türen schief. Einer behauptet, er habe Louises Stute noch im Sommer gesehen. Eine graue sei es gewesen. Mehr weiß er nicht. Du hast Louise gerade deine Heimatanschrift auf einen Umschlag geschrieben. Sie drückt dir den Bleistift in die Hand und wartet. Dein eigener Name steht seit vier Jahren unter dem ersten Blatt.",
       "rueckgriff": {
         "jahr": 1914,
@@ -131,6 +137,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Madeleine im Backhaus",
+          "bildId": "rolle_etappe_spaet",
           "ort": "Backhaus nahe dem Depot",
           "text": "Während das Heer abzieht, hilft Louise ihrer Schwester im Nachbarort. Das Stalltor daheim ist zu. Madeleine hat bei der Bäckerin auf dich gewartet. Die Abschrift mit der Beschreibung von Grise hat sie unter ihrer Schürze mitgebracht. »Maman braucht das wieder.« An einer Falte fehlt inzwischen Papier. Madeleine zeigt auf die Lücke. Deine Heimatanschrift schreibst du ihr schon einmal auf die Rückseite.",
           "a": [
@@ -154,6 +161,7 @@
     },
     {
       "titel": "Ein Brief aus dem leeren Stall",
+      "bildId": "rolle_etappe_spaet",
       "text": "Zu Hause findest du deinen Namen in großen Buchstaben auf einem Umschlag. Madeleine hat geschrieben, ein Bekannter hat für dich übersetzt. Die Stute ist nie zurückgekommen. Louise will den Verlust anmelden. Den Wert des Tieres hat sie im Heft. Was du gesehen hast, kannst nur du ihr bestätigen. »{name}, Sie hatten uns im Hof etwas versprochen«, steht unter der Unterschrift. Die Quittung allein hat Louise ihr Auskommen nicht zurückgegeben.",
       "rueckgriff": {
         "jahr": 1915,

@@ -357,13 +357,46 @@ class GameEngine(
         return listOf(weg, aufgabe).filter { it.isNotBlank() }.joinToString(" ")
     }
 
-    /** Noch offene Morgenkarten aus früheren Webfassungen behalten Person, Weg und Teilwahlen. */
-    fun aktualisiereOffenenMorgen(state: GameState): GameState {
-        val offen = state.phase as? GamePhase.EreignisAnzeige ?: return state
+    /** Ältere Spielstände enthalten das damalige Bild zusammen mit dem vollständigen Szenentext. */
+    fun aktualisiereRollenkarte(state: GameState): GameState {
+        val phase = state.phase
+        val bisher = when (phase) {
+            is GamePhase.EreignisAnzeige -> phase.ereignis
+            is GamePhase.EreignisAusgang -> phase.ereignis
+            else -> return state
+        }
         val rolle = content.rolle(state) ?: return state
-        if (state.jahr != 1914 || offen.ereignis.id != "rolle_${rolle.id}_1914") return state
-        val karte = rollenkarte(state, rolle, rolle.szene(state), false)
-        return state.copy(phase = offen.copy(ereignis = karte, aufgeloesterText = karte.text.standard))
+        val id = "rolle_${rolle.id}_${state.jahr}"
+        if (bisher.id != id && bisher.id != "${id}_vertiefung") return state
+        val jahr = rolle.szene(state)
+        if (state.jahr == 1914 && phase is GamePhase.EreignisAnzeige && bisher.id == id) {
+            val karte = rollenkarte(state, rolle, jahr, false)
+            return state.copy(phase = phase.copy(ereignis = karte, aufgeloesterText = karte.text.standard))
+        }
+
+        // Eine bereits begonnene Alternative nie durch einen später ergänzten Weg ersetzen.
+        val szene = if (bisher.id == id) jahr else jahr.vertiefung ?: return state
+        if (szene.titel != bisher.szenenTitel || bisher.bildId == szene.bildId) return state
+        if (phase is GamePhase.EreignisAnzeige && bisher.uebung != null) {
+            val neu = rollenkarte(state, rolle, szene, bisher.id != id)
+            // Neue Bildbeschriftungen passen nur, wenn Art, Inhalte und Reihenfolge der
+            // Hinweise gleich geblieben sind. Bereits geöffnete Felder bleiben erhalten.
+            val alt = bisher.uebung
+            val passend = neu.uebung?.let {
+                alt.art == it.art && alt.kombinationen == it.kombinationen &&
+                    alt.felder.map { feld -> feld.drop(1) } == it.felder.map { feld -> feld.drop(1) }
+            } == true
+            if (!passend) return state
+            return state.copy(phase = phase.copy(
+                ereignis = bisher.copy(bildId = neu.bildId, text = neu.text, uebung = neu.uebung),
+                aufgeloesterText = neu.text.standard,
+            ))
+        }
+        val karte = bisher.copy(bildId = szene.bildId)
+        return state.copy(phase = when (phase) {
+            is GamePhase.EreignisAnzeige -> phase.copy(ereignis = karte)
+            is GamePhase.EreignisAusgang -> phase.copy(ereignis = karte)
+        })
     }
 
     fun starteKapitel(state: GameState): GameState {

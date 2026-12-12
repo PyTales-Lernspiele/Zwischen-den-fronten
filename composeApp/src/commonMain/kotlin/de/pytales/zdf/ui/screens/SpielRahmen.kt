@@ -56,6 +56,7 @@ import androidx.compose.ui.unit.dp
 import de.pytales.zdf.ui.components.ArchivDialog
 import de.pytales.zdf.ui.components.LocalDialogImSpiel
 import de.pytales.zdf.ui.components.WertErklaerKarte
+import de.pytales.zdf.ui.components.figurenErinnerung
 import de.pytales.zdf.ui.components.LiveEmotionDetailKarte
 import de.pytales.zdf.audio.Klang
 import de.pytales.zdf.audio.LocalKlangSpieler
@@ -115,6 +116,7 @@ internal fun SpielBuehnenRahmen(
     val emotionUi = remember(engine, gameState) {
         UiStateMapper.mapLiveEmotion(engine, gameState)
     }
+    val erinnerung = remember(engine.content, gameState) { engine.content.figurenErinnerung(gameState) }
     val zeigeRandLeiste = uiState.kopfleisteEingeklappt && metrik.kopfNebeneinander
 
     if (LocalDialogImSpiel.current && uiState.hatOffeneErklaerKarte) {
@@ -125,7 +127,7 @@ internal fun SpielBuehnenRahmen(
         ArchivDialog(schliessen) {
             Column(Modifier.widthIn(max = 520.dp).verticalScroll(rememberScrollState()).padding(16.dp)) {
                 if (uiState.emotionDetailsOffen) {
-                    LiveEmotionDetailKarte(emotion = emotionUi, onSchliessen = schliessen)
+                    LiveEmotionDetailKarte(emotion = emotionUi, onSchliessen = schliessen, erinnerung = erinnerung)
                 } else {
                     WertErklaerKarte(werteUi.find { it.schluessel == uiState.ausgewaehlterWert }, schliessen)
                 }
@@ -143,6 +145,7 @@ internal fun SpielBuehnenRahmen(
             jahr = gameState.jahr,
             werte = werteUi,
             emotion = emotionUi,
+            erinnerung = erinnerung,
             eingeklappt = uiState.kopfleisteEingeklappt,
             onEingeklapptToggle = onKopfleisteToggle,
             ausgewaehlterWert = uiState.ausgewaehlterWert,
@@ -1063,30 +1066,14 @@ internal fun KapitelbildRahmen(
                 }
             }
 
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 4.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Text(
-                    text = "${kapitelbild.ueberschrift} · ${kapitelbild.zeitraum}",
-                    style = MaterialTheme.typography.bodySmall,
-                    fontFamily = FontFamily.Serif,
-                    fontStyle = FontStyle.Italic,
-                    color = farben.tinte,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.weight(1f),
-                )
-                Text(
-                    text = kapitelbild.pfadMarke,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = farben.tinteMatt,
-                    maxLines = 1,
-                )
-            }
+            Text(
+                text = "${kapitelbild.ueberschrift} · ${kapitelbild.pfadMarke}",
+                style = MaterialTheme.typography.bodySmall,
+                fontFamily = FontFamily.Serif,
+                fontStyle = FontStyle.Italic,
+                color = farben.tinte,
+                modifier = Modifier.padding(horizontal = 4.dp),
+            )
         }
     }
 }

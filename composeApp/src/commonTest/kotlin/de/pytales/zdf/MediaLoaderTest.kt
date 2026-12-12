@@ -159,9 +159,7 @@ class MediaLoaderTest {
             erwarteteVorhandeneIds.size,
             "Jedes geplante Motiv muss als WebP vorliegen.",
         )
-        val rollenbilder = content.rollen.keys.flatMap { rolle ->
-            listOf("rolle_${rolle}_frueh" to "vorhanden", "rolle_${rolle}_spaet" to "vorhanden")
-        }
+        val rollenbilder = plan.rollenIllustrationen.keys.map { it to "vorhanden" }
         pruefeEintraege("szenen", szenenMasse, rollenbilder)
         assertEquals(
             erwarteteVorhandeneIds,

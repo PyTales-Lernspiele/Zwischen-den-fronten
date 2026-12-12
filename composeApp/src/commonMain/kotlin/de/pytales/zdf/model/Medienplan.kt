@@ -15,7 +15,15 @@ data class Medienplan(
 )
 
 @Serializable
-data class Bildlegende(val unterschrift: String, val alt: String)
+data class Bildlegende(
+    val unterschrift: String,
+    val alt: String,
+    val fundstellen: List<Bildpunkt> = emptyList(),
+)
+
+/** Prozentposition im vollständigen 16:9-Motiv, ausgehend von der linken oberen Ecke. */
+@Serializable
+data class Bildpunkt(val x: Int, val y: Int)
 
 @Serializable
 data class MedienFormat(

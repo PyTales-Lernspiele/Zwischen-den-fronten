@@ -8,6 +8,7 @@ import de.pytales.zdf.engine.RandomSource
 import de.pytales.zdf.model.Geschlecht
 import de.pytales.zdf.model.Pfad
 import de.pytales.zdf.model.SpielModus
+import de.pytales.zdf.ui.components.figurenErinnerung
 import de.pytales.zdf.ui.state.SpielController
 import de.pytales.zdf.ui.state.SpielstandSpeicher
 import kotlin.random.Random
@@ -77,7 +78,22 @@ class RollendurchlaufTest {
                         if (phase.ereignis.id == GameEngine.EREIGNIS_EINSTIEG_ETAPPE && !einstieg.lazarettInEtappe) 1 else 0
                     } else {
                         assertEquals("rolle_${einstieg.rolle}_${state.jahr}", phase.ereignis.id)
-                        if (state.jahr == 1914) assertTrue("Jona" in phase.aufgeloesterText)
+                        val legende = assertNotNull(content.medienplan.rollenIllustrationen[phase.ereignis.bildId])
+                        if (state.jahr == 1914) {
+                            assertTrue("Jona" in phase.aufgeloesterText)
+                            assertNull(content.figurenErinnerung(state))
+                        }
+                        val uebung = phase.ereignis.uebung
+                        if (uebung != null && uebung.art != "wege") {
+                            assertEquals(uebung.felder.size, legende.fundstellen.size)
+                        }
+                        if (einstieg.rolle == "lazarett" && state.jahr == 1915) {
+                            assertEquals("rolle_lazarett_mitte", phase.ereignis.bildId)
+                        }
+                        if (einstieg.rolle == "ruestung" && state.jahr == 1918) {
+                            val motiv = if (option == 0) "spaet" else "schluessel"
+                            assertEquals("rolle_ruestung_$motiv", phase.ereignis.bildId)
+                        }
                         assertTrue(phase.ereignis.quelle.url?.startsWith("https://") == true, "Quellenlink fehlt: ${phase.ereignis.id}")
                         assertFalse(phase.ereignis.quelle.voll.isNullOrBlank())
                         val erinnerung = jahre[state.jahr - 1914].rueckgriff
@@ -98,7 +114,13 @@ class RollendurchlaufTest {
                     engine.waehleOption(vorbereitet, wahl)
                 }
                 is GamePhase.EreignisAusgang -> {
-                    if (!phase.istEinstieg) ausgaenge[state.jahr] = phase.ausgangsText
+                    if (!phase.istEinstieg) {
+                        ausgaenge[state.jahr] = phase.ausgangsText
+                        val eintrag = assertNotNull(content.figurenErinnerung(state))
+                        assertEquals(content.rollen.getValue(einstieg.rolle).person, eintrag.bezugsperson)
+                        assertEquals(phase.option.titel, eintrag.wahl)
+                        assertTrue(eintrag.ergebnis.isNotBlank() && eintrag.ergebnis in phase.ausgangsText)
+                    }
                     engine.weiterNachAusgang(state)
                 }
                 is GamePhase.KapitelAbschluss -> engine.naechstesKapitelStarten(state)
@@ -172,6 +194,55 @@ class RollendurchlaufTest {
     }
 
     @Test
+    fun figurenkarteErinnertImLangenSpielAuchAnDieAlltagswahl() {
+        val engine = GameEngine(content, KotlinRandomSource(Random(1914)))
+        val beginn = engine.herkunftWahlOeffnen(engine.neuesSpiel(SpielModus.LANG, true))
+        val figur = engine.waehlePerson(beginn, "arbeiterschaft", Geschlecht.WEIBLICH, 35, Pfad.HEIMAT)
+        var state = engine.waehleErwerb(figur, "haushalt")
+        repeat(16) {
+            state = when (val phase = state.phase) {
+                is GamePhase.KapitelStart -> engine.starteKapitel(state)
+                is GamePhase.EreignisAnzeige -> engine.waehleOption(state, 1)
+                is GamePhase.EreignisAusgang -> {
+                    if (phase.ereignis.id == "heimat_1915_brotkarte") {
+                        val zuletzt = assertNotNull(content.figurenErinnerung(state))
+                        assertEquals(content.rollen.getValue("haushalt").person, zuletzt.bezugsperson)
+                        assertEquals(phase.option.titel, zuletzt.wahl)
+                        assertEquals(phase.ausgangsText, zuletzt.ergebnis)
+                        return
+                    }
+                    engine.weiterNachAusgang(state)
+                }
+                is GamePhase.KapitelAbschluss -> engine.naechstesKapitelStarten(state)
+                else -> error("Brotkarte vorzeitig verpasst")
+            }
+        }
+        error("Keine Brotkarte nach dem Besuch bei Rosa")
+    }
+
+    @Test
+    fun neueBildbeschriftungErhaeltSchonGeoeffneteSpuren() {
+        val engine = GameEngine(content, KotlinRandomSource(Random(1914)))
+        val beginn = engine.herkunftWahlOeffnen(engine.neuesSpiel(SpielModus.KURZ, true))
+        val figur = engine.waehlePerson(beginn, "landbevoelkerung", Geschlecht.WEIBLICH, 35, Pfad.HEIMAT)
+        var state = engine.waehleErwerb(figur, "landwirtschaft")
+        repeat(2) {
+            val ausgang = engine.waehleOption(engine.starteKapitel(state), 0)
+            state = engine.naechstesKapitelStarten(engine.weiterNachAusgang(ausgang))
+        }
+        val teilwahl = engine.untersucheFeld(engine.starteKapitel(state), 1)
+        val szene = assertIs<GamePhase.EreignisAnzeige>(teilwahl.phase)
+        val uebung = assertNotNull(szene.ereignis.uebung)
+        val alt = uebung.copy(felder = uebung.felder.map { listOf("Alte Beschriftung", it[1]) })
+        val karte = szene.ereignis.copy(bildId = "rolle_landwirtschaft_frueh", uebung = alt)
+        val frueher = teilwahl.copy(phase = szene.copy(ereignis = karte))
+        assertEquals(teilwahl, engine.aktualisiereRollenkarte(frueher))
+        val vertauscht = karte.copy(uebung = alt.copy(felder = alt.felder.reversed()))
+        val unpassend = teilwahl.copy(phase = szene.copy(ereignis = vertauscht))
+        assertEquals(unpassend, engine.aktualisiereRollenkarte(unpassend))
+    }
+
+    @Test
     fun versorgungMerktSichDieTeilwahlUndAlleVierWegeHabenEigeneFolgen() {
         var gespeicherterText: String? = null
         val speicher = object : SpielstandSpeicher {
@@ -204,8 +275,11 @@ class RollendurchlaufTest {
             assertTrue(spiel.untersucheFeld(weg))
             assertFalse(spiel.waehleOption(0))
             val teilwahl = spiel.aktuellerZustand.gameState
+            // Die Vorgängerversion hat 1916 noch das erste Bild der Rolle gespeichert.
+            gespeicherterText = assertNotNull(gespeicherterText).replace("rolle_haushalt_mitte", "rolle_haushalt_frueh")
             spiel = SpielController(content, speicher = speicher)
             assertEquals(teilwahl, spiel.aktuellerZustand.gameState)
+            assertEquals(content.figurenErinnerung(teilwahl), content.figurenErinnerung(spiel.aktuellerZustand.gameState))
             assertTrue(spiel.untersucheFeld(kontakt))
             assertTrue(spiel.waehleOption(0))
             val ausgang = assertIs<GamePhase.EreignisAusgang>(spiel.aktuellerZustand.gameState.phase)

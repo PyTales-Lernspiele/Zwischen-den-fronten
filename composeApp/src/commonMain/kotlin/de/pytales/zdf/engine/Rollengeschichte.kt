@@ -65,7 +65,7 @@ fun GameEngine.rollenkarte(state: GameState, rolle: Rollenbogen, szene: Rollensz
         id = if (zusatz) "${id}_vertiefung" else id,
         kategorie = if (jahr == 1919) EreignisKategorie.FINALE else EreignisKategorie.ALLTAG,
         jahre = listOf(jahr), pfade = listOf(state.pfad), ort = szene.ort ?: rolle.ort,
-        schauplatzBild = "", bildId = "rolle_${rolle.id}_" + if (jahr < 1917) "frueh" else "spaet",
+        schauplatzBild = "", bildId = szene.bildId,
         kartentyp = when (uebung?.art) {
             "post" -> Kartentyp.FELDPOST
             "wege" -> Kartentyp.LEBENSMITTEL

@@ -1,12 +1,13 @@
 {
   "id": "ruestung",
   "person": "Lene und ihr Sohn Paul",
-  "frage": "Wer holt Paul, wenn Lene nach Schichtende an der Bank bleiben muss?",
-  "ort": "Die Bank in der Werkhalle und das kleine Tor im Hof",
+  "frage": "Wer holt Paul, wenn Lene nach Schichtende an der Werkbank bleiben muss?",
+  "ort": "Die Werkbank in der Halle und das kleine Tor im Hof",
   "jahre": [
     {
       "titel": "Die Haarnadel",
-      "text": "Am ersten Morgen im Werk zeigt dir Lene den Haken für deinen Mantel. Statt eines Bandes steckt eine rote Haarnadel in ihrer Kappe. »{name}, mein Paul wartet nach der Schule am kleinen Tor«, sagt sie. »Wenn sie uns länger hier behalten, wer sagt ihm Bescheid?« Du versprichst ihr, dafür zu sorgen, dass Paul am Tor jemanden findet. Heute hat Paul schulfrei. Lene hat ihn mitgebracht, damit er den Weg kennenlernt. Da ruft der Meister sie zu sich. Im Hof steht Paul mit einem viel zu großen Schlüssel um den Hals.",
+      "bildId": "rolle_ruestung_frueh",
+      "text": "Am ersten Morgen im Werk zeigt dir Lene den Haken für deinen Mantel. Eine rote Nadel hält ihr Haar zusammen. »{name}, mein Paul wartet nach der Schule am kleinen Tor«, sagt sie. »Wenn sie uns länger hier behalten, wer sagt ihm Bescheid?« Du versprichst ihr, dafür zu sorgen, dass Paul am Tor jemanden findet. Heute hat Paul schulfrei. Lene hat ihn mitgebracht, damit er den Weg kennenlernt. Da ruft der Meister sie zu sich. Im Hof steht Paul mit einem viel zu großen Schlüssel um den Hals.",
       "a": [
         "Paul zum Pförtner bringen",
         "Du gehst zu Paul. Der Pförtner erlaubt ihm, auf der Bank in seiner Stube zu warten. Lene findet euch dort, als endlich das Tor aufgeht.",
@@ -27,19 +28,21 @@
     },
     {
       "titel": "Der Lohnzettel",
-      "text": "Lene bekommt ihren Lohn nach Stückzahl. An einem der Tage, an denen sie Paul rechtzeitig abholen konnte, sind weniger fertige Teile gezählt worden. Auf dem Zettel ist die Summe klein. »Er braucht Brot genauso wie eine Mutter, die kommt«, sagt sie zu dir. Du arbeitest an der nächsten Bank und kennst beide Seiten der Rechnung.",
+      "bildId": "rolle_ruestung_frueh",
+      "text": "Lene bekommt ihren Lohn nach Stückzahl. An einem der Tage, an denen sie Paul rechtzeitig abholen konnte, sind weniger fertige Teile gezählt worden. Auf dem Zettel ist die Summe klein. »Er braucht Brot genauso wie eine Mutter, die kommt«, sagt sie zu dir. Du arbeitest an der nächsten Werkbank und kennst beide Seiten der Rechnung.",
       "a": [
         "Eine Woche Striche für die Zeit führen",
-        "Du ritzt die Wartezeit neben der Bank ins Pausenbrett. Bald könnt ihr zeigen, wie viel Schichtzeit fürs Warten auf Material vergeht. Lene muss ihren Zettel offenlegen.",
+        "Du ritzt die Wartezeit neben der Werkbank ins Pausenbrett. Bald könnt ihr zeigen, wie viel Schichtzeit fürs Warten auf Material vergeht. Lene muss ihren Zettel offenlegen.",
         "Die Striche für die verlorene Zeit sind im Pausenbrett geblieben. Lene kann mit dem Finger eine ganze Stunde nachfahren."
       ],
       "b": [
         "Mit Lene die Abholung wechseln",
-        "Du holst Paul an zwei Abenden. Lene bleibt dafür einmal bei deiner Bank, wenn du zeitig hinausmusst. Der kleine Lohn vom ersten Zettel bleibt klein.",
+        "Du holst Paul an zwei Abenden. Lene bleibt dafür einmal bei deiner Werkbank, wenn du zeitig hinausmusst. Der kleine Lohn vom ersten Zettel bleibt klein.",
         "Paul kennt jetzt auch deine Schritte im Hof. An Tagen, an denen du ihn holst, nimmt Lene etwas mehr Lohn nach Hause."
       ],
       "vertiefung": {
         "titel": "Der Schlüssel auf dem Küchentisch",
+        "bildId": "rolle_ruestung_schluessel",
         "text": "Nach der Schicht bringt Paul seinen Schlüssel zu Lene. Die Schnur scheuert ihm am Hals. »Ich will selber aufschließen«, sagt er. »Bloß soll nicht immer gleich jeder meinen Schlüssel sehen.« Lene holt ihre Nähsachen. In einer Stunde beginnt deine nächste Verabredung.",
         "a": [
           "Eine Tasche einnähen",
@@ -61,6 +64,7 @@
     },
     {
       "titel": "Schweigen hinter Glas",
+      "bildId": "rolle_ruestung_mitte",
       "text": "Im Hof steht Paul vor dem geschlossenen Fenster des Pförtners. Lene denkt, er sei wieder zu spät aus der Schule gekommen. Paul sagt, er sei die ganze Zeit da gewesen. Der alte Pförtner macht keinen Spätdienst mehr. Sein Nachfolger kann den Jungen noch kaum von den anderen am Tor unterscheiden. Paul möchte diesmal selbst erklären, was passiert ist.",
       "a": [
         "Paul den Weg zeigen lassen",
@@ -89,7 +93,8 @@
     },
     {
       "titel": "Der freie Stuhl",
-      "text": "Lene hat Nachtschicht. Am Tor steht morgens ein fremdes Mädchen neben Paul. Seine Mutter hat im Werk angefangen. »Ich hab ihr gesagt, dass hier immer jemand kommt«, erklärt Paul. Lene fährt sich mit der roten Nadel durch die Haare. Sie hat Paul einmal abgeholt. Für alle Kinder im Hof kann sie sich nach der Nachtschicht kaum wachhalten.",
+      "bildId": "rolle_ruestung_mitte",
+      "text": "Lene hat Nachtschicht. Am Tor steht morgens ein fremdes Mädchen neben Paul. Die Mutter des Mädchens hat gerade im Werk angefangen. »Ich hab ihr gesagt, dass hier immer jemand kommt«, erklärt Paul. Lene fährt sich mit der roten Nadel durch die Haare. Für alle Kinder im Hof kann sie sich nach der Nachtschicht kaum wachhalten.",
       "a": [
         "Mit den Eltern die Zeiten tauschen",
         "Du bleibst am Tor, während Lene schlafen geht. Am Nachmittag zeichnen zwei Eltern ihre Abholzeiten auf die Rückseite eines Lohnzettels. Ein Abend bleibt offen.",
@@ -110,6 +115,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Wenn das Fenster dunkel bleibt",
+          "bildId": "rolle_ruestung_mitte",
           "text": "Paul zupft dich am Ärmel, ehe du die Halle betrittst. Am Fenster gegenüber hängt ein graues Tuch. Die Nachbarin, die du damals zu ihm geholt hast, packt ihre Sachen. Ihre Tochter nimmt sie zu sich. In der Stube zeigt sie Paul noch seinen Becher und fragt, ob er ihn behalten will. »Wo gehe ich morgen hin, {name}?«, fragt er, als die Tür hinter euch zufällt.",
           "a": [
             "Mit Paul seine Tante besuchen",
@@ -133,7 +139,8 @@
     },
     {
       "titel": "Lene kommt vor der Glocke",
-      "text": "Seit den Umbrüchen im November reden die Leute in der Halle darüber, wer nach Kriegsende Arbeit haben wird. Heute hat man eine Bank stillgelegt. Lene kommt lange vor der Glocke aus dem Tor. Paul sieht die rote Nadel und läuft schon los. »{name}, morgen brauche ich vielleicht eine andere Arbeit. Aber wer steht dann hier am Tor?«",
+      "bildId": "rolle_ruestung_spaet",
+      "text": "Seit den Umbrüchen im November reden die Leute in der Halle darüber, wer nach Kriegsende Arbeit haben wird. Heute hat man eine Maschine stillgelegt. Vor dem Gehen zählt Lene noch einmal eure Striche auf dem Pausenbrett. »So viel Zeit haben wir hier gewartet.« Lene kommt lange vor der Glocke aus dem Tor. Paul sieht die rote Nadel und läuft schon los. »{name}, morgen brauche ich vielleicht eine andere Arbeit. Aber wer steht dann hier am Tor?«",
       "a": [
         "Bei Lene und Paul zu Hause nachsehen",
         "Du lässt die Halle hinter dir. Zu dritt zählt ihr das Geld im Küchenschrank. Jetzt weißt du, wie lange Lene sich die Zeit am Tor leisten kann.",
@@ -150,10 +157,36 @@
       "wirkungB": {
         "aufmerksamkeit": 1
       },
-      "ort": "Vor der stillgelegten Werkhalle"
+      "ort": "An Lenes Werkbank",
+      "alternative": {
+        "jahr": 1915,
+        "szene": {
+          "titel": "Eine Schicht fällt aus",
+          "bildId": "rolle_ruestung_schluessel",
+          "ort": "Auf der Bank vor dem kleinen Werktor",
+          "text": "Auf der Bank im Hof liegt Pauls Ranzen. »Heute bist doch du dran, {name}. Ich habe dich an den Schritten erkannt.« Seit ihr euch beim Abholen abwechselt, kennt Paul den Plan auswendig. Da kommt Lene aus der Halle, mitten in der Schicht. Die Maschine an ihrer Werkbank steht still. »Wen trage ich jetzt für morgen ein?«, fragt Paul. Lene setzt sich zu ihm. Sie weiß selbst noch nicht, ob es morgen Arbeit gibt.",
+          "a": [
+            "Morgen mit Paul am Tor warten",
+            "Am Morgen sitzt du mit Paul auf der Bank. Lene darf noch einmal hinein. Als die Glocke geht, kommt sie allein zurück. Diesmal hat Paul jemanden neben sich.",
+            "Paul hat sich gemerkt, dass man auch dann am Tor bleiben kann, wenn keiner weiß, wer heute durchkommt."
+          ],
+          "b": [
+            "Mit Lene bei den anderen Eltern nachfragen",
+            "Du schreibst die Namen der Eltern auf, die morgen ohnehin am Tor sind. Lene kann sich in der Zeit nach Arbeit umsehen. Paul faltet den Zettel und steckt ihn ein.",
+            "Pauls Liste hat jetzt auf der Rückseite Platz für die Namen der Kinder, die am Tor warten."
+          ],
+          "wirkungA": {
+            "rueckhalt": 1
+          },
+          "wirkungB": {
+            "aufmerksamkeit": 1
+          }
+        }
+      }
     },
     {
       "titel": "Der Schlüssel passt noch",
+      "bildId": "rolle_ruestung_schluessel",
       "text": "Im Frühjahr legt Paul seinen großen Schlüssel auf die Bank. »{name}, ich kann schon allein heim«, sagt er. »Aber da drüben wartet einer, der das Tor noch gar nicht kennt.« Lene schiebt die rote Haarnadel zurecht. Damals wolltest du dafür sorgen, dass Paul nach der Schule jemanden findet. Jetzt steht er selbst an der Seite eines Kleineren und sieht zu dir auf.",
       "a": [
         "Paul die Vorstellung überlassen",

@@ -58,6 +58,8 @@ def build_asset_index(plan: dict) -> dict[str, tuple[str, tuple[int, int]]]:
         w, h = fmt[size_key]
         for entry in plan[plan_key]:
             index[entry["id"]] = (folder, (int(w), int(h)))
+    for asset_id in plan.get("rollenIllustrationen", {}):
+        index[asset_id] = ("szenen", tuple(fmt["szenenMasse"]))
     return index
 
 
@@ -293,9 +295,12 @@ def main() -> int:
 
     if args.update_plan or args.sync_plan:
         s1, s2 = sync_medienplan_statuses(plan)
+        rollen = plan.get("rollenIllustrationen", {})
+        rollen_vorhanden = sum((MEDIA_DIR / "szenen" / f"{bild}.webp").is_file() for bild in rollen)
         print(
             f"Medienplan synchronisiert: Stufe 1 = {s1}/{plan['zusammenfassung']['stufe1Gesamt']} vorhanden, "
-            f"Stufe 2 = {s2}/{plan['zusammenfassung']['stufe2EinzelSzenenbilder']} vorhanden."
+            f"Ereignisse = {s2}/{plan['zusammenfassung']['stufe2EinzelSzenenbilder']}, "
+            f"Rollenbilder = {rollen_vorhanden}/{len(rollen)}."
         )
 
     if processed == 0 and not args.sync_plan:

@@ -79,6 +79,7 @@ fun EreignisScreen(
     val phase = gameState.phase
     val metrik = ArchivTheme.metrik
     val reduziert = ArchivTheme.reduzierteAnimationen
+    val wahlImLesefluss = !metrik.zweispaltigeBuehne || metrik.kompakteHoehe
     val uebergangsProfil = remember(reduziert) { ArchivUebergaenge.profilFuer(reduziert) }
     val zeigeRandLeiste = uiState.kopfleisteEingeklappt && metrik.kopfNebeneinander
 
@@ -91,13 +92,9 @@ fun EreignisScreen(
     val uebung = ereignis.uebung
     var blattOffen by remember(ereignis.id) { mutableStateOf(false) }
 
-    val aufgeloesterText = remember(phase, gameState.jahr, gameState.pfad, gameState.merkmale) {
-        when (phase) {
-            is GamePhase.EreignisAnzeige -> phase.aufgeloesterText
-            is GamePhase.EreignisAusgang -> phase.szenenText
-
-            else -> ereignis.text.standard
-        }
+    val aufgeloesterText = when (phase) {
+        is GamePhase.EreignisAnzeige -> phase.aufgeloesterText
+        is GamePhase.EreignisAusgang -> phase.szenenText
     }
 
     val kartenUi = remember(engine.content, ereignis, aufgeloesterText, gameState.jahr, gameState.pfad) {
@@ -168,7 +165,14 @@ fun EreignisScreen(
     }
 
     if (blattOffen && uebung != null) {
-        Arbeitsblatt(uebung, gameState.uebungsSpur, onUntersucheFeld, schliessen = { blattOffen = false }, modifier = modifier)
+        Arbeitsblatt(
+            uebung = uebung,
+            bild = kartenUi.szenenbild,
+            spur = gameState.uebungsSpur,
+            untersuchen = onUntersucheFeld,
+            schliessen = { blattOffen = false },
+            modifier = modifier,
+        )
         return
     }
 
@@ -190,7 +194,8 @@ fun EreignisScreen(
         ) { _ ->
             val ausgewaehlt = (phase as? GamePhase.EreignisAusgang)?.gewaehlteOptionIndex
 
-            // Fest verankerte Aktionsleiste: zuerst die beiden Entscheidungen, danach „Weiter“
+            // Auf kleinen Bildschirmen folgen die Antworten dem Text. „Weiter“ bleibt erreichbar.
+            val wahlImText = wahlImLesefluss && ausgangUi == null
             val aktionsLeiste: @Composable () -> Unit = {
                 AktionsLeiste(
                     frage = if (ausgangUi == null) "Wie entscheidest du dich?" else null,
@@ -234,8 +239,12 @@ fun EreignisScreen(
                 )
 
                 if (uebung != null && phase is GamePhase.EreignisAnzeige && uebung.fertig(gameState.uebungsSpur)) {
+                    uebung.plan(gameState.uebungsSpur)?.let { plan ->
+                        Text(plan, style = MaterialTheme.typography.bodyMedium, color = ArchivTheme.farben.akzent)
+                    }
                     ArchivSekundaerKnopf(uebung.titel, { blattOffen = true })
                 }
+                if (wahlImText) aktionsLeiste()
                 AnimatedVisibility(
                     visible = ausgangUi != null,
                     enter = ArchivUebergaenge.aufklappEnter(reduziert),
@@ -315,12 +324,12 @@ fun EreignisScreen(
                                 erzaehlung()
                                 Spacer(modifier = Modifier.height(4.dp))
                             }
-                            aktionsLeiste()
+                            if (!wahlImText) aktionsLeiste()
                         }
                     }
                 }
             } else {
-                // Hochformat / schmale Fenster: Lesefluss oben, feste Aktionsleiste unten
+                // Im Hochformat teilen sich Bild, Text und Antworten denselben Scrollbereich.
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
@@ -349,13 +358,15 @@ fun EreignisScreen(
                             Spacer(modifier = Modifier.height(8.dp))
                         }
                     }
-                    Box(
-                        modifier = Modifier
-                            .widthIn(max = metrik.maxInhaltsBreite)
-                            .fillMaxWidth()
-                            .padding(horizontal = metrik.aussenAbstand, vertical = 8.dp),
-                    ) {
-                        aktionsLeiste()
+                    if (!wahlImText) {
+                        Box(
+                            modifier = Modifier
+                                .widthIn(max = metrik.maxInhaltsBreite)
+                                .fillMaxWidth()
+                                .padding(horizontal = metrik.aussenAbstand, vertical = 8.dp),
+                        ) {
+                            aktionsLeiste()
+                        }
                     }
                 }
             }

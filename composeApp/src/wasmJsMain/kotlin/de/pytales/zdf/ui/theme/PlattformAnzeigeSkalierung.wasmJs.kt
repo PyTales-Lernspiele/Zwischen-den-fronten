@@ -1,3 +1,5 @@
+@file:OptIn(ExperimentalWasmJsInterop::class)
+
 package de.pytales.zdf.ui.theme
 
 import androidx.compose.runtime.Composable
@@ -8,17 +10,15 @@ actual fun PlattformAnzeigeSkalierung(faktor: Float) {
     SideEffect { skaliereBarrierefreiheitsEbene(faktor.toDouble()) }
 }
 
-// Shadow-DOM von ComposeViewport: <layerRoot> mit <canvas>, Interop-Ebene und zuletzt der Barrierefreiheits-Ebene
+// ComposeViewport legt den Zugänglichkeitsbaum im offenen Shadow-Root seines Host-DIV an.
 private fun skaliereBarrierefreiheitsEbene(faktor: Double): Unit = js("""{
-    var root = document.body ? document.body.shadowRoot : null;
-    var ebene = root ? root.firstElementChild : null;
-    var a11y = ebene && ebene.children.length >= 3 ? ebene.lastElementChild : null;
-    if (a11y && a11y.tagName === "DIV") {
-        if (faktor > 1.0001) {
-            a11y.style.transformOrigin = "0 0";
-            a11y.style.transform = "scale(" + faktor + ")";
-        } else {
-            a11y.style.transform = "";
+    var hosts = document.querySelectorAll("div");
+    for (var i = 0; i < hosts.length; i++) {
+        var root = hosts[i].shadowRoot;
+        var ebene = root && root.getElementById("cmp_a11y_root");
+        if (ebene) {
+            ebene.style.transformOrigin = "0 0";
+            ebene.style.transform = faktor > 1 ? "scale(" + faktor + ")" : "";
         }
     }
 }""")

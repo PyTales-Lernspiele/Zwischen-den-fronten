@@ -6,14 +6,15 @@
   "jahre": [
     {
       "titel": "Die andere Seite des Schalters",
+      "bildId": "rolle_verwaltung_frueh",
       "text": "Am ersten Morgen im Gemeindeamt sitzt du hinter der Scheibe. Vor dir liegt das Buch, in das die Anträge eingetragen werden. Eine Frau legt die Hand auf das violette Löschpapier am Schalter. »Rebekka Salomon. Mein Mann ist eingezogen worden. Gestern habe ich hier um Geld für meine Familie gebeten. Wer hat jetzt mein Blatt?« Du stellst dich vor: »{vollerName}. Ich sehe nach.« Rebekka bleibt stehen. »Und wenn Sie morgen nicht hier sind?« Du versprichst ihr zu zeigen, wie sie ihren Antrag selbst wiederfindet. Hinter ihr wartet schon der Nächste.",
       "a": [
-        "Den Eingang für sie aufsuchen",
+        "Datum und Zimmer für sie heraussuchen",
         "Du findest das Blatt unter dem Datum von gestern. Auf einem Zettel notierst du ihr Datum und Zimmer. Sie steckt ihn neben das Haushaltsgeld.",
         "Rebekka fragt jetzt mit Datum und Zimmer nach. Wenn der zuständige Schreiber wechselt, muss sie die Stufen dennoch zweimal steigen."
       ],
       "b": [
-        "Den Weg durch das Amt mitgehen",
+        "Sie zum zuständigen Tisch begleiten",
         "Du schließt den Schalter für einen Augenblick und gehst mit ihr bis zum richtigen Tisch. Die Leute in der Reihe rücken ungeduldig nach. Rebekka liest den Namen an der Tür selbst.",
         "Rebekka findet den Tisch im oberen Stock allein. Eine andere Frau hat sich von ihr schon dorthin führen lassen."
       ],
@@ -27,7 +28,8 @@
     },
     {
       "titel": "Ein Platz am Tisch",
-      "text": "Der Betrag aus der Unterstützung deckt immer weniger von Rebekkas Einkäufen. Sie will der Gemeinde aufschreiben, was sie von ihrem Geld kaufen kann. Wenn du für sie schreibst, wird sie eigene Wörter durchstreichen dürfen? Sie legt ihren stumpfen Bleistift quer auf das Löschpapier. Die Mittagspause reicht für einen Entwurf.",
+      "bildId": "rolle_verwaltung_frueh",
+      "text": "Rebekka legt ihren stumpfen Bleistift quer auf das Löschpapier. »Hier hat mir {vollerName} schon einmal geholfen«, sagt sie zu der Frau hinter sich. Dann sieht sie dich an. »Heute will ich der Gemeinde zeigen, wie wenig ich von der Unterstützung noch kaufen kann. Wenn Sie für mich schreiben, darf ich auch etwas streichen?« Für den Entwurf bleibt dir die Mittagspause.",
       "a": [
         "Rebekka selbst rechnen lassen",
         "Sie setzt Brot, Miete und Brennstoff auf das Papier. Du zeigst ihr, an welche Stelle im Gesuch die Rechnung gehört. Für eine saubere Abschrift fehlt die Zeit.",
@@ -41,7 +43,8 @@
     },
     {
       "titel": "Zwei Lesarten einer Tür",
-      "text": "Während einer Sprechstunde fällt die Tür vor Rebekka ins Schloss. Auf dem Flur heißt es, man nehme heute keine Gesuche mehr an. Dein Kollege im Zimmer glaubt, alle Wartenden hätten den Aushang zur späteren Öffnung gelesen. Rebekka hat nur den Rücken der Leute vor dem Zettel gesehen. »{name}, soll ich morgen noch einmal anstehen?«, fragt sie dich.",
+      "bildId": "rolle_verwaltung_mitte",
+      "text": "Während einer Sprechstunde fällt die Tür vor Rebekka ins Schloss. Auf dem Flur heißt es, man nehme heute keine Gesuche mehr an. Dein Kollege im Zimmer glaubt, alle Wartenden hätten den Aushang zur späteren Öffnung gelesen. Rebekka hat nur den Rücken der Leute vor dem Zettel gesehen. Seit dem Winter, als ihr fast jeden Morgen zusammen vor dem Ofen im Flur standet, seid ihr beim Du. »{name}, soll ich morgen noch einmal anstehen?«, fragt sie dich.",
       "a": [
         "Die Öffnungszeit laut ansagen",
         "Du öffnest die Tür und liest den Zettel vor. Wer gerade auf dem Flur steht, hört den neuen Termin. Rebekka bleibt, bis auch die hinterste Person ihn wiederholt hat.",
@@ -68,6 +71,7 @@
       },
       "vertiefung": {
         "titel": "Papier für morgen",
+        "bildId": "rolle_verwaltung_mitte",
         "text": "Als der Flur leer ist, hebt Rebekka einen abgetretenen Zettel auf. Eine Wartende hat darauf ihre Frage aufgeschrieben und sie dann verloren. Ihr Name steht nicht dabei. Rebekka möchte, dass sie morgen mit der Frage wiederkommen kann, ohne dass der ganze Flur mitliest.",
         "a": [
           "Den Zettel am Pult verwahren",
@@ -90,6 +94,7 @@
     },
     {
       "titel": "Der geliehene Name",
+      "bildId": "rolle_verwaltung_frueh",
       "text": "Rebekka kommt mit ihrer neuen Nachbarin Adele. Adele möchte nach ihrem Antrag fragen, versteht aber die Wörter auf dem Blatt kaum. Der Schreiber spricht gleich Rebekka an. Rebekka legt die Hand aufs violette Papier. »Ich kann sie begleiten, {name}. Für sie unterschreiben will ich nicht.« Hinter den beiden wächst die Schlange.",
       "a": [
         "Das Blatt mit Adele durchgehen",
@@ -110,6 +115,7 @@
     },
     {
       "titel": "Ein Brief ohne Entlassungstag",
+      "bildId": "rolle_verwaltung_spaet",
       "text": "Rebekkas Mann hat vom Heimweg geschrieben. Er weiß noch nicht, wann er entlassen wird. Im Amt ist sein Name nun mit einem Fragezeichen versehen. Rebekka will erfahren, ob die Unterstützung weiterläuft und welche Nachricht sie melden muss. Neben dir steht die Kiste mit den offenen Vorgängen. Du darfst über den Betrag nicht entscheiden. Was kannst du heute verlässlich tun?",
       "a": [
         "Eine schriftliche Auskunft erbitten",
@@ -126,6 +132,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Jemand, der die Stufen kennt",
+          "bildId": "rolle_verwaltung_mitte",
           "text": "Unten an der Treppe steht Rebekka, oben steht ein junger Mann mit einem Antrag. »Ich habe dem Herrn erzählt, wie du damals mit mir durchs Amt gegangen bist, {name}. Jetzt hat er schon drei Türen versucht.« Der Mann hat das Schreiben seiner Mutter mitgebracht. Ihr Mann ist im Dienst, die Familie zieht um. Sie will wissen, an welche Stelle sie sich künftig wenden soll. Der Schreiber von damals sitzt inzwischen in einem anderen Zimmer.",
           "a": [
             "Die beiden zum neuen Zimmer begleiten",
@@ -149,7 +156,8 @@
     },
     {
       "titel": "Der Platz des Besuchers",
-      "text": "Rebekka steht noch einmal vor deiner Scheibe. Ihr Mann ist wieder da. In der Hand hat sie einen gefalteten Bogen mit drei Zeilen. Sie will einen Hinweis für Menschen schreiben, die zum ersten Mal ins Amt kommen. »Ich kenne jetzt die Wege. Aber mir hat am Anfang ein Satz gefehlt. Was hättest du mir auf die Tür geschrieben, {name}?«",
+      "bildId": "rolle_verwaltung_spaet",
+      "text": "Rebekka steht noch einmal vor deiner Scheibe. Ihr Mann ist wieder da. Auf das violette Löschpapier legt sie einen gefalteten Bogen mit drei Zeilen. Sie will einen Hinweis für Menschen schreiben, die zum ersten Mal ins Amt kommen. »Ich kenne jetzt die Wege. Aber mir hat am Anfang ein Satz gefehlt. Was hättest du mir auf die Tür geschrieben, {name}?«",
       "a": [
         "Rebekka den Hinweis schreiben lassen",
         "Rebekka schreibt, wo man nach dem Verbleib eines Gesuchs fragen kann. Du hängst den Zettel auf Augenhöhe an. Daneben bleibt Platz für neue Fragen. Von deiner Seite des Schalters hättest du diesen Platz nie gesehen.",
@@ -163,7 +171,7 @@
       "rueckgriff": {
         "jahr": 1914,
         "a": "Zwischen ihren Papieren steckt noch dein erster Zettel mit Datum und Zimmer. Die Bleistiftzahl ist fast ausgerieben.",
-        "b": "Auf der Treppe bleibt sie kurz an der Stufe stehen, auf der ihr euch damals zum ersten Mal vorgestellt habt."
+        "b": "Rebekka zeigt zur Treppe. »Weißt du noch, wie du damals den Schalter zugemacht hast und mit mir hinaufgegangen bist? Den Namen an der Tür kann ich heute noch auswendig.«"
       }
     }
   ]

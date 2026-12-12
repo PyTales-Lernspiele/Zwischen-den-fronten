@@ -16,7 +16,7 @@
 
 ## Bildbestand im Spiel
 
-Alle 167 Motive aus dem Medienplan haben ein eigenes Spielbild und einen JPEG-Master.
+Das Spiel verwendet 197 WebP-Bilder. Für die 167 ursprünglichen Motive gibt es zusätzlich JPEG-Master. Die 30 Illustrationen der persönlichen Geschichten liegen als WebP im Szenenordner.
 
 | Motiv | Anzahl | Verwendung |
 |---|---:|---|
@@ -24,6 +24,9 @@ Alle 167 Motive aus dem Medienplan haben ein eigenes Spielbild und einen JPEG-Ma
 | Kapitelbilder | 6 | Jahresauftakt von 1914 bis 1919. |
 | Schauplätze | 17 | Wiederkehrende Orte und Ersatzmotiv beim Laden einer Szene ohne eigenes Bild. |
 | Ereignisszenen | 104 | Das Motiv zeigt die Situation vor der Entscheidung. |
+| Rollenillustrationen | 30 | Die einzelne Szene wählt über `bildId` das passende Gegenüber, den Ort oder die zu untersuchenden Gegenstände. |
+
+Die Bildlegenden in `rollenIllustrationen` nennen die Person im Bild und beschreiben den Blick auf die Szene. Die Koordinaten in `fundstellen` sind Prozentwerte von links und von oben. Ihre Reihenfolge entspricht den Feldern der Übung. Beim Bildwechsel die Zuordnung in Handy- und Desktopgröße prüfen. Auf lesbare Handhaltungen, Füße und Bildränder achten, besonders dort, wo Ärmel und Gegenstände einander verdecken.
 
 Die Basis-Prompts und Referenzpfade der Kernmotive stehen in [prompt_bibel.json](prompt_bibel.json). Für Ereignisszenen geben die Texte in `content/ereignisse.json` Zeit, Ort und Situation vor.
 

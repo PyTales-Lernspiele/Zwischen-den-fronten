@@ -196,7 +196,7 @@ private fun KartenKopfNachTyp(karte: EntscheidungsKarteUiState) {
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = innen, vertical = if (kompakt) 7.dp else 9.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Text(
@@ -208,6 +208,8 @@ private fun KartenKopfNachTyp(karte: EntscheidungsKarteUiState) {
                     )
                     Text(
                         text = karte.aktenzeichen,
+                        modifier = Modifier.weight(1f),
+                        textAlign = TextAlign.End,
                         style = MaterialTheme.typography.labelSmall,
                         color = farben.tinteMatt,
                     )
@@ -229,7 +231,7 @@ private fun KartenKopfNachTyp(karte: EntscheidungsKarteUiState) {
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                    Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
                         Text(
                             text = "Feldpost · Spieltext",
                             style = MaterialTheme.typography.titleMedium,

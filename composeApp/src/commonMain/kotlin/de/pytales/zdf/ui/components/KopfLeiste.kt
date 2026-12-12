@@ -80,6 +80,7 @@ fun KopfLeiste(
     ausgewaehlterWert: WertSchluessel? = null,
     onAusgewaehlterWertChange: ((WertSchluessel?) -> Unit)? = null,
     emotionDetailsOffen: Boolean? = null,
+    erinnerung: FigurenErinnerung? = null,
     onEmotionDetailsOffenChange: ((Boolean) -> Unit)? = null,
     zusatzAktionen: (@Composable () -> Unit)? = null,
     portraitContent: (@Composable BoxScope.(portraitId: String) -> Unit)? = null,
@@ -363,8 +364,8 @@ fun KopfLeiste(
             ) {
                 Box(
                     modifier = Modifier
-                        .fillMaxWidth()
                         .widthIn(max = 520.dp)
+                        .fillMaxWidth()
                         .verticalScroll(rememberScrollState()),
                 ) {
                     if (ausgewaehlterStatus != null) {
@@ -375,6 +376,7 @@ fun KopfLeiste(
                     } else {
                         LiveEmotionDetailKarte(
                             emotion = emotion,
+                            erinnerung = erinnerung,
                             onSchliessen = schliessen,
                             portraitContent = portraitContent,
                         )

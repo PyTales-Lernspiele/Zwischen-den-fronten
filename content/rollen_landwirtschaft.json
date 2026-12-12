@@ -6,6 +6,7 @@
   "jahre": [
     {
       "titel": "Eine Schaufel Roggen",
+      "bildId": "rolle_landwirtschaft_frueh",
       "text": "Am ersten Morgen auf dem Hof steht Hanne vom Nachbarhof vor der Scheune. Ihr Sohn Emil ist einberufen worden. Er hatte immer den Roggen für die Aussaat zur Seite gelegt. Jetzt nimmt Hanne ihre kleine blaue Schaufel und schiebt sie dir in die Hand. »{name}, ich habe heute nur Zeit für die Ernte. Versprichst du mir, dass nach dem Dreschen etwas zum Säen bleibt?« Du gibst ihr dein Wort. Hinter dir werden schon die ersten Säcke zur Mühle getragen.",
       "a": [
         "Einen Sack getrennt abstellen",
@@ -26,6 +27,7 @@
     },
     {
       "titel": "Der Schreiber kommt",
+      "bildId": "rolle_landwirtschaft_frueh",
       "text": "Für das Brotgetreide verlangt die Gemeinde Angaben über die Vorräte. Hanne kennt ihre Menge. Sie fürchtet, jemand könnte den Roggen für die nächste Saat mit dem Korn für die Mühle zusammenzählen. Früher ging Emil für den Hof ins Dorf. Diesmal hast du Hanne beim Trennen der Säcke geholfen. Sie bittet dich mitzugehen.",
       "a": [
         "Mit der Schaufel im Hof bleiben",
@@ -39,6 +41,7 @@
       ],
       "vertiefung": {
         "titel": "Der leere Platz am Abendbrot",
+        "bildId": "rolle_landwirtschaft_frueh",
         "text": "Am Abend nach dem Eintragen der Vorräte stellt Hanne gewohnheitsmäßig auch Emils Schale auf den Tisch. Sie braucht für die Ernte noch eine Hand. »Wen frage ich, wenn er bis zum Dreschen nicht wieder da ist?« Durch die offene Scheunentür hörst du den Nachbarn sein Werkzeug richten.",
         "a": [
           "Dem Nachbarn beim Dreschen helfen",
@@ -60,6 +63,7 @@
     },
     {
       "titel": "Was noch aufgeht",
+      "bildId": "rolle_landwirtschaft_mitte",
       "text": "Nach dem Regen riecht es in Hannes Scheune muffig. Sie kippt eine Schaufel Roggen auf den Tisch. Einige Körner sind weich, andere fest. Zum ersten Mal fragt sie dich, ob es überhaupt etwas nützt, den Sack aufzuheben. Die Vorräte werden kleiner. Was heute für die Saat beiseiteliegt, fehlt in der Küche. Hanne will wissen, was an ihrem Entschluss hängt.",
       "a": [
         "Ein paar Körner auf feuchtes Tuch legen",
@@ -76,7 +80,7 @@
         "titel": "Den Sack öffnen",
         "felder": [
           [
-            "Unter Hannes Hand",
+            "Die Körner an der Schaufel prüfen",
             "Hanne zerdrückt eines der weichen Körner. »Wenn ich die ganze Reihe damit säe und sie bleibt leer, war das Warten umsonst.«"
           ],
           [
@@ -95,6 +99,7 @@
     },
     {
       "titel": "Der Schein am Haken",
+      "bildId": "rolle_landwirtschaft_spaet",
       "text": "An der Scheunentür klebt ein Zettel mit der Menge, die zur Ablieferung bereitstehen soll. Hannes neue Nachbarin Minna übernimmt die Fahrt zur Sammelstelle. Sie will alles auf einmal aufladen, weil ihr Zugtier nur heute frei ist. Ein Teil der Säcke ist noch ungemessen. »Warte einen Augenblick, {name}.« Hanne stellt die blaue Schaufel quer auf den Wagen.",
       "a": [
         "Mit Minna nachmessen",
@@ -115,6 +120,7 @@
     },
     {
       "titel": "Emils Handschrift",
+      "bildId": "rolle_landwirtschaft_spaet",
       "text": "Im November kommt eine Karte von Emil. Er lebt und will nach Hause, weiß aber noch keinen Tag. Hanne hält die Karte unter das Scheunenfenster. Seit vier Jahren hat sie entschieden, wann gemessen und gesät wird. »Er schreibt, ich kann ihm seinen Platz wieder freimachen, {name}. Welchen Platz meint er?« Sie fragt dich, ob du ihr beim Antworten hilfst.",
       "a": [
         "Hanne ihren Alltag schildern lassen",
@@ -130,6 +136,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Die letzte Zeile",
+          "bildId": "rolle_landwirtschaft_spaet",
           "text": "Der Müller hat nach Hanne geschickt. Als du mit ihr zur Mühle kommst, steht ihr Sohn Emil vor der Waage. Auf dem Heimweg ist er schon dort abgestiegen. Hanne stellt die blaue Schaufel auf den Tisch. »Du warst dabei, {name}, als ich die erste Zahl ins Holz geritzt habe. Jetzt soll ich dem Müller sagen, wer künftig unsere Säcke abholt.« Emil sieht müde aus. Er hört zu und sagt nichts.",
           "a": [
             "Hanne den Eintrag selbst machen lassen",
@@ -153,6 +160,7 @@
     },
     {
       "titel": "Wessen Hand am Sack ist",
+      "bildId": "rolle_landwirtschaft_frueh",
       "text": "Emil steht wieder in der Scheunentür. Er greift nach der kleinen Schaufel und fährt mit dem Daumen die Zahlen am Holz nach. Hanne schaut von ihm zu dir. »Du wolltest darauf achten, dass etwas zum Säen bleibt. Wer von uns trägt den Sack nun hinaus?« Draußen ist der Abend mild genug für eine erste Reihe.",
       "a": [
         "Hanne das Maß nehmen lassen",

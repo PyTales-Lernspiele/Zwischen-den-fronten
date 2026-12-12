@@ -136,4 +136,4 @@ Vor jedem neuen Release werden `versionCode` und `versionName` in `androidApp/bu
 
 ## 5. Bilder im Android-Build
 
-Gradle bündelt die 167 Spielbilder aus `content/media/` als WebP-Ressourcen. Dadurch stehen die Porträts, Jahresbilder, Schauplätze und Ereignisszenen nach der Installation auch offline zur Verfügung. Die JPEG-Master dienen der Bildbearbeitung und bleiben im Repository. Aufbereitung und Medienprüfung sind im [Bildwelt-Leitfaden](bildwelt/PROMPT_BIBEL.md) beschrieben.
+Gradle bündelt die 197 Spielbilder aus `content/media/` als WebP-Ressourcen. Dadurch stehen die Porträts, Jahresbilder, Schauplätze, Ereignisszenen und Rollenillustrationen nach der Installation auch offline zur Verfügung. Die JPEG-Master dienen der Bildbearbeitung und bleiben im Repository. Aufbereitung und Medienprüfung sind im [Bildwelt-Leitfaden](bildwelt/PROMPT_BIBEL.md) beschrieben.

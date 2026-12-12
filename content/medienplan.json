@@ -2003,11 +2003,11 @@
     },
     "rolle_verwaltung_frueh": {
       "unterschrift": "Rebekka Salomon auf der Besucherseite des Schalters",
-      "alt": "Rebekka hat das violette Blatt auf den Holztisch gelegt. Hinter der Scheibe beugt ein Mann den Kopf über seine Arbeit."
+      "alt": "Über dein aufgeschlagenes Eingangsbuch hinweg siehst du Rebekka Salomon. Ihre Hand liegt auf dem violetten Löschpapier."
     },
     "rolle_verwaltung_spaet": {
       "unterschrift": "Rebekka Salomon am vertrauten Schalter",
-      "alt": "Rebekka wartet mit einem dunklen Tuch um die Schultern am Schalter. Ihre Hand ruht auf dem violetten Blatt. Der Stuhl hinter der Scheibe ist leer."
+      "alt": "Rebekka trägt ein dunkles Schultertuch und schaut dich durch die Öffnung an. Zwischen euch liegt ein gefalteter Bogen auf dem violetten Papier."
     },
     "rolle_haushalt_frueh": {
       "unterschrift": "Tante Rosa mit der blauen Kanne",
@@ -2022,8 +2022,8 @@
       "alt": "Luise hält die Blechkelle am Holzgriff in die Höhe. Durch das Fenster sind hinter ihr die großen dampfenden Kochtöpfe zu sehen."
     },
     "rolle_wohlfahrt_spaet": {
-      "unterschrift": "Eine Portion aus Luises Kelle",
-      "alt": "Luise beugt sich in ihrem grauen Schultertuch aus dem Küchenfenster. Sie streckt die Kelle über die Schale in den Händen eines Wartenden."
+      "unterschrift": "Luise am Ausgabefenster",
+      "alt": "Zwischen Luise und einem wartenden Mann steht eine dampfende Schale Suppe. Die Kelle hängt am Nagel."
     },
     "rolle_landwirtschaft_frueh": {
       "unterschrift": "Hannes Schaufel am Scheunentor",
@@ -2035,19 +2035,147 @@
     },
     "rolle_ruestung_frueh": {
       "unterschrift": "Lene mit der roten Haarnadel",
-      "alt": "Lene sitzt mit aufgestützten Armen an einer Werkbank. Eine rote Haarnadel hält ihr Haar zurück. Im Hintergrund stehen Männer an Maschinen."
+      "alt": "Lene legt beide Hände auf die Werkbank und blickt auf. Eine rote Haarnadel hält ihr Haar zurück."
     },
     "rolle_ruestung_spaet": {
-      "unterschrift": "Lenes Striche auf der Werkbank",
-      "alt": "Lene senkt den Kopf und zählt mit dem Finger die Strichgruppen im Holz. Neben ihr stehen derselbe Blechbecher und die Dose."
+      "unterschrift": "Die Striche auf dem Pausenbrett",
+      "alt": "Lene fährt mit dem Zeigefinger die in das Holz geritzten Striche entlang."
     },
     "rolle_lazarett_frueh": {
-      "unterschrift": "Anton und die grüne Mappe",
-      "alt": "Anton sitzt mit verbundenem Arm am Fensterbett. Mit der freien Hand hält er ein Blatt an die offene grüne Mappe."
+      "unterschrift": "Anton am Fensterbett",
+      "alt": "Anton sitzt im Bett. Vor ihm steht ein Tischchen mit der grünen Postmappe. Er schaut auf die Karte darin."
     },
     "rolle_lazarett_spaet": {
-      "unterschrift": "Anton liest am Fenster",
-      "alt": "Anton hält das Blatt vor sich und liest. Die grüne Mappe liegt auf seinen Knien. Die Blumen am Bett sind verdorrt."
+      "unterschrift": "Anton in der Werkstatt",
+      "alt": "Anton liest am Werktisch ein Blatt, das an einem Stapel Bücher lehnt. Vor ihm liegen drei Karten."
+    },
+    "rolle_front_morgen": {
+      "unterschrift": "Lene am Morgen deiner Abfahrt",
+      "alt": "Deine Schwester Lene blickt vom Küchentisch auf. Vor ihr liegt ein kleiner Stapel leerer Karten, mit roter Wolle zusammengebunden."
+    },
+    "rolle_front_mitte": {
+      "unterschrift": "Die zwei Umschläge von Lene",
+      "alt": "Auf dem Tisch liegen zwei Briefe. Auf einem klebt ein zweiter Zettel. Den anderen kennzeichnet ein roter Strich.",
+      "fundstellen": [
+        {
+          "x": 32,
+          "y": 58
+        },
+        {
+          "x": 67,
+          "y": 59
+        }
+      ]
+    },
+    "rolle_lazarett_mitte": {
+      "unterschrift": "Die Post am leeren Bett",
+      "alt": "Das Fensterbett ist frisch bezogen. Neben den Kornblumen liegt die offene grüne Mappe mit zwei Ansichtskarten.",
+      "fundstellen": [
+        {
+          "x": 34,
+          "y": 53
+        },
+        {
+          "x": 48,
+          "y": 72
+        }
+      ]
+    },
+    "rolle_etappe_mitte": {
+      "unterschrift": "Zwei Rechnungen auf Louises Küchentisch",
+      "alt": "Ein aufgeschlagenes Rechnungsheft liegt neben einem Formular mit leeren Kästchen. Hinter dem Tisch lehnt ein Wagenrad.",
+      "fundstellen": [
+        {
+          "x": 71,
+          "y": 74
+        },
+        {
+          "x": 30,
+          "y": 70
+        }
+      ]
+    },
+    "rolle_haushalt_mitte": {
+      "unterschrift": "Ein warmer Herd für beide Küchen",
+      "alt": "Die blaue Kanne steht neben den Rüben auf dem Tisch. Auf dem Herd dampft ein Topf. Durch das Fenster siehst du den Hof."
+    },
+    "rolle_haushalt_fruehling": {
+      "unterschrift": "Rosa vor der Haustür",
+      "alt": "Rosa lächelt dich von der Stufe aus an. Um den Henkel ihrer blauen Kanne ist ein Stück Draht gewickelt."
+    },
+    "rolle_landwirtschaft_mitte": {
+      "unterschrift": "Das Korn am Scheunenfenster",
+      "alt": "Neben der Schaufel liegen trockene und nasse Ähren. An einer Seite des Sacks ist der Stoff dunkel vor Nässe.",
+      "fundstellen": [
+        {
+          "x": 39,
+          "y": 55
+        },
+        {
+          "x": 78,
+          "y": 40
+        }
+      ]
+    },
+    "rolle_offizier_mitte": {
+      "unterschrift": "Der Abzug aus Julius’ Kamera",
+      "alt": "Drei Männer stehen hinter fünf sitzenden Männern. Am rechten Bildrand ist eine dunkle Stelle auf dem Schoß des jungen Mannes zu sehen.",
+      "fundstellen": [
+        {
+          "x": 71,
+          "y": 70
+        },
+        {
+          "x": 90,
+          "y": 80
+        }
+      ]
+    },
+    "rolle_ruestung_mitte": {
+      "unterschrift": "Pauls Blick zur Pförtnerstube",
+      "alt": "Zwischen Pauls Bank und dem Fenster stehen Kisten. Vom Pförtner ist über den Kisten nur die Mütze zu sehen.",
+      "fundstellen": [
+        {
+          "x": 82,
+          "y": 25
+        },
+        {
+          "x": 17,
+          "y": 70
+        }
+      ]
+    },
+    "rolle_ruestung_schluessel": {
+      "unterschrift": "Pauls Platz am Werkstor",
+      "alt": "Auf der Holzbank liegen ein abgewetzter Schulranzen und ein großer Schlüssel an einer Schnur."
+    },
+    "rolle_verwaltung_mitte": {
+      "unterschrift": "Rebekka in der Warteschlange",
+      "alt": "Vor der geschlossenen Tür wartet Rebekka hinter drei Menschen. Ihre Rücken verdecken fast den ganzen Aushang.",
+      "fundstellen": [
+        {
+          "x": 24,
+          "y": 48
+        },
+        {
+          "x": 86,
+          "y": 54
+        }
+      ]
+    },
+    "rolle_wohlfahrt_mitte": {
+      "unterschrift": "Bertas Platz neben der Schlange",
+      "alt": "Berta sitzt im blauen Schultertuch auf einer Bank. Die Menschen in der Schlange wenden ihr den Rücken zu.",
+      "fundstellen": [
+        {
+          "x": 54,
+          "y": 48
+        },
+        {
+          "x": 17,
+          "y": 56
+        }
+      ]
     }
   }
 }

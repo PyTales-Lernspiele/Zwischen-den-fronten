@@ -18,6 +18,7 @@ jobs:
     name: Webfassung bauen
     outputs:
       rollen_hash: ${{ steps.paket.outputs.rollen_hash }}
+      bild_hash: ${{ steps.paket.outputs.bild_hash }}
       runtime_hash: ${{ steps.paket.outputs.runtime_hash }}
     runs-on: ubuntu-latest
     steps:
@@ -63,7 +64,12 @@ jobs:
           fi
           ROLLE="$SITE/composeResources/de.pytales.zdf.resources/files/content/rollen_verwaltung.json"
           cmp content/rollen_verwaltung.json "$ROLLE"
+          BILDER="$SITE/composeResources/de.pytales.zdf.resources/drawable"
+          while IFS= read -r -d '' bild; do
+            cmp "$bild" "$BILDER/${bild##*/}"
+          done < <(find content/media -name '*.webp' -print0)
           echo "rollen_hash=$(sha256sum "$ROLLE" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "bild_hash=$(sha256sum "$BILDER/rolle_verwaltung_frueh.webp" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           echo "runtime_hash=$(sha256sum "$SITE/originJsZwischenDenFronten.js" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
           WEBP=$(find "$SITE" -name '*.webp' | wc -l | tr -d ' ')
           echo "Web-Paket: $(du -sh "$SITE" | cut -f1), ${WEBP} WebP-Bilder"
@@ -97,10 +103,11 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Veröffentlichte Startseite und Rollenfassung abrufen
+      - name: Veröffentlichte Startseite, Schalterbild und Rollenfassung abrufen
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
           ROLLEN_HASH: ${{ needs.build.outputs.rollen_hash }}
+          BILD_HASH: ${{ needs.build.outputs.bild_hash }}
           RUNTIME_HASH: ${{ needs.build.outputs.runtime_hash }}
         run: |
           set -euo pipefail
@@ -110,9 +117,11 @@ jobs:
                grep -q 'zwischenDenFronten.js' index.live &&
                curl --max-time 20 -fsSL "$base/composeResources/de.pytales.zdf.resources/files/content/rollen_verwaltung.json?v=$GITHUB_SHA" -o rolle.live &&
                echo "$ROLLEN_HASH  rolle.live" | sha256sum --check &&
+               curl --max-time 20 -fsSL "$base/composeResources/de.pytales.zdf.resources/drawable/rolle_verwaltung_frueh.webp?v=$GITHUB_SHA" -o bild.live &&
+               echo "$BILD_HASH  bild.live" | sha256sum --check &&
                curl --max-time 40 -fsSL "$base/originJsZwischenDenFronten.js?v=$GITHUB_SHA" -o spiel.live &&
                echo "$RUNTIME_HASH  spiel.live" | sha256sum --check; then
-              echo "Startseite und Rollenfassung auf $PAGE_URL bestätigt." >> "$GITHUB_STEP_SUMMARY"
+              echo "Startseite, Schalterbild und Rollenfassung auf $PAGE_URL bestätigt." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             sleep 10

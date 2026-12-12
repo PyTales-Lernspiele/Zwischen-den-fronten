@@ -129,7 +129,9 @@ def read_webp_dimensions(path: pathlib.Path) -> tuple[int, int]:
     raise ValueError(f"Unbekannter WebP-Chunk-Typ: {chunk!r}")
 
 
-def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], errors: list[str]) -> None:
+def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], legenden: dict, errors: list[str]) -> None:
+    verwendet: set[str] = set()
+
     def text_ok(wert: object) -> bool:
         return isinstance(wert, str) and bool(wert.strip())
 
@@ -143,6 +145,11 @@ def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], errors: l
             return arten
         if not all(text_ok(szene.get(k)) for k in ("titel", "text")):
             errors.append(f"[{ort}] Titel oder Szenentext fehlt.")
+        bild = szene.get("bildId")
+        if not text_ok(bild) or bild not in legenden or not bild.startswith(f"rolle_{rolle}_"):
+            errors.append(f"[{ort}] Szenenbild fehlt oder gehört zu einer anderen Rolle: {bild}")
+        else:
+            verwendet.add(bild)
         for k in ("a", "b"):
             if not texte_ok(szene.get(k), 3):
                 errors.append(f"[{ort}] Wahl {k} braucht Handlung, Ausgang und späteren Nachhall.")
@@ -169,6 +176,12 @@ def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], errors: l
                 if (not text_ok(uebung.get("titel")) or not isinstance(felder, list) or len(felder) < 2
                         or not all(texte_ok(feld, 2) for feld in felder)):
                     errors.append(f"[{ort}] Übung braucht Titel und mindestens zwei beschriftete Fundstellen.")
+                if art in ("spuren", "post") and isinstance(felder, list) and text_ok(bild):
+                    punkte = legenden.get(bild, {}).get("fundstellen", [])
+                    if (not isinstance(punkte, list) or len(punkte) != len(felder)
+                            or not all(isinstance(p, dict) and all(type(p.get(k)) is int and 0 <= p[k] <= 100
+                                                                for k in ("x", "y")) for p in punkte)):
+                        errors.append(f"[{ort}] Jede Fundstelle benötigt eine Bildposition in Prozent.")
                 if art == "wege" and (not isinstance(felder, list) or len(felder) != 4
                         or not texte_ok(uebung.get("kombinationen"), 4)
                         or len(set(uebung["kombinationen"])) != 4):
@@ -213,6 +226,8 @@ def pruefe_rollen(rollen: set[str], jahre: list[int], werte: set[str], errors: l
         if not arten:
             errors.append(f"[{rolle}] Keine spielbare Übung.")
         alle_arten.update(arten)
+    if set(legenden) - verwendet:
+        errors.append(f"[Medien] Ungenutzte Rollenillustrationen: {sorted(set(legenden) - verwendet)}")
     if alle_arten != {"wege", "post", "spuren"}:
         errors.append("[Rollen] Im gesamten Spiel müssen Wege, Briefwechsel und untersuchbare Szenen vorkommen.")
 
@@ -258,7 +273,8 @@ def main(argv: list[str] | None = None) -> int:
     valid_kartentypen = {"karte", "feldpost", "lebensmittel", "zeitung", "amtlich"}
 
     rollen = {e["id"] for e in herk["erwerbslagen"]} | {"front", "offizier", "etappe"}
-    pruefe_rollen(rollen, sorted(kapitel_jahre), valid_werte, errors)
+    legenden = medien.get("rollenIllustrationen", {})
+    pruefe_rollen(rollen, sorted(kapitel_jahre), valid_werte, legenden, errors)
 
     # 2. Live-Emotions-Kachel pruefen
     expected_emotions = {"neutral", "hungrig", "erschoepft", "angst", "einsam"}
@@ -585,14 +601,9 @@ def main(argv: list[str] | None = None) -> int:
     stufe2_gesamt = 0
     webp_geprueft = 0
 
-    # Die Bild-IDs der Rollen werden wie in der Engine aus Rolle und Zeitabschnitt gebildet.
     rollenbilder = [
-        {"id": f"rolle_{rolle}_{zeit}", "stufe": 2, "status": "vorhanden"}
-        for rolle in sorted(rollen) for zeit in ("frueh", "spaet")
+        {"id": bild, "stufe": 2, "status": "vorhanden"} for bild in sorted(legenden)
     ]
-    legenden = medien.get("rollenIllustrationen", {})
-    if set(legenden) != {bild["id"] for bild in rollenbilder}:
-        errors.append("[Medien] Die Bildlegenden müssen genau die Rollenillustrationen abdecken.")
     for bild, legende in legenden.items():
         if not all(isinstance(legende.get(k), str) and legende[k].strip() for k in ("unterschrift", "alt")):
             errors.append(f"[Medien] Bildunterschrift oder Alternativtext für {bild} fehlt.")

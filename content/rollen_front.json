@@ -6,6 +6,7 @@
   "jahre": [
     {
       "titel": "Der rote Faden",
+      "bildId": "rolle_front_morgen",
       "text": "Am Morgen deiner Abfahrt lehnt deine Schwester Lene am Küchentisch. Vom Stopfen hat sie noch einen roten Wollfaden am Ärmel. Sie zupft ihn ab und bindet ihn um einen Stapel leerer Karten. »{name}, alle sagen mir, du wirst schon schreiben. Woran soll ich merken, wie es dir geht?« Du versprichst ihr, aus dem Feld so zu schreiben, dass sie sich auf deine Worte verlassen kann. Eine Karte zieht sie heraus. »Zeig mal.«",
       "a": [
         "Mit dem Datum anfangen",
@@ -21,6 +22,7 @@
     },
     {
       "titel": "Zwei Zeilen nach Hause",
+      "bildId": "rolle_front_frueh",
       "text": "Heute bekommst du in der Unterkunft Papier. Am 6. Februar sitzt du auf deinem Mantel und legst eine Karte auf den Deckel einer Kiste. Du hast die ganze Nacht kaum geschlafen. Lene will wissen, was sie eurer Mutter vorlesen darf. Bis zum Einsammeln der Post bleibt Platz für zwei Zeilen.",
       "a": [
         "Lene vom Wachliegen erzählen",
@@ -36,6 +38,7 @@
     },
     {
       "titel": "Die Antwort kommt als zweite",
+      "bildId": "rolle_front_mitte",
       "text": "Im Ruhequartier wandert der Postsack von Hand zu Hand. Heute liegen gleich zwei Umschläge von Lene darin. Auf dem einen klebt über der Anschrift ein zweiter Zettel. Lene hat nach Wochen ohne Nachricht geglaubt, du wolltest ihr nicht mehr schreiben. Erst aus ihren beiden Briefen zusammen kannst du lesen, was zu Hause passiert ist.",
       "uebung": {
         "art": "post",
@@ -68,8 +71,9 @@
       ],
       "ort": "Postausgabe im Ruhequartier",
       "vertiefung": {
-        "ort": "Schreibplatz im Ruhequartier",
         "titel": "Die falsche Hausnummer",
+        "bildId": "rolle_front_mitte",
+        "ort": "Schreibplatz im Ruhequartier",
         "text": "Bevor die Post abgeholt wird, liest du Lenes Brief noch einmal. Unter der Anschrift von Tante Ida hat sie eine Ziffer ausgebessert. Ist es eine Drei oder eine Acht? Willi flickt neben dir eine Tasche. Einmal hat er in derselben Straße Pakete ausgetragen.",
         "a": [
           "Willi um einen Blick bitten",
@@ -91,6 +95,7 @@
     },
     {
       "titel": "Etwas, das hierbleibt",
+      "bildId": "rolle_front_frueh",
       "text": "Lenes Handschrift wird zum Rand hin klein. »Ich habe auch manchmal Angst, {name}. Wenn ich Mutter von dir vorlese, soll meine Stimme immer gleich klingen.« Neben dir sitzt Willi, der seinen eigenen Brief gerade wieder eingesteckt hat. Er fragt, ob daheim jemand versteht, warum ihr manchmal tagelang kein Wort aufs Papier bringt.",
       "a": [
         "Willi Lenes Frage vorlesen",
@@ -113,6 +118,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Die Delle im Becher",
+          "bildId": "rolle_front_frueh",
           "ort": "Werkbank im Ruhequartier",
           "text": "Als du trinken willst, wird dein Ärmel nass. An der Delle, die Lene aus deinen Karten kennt, läuft Wasser aus dem Blechbecher. Karl sitzt im Hof über einem Kochtopf mit losem Henkel. Im Frieden war er Klempner. Er kann die Delle glätten und die Stelle flicken. Oder er gibt dir für den Dienst einen anderen Becher. »Wer merkt schon den Unterschied, {name}?« Dir fällt gleich eine ein.",
           "a": [
@@ -136,6 +142,7 @@
     },
     {
       "titel": "Die Nachricht von der Heimkehr",
+      "bildId": "rolle_front_frueh",
       "text": "Als die Waffen im November schweigen, hebst du eine Karte für Lene auf. Andere reden schon vom ersten Essen daheim. Du hast noch keinen Tag erfahren, an dem du selbst aufbrechen kannst. Unter Lenes letzter Frage steht eine dünne Bleistiftlinie. »Soll ich Mutter holen, wenn du kommst?«",
       "a": [
         "Das Wiedersehen offenlassen",
@@ -154,6 +161,7 @@
     },
     {
       "titel": "Was zwischen den Karten stand",
+      "bildId": "rolle_front_spaet",
       "text": "Wieder an Lenes Küchentisch. Der rote Faden schneidet in ein dickes Bündel. Lene legt dir die Karte vom 6. Februar 1915 hin. »Damals dachte ich, ich weiß jetzt, wie es dir geht. War das so, {name}?« Diesmal kann sie dir ins Gesicht sehen, während du antwortest.",
       "rueckgriff": {
         "jahr": 1915,

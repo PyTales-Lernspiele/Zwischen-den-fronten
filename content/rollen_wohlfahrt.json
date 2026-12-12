@@ -6,6 +6,7 @@
   "jahre": [
     {
       "titel": "Die Kelle am Nagel",
+      "bildId": "rolle_wohlfahrt_frueh",
       "text": "Am ersten Morgen im Vereinshaus wirst du für die Essensausgabe eingeteilt. Luise, die Köchin, klopft den lockeren Holzgriff ihrer Blechkelle fest. Vor dem Fenster warten Leute mit Töpfen. »Meine Nachbarin Berta kann mit ihrem kranken Bein hier keine halbe Stunde stehen«, sagt Luise. »{name}, kannst du ihr heute trotzdem ein Mittagessen bringen?« Du versprichst es. Als Luise den ersten Deckel hebt, merkst du, dass du Berta noch nie gesehen hast.",
       "a": [
         "Mit der ersten Portion losgehen",
@@ -26,6 +27,7 @@
     },
     {
       "titel": "Der Name auf dem Deckel",
+      "bildId": "rolle_wohlfahrt_frueh",
       "text": "Berta schickt ihren Deckel zurück. Auf dem Rand steht groß ihr Name. Heute ist er bis zur Straße zu lesen. »Ich habe meine Gründe, {name}, aber die gehören mir«, sagt sie, als du wiederkehrst. Luise muss nach der Ausgabe noch wissen, welcher Topf in welches Haus kommt. Du hast beide Frauen darum gebeten, sich auf deinen Gang zu verlassen.",
       "a": [
         "Ein vereinbartes Zeichen einritzen",
@@ -40,6 +42,7 @@
     },
     {
       "titel": "Am Ende der Reihe",
+      "bildId": "rolle_wohlfahrt_mitte",
       "text": "Mehr Leute essen in der Kriegsküche. Luise steht am großen Kessel, du am Ausgabefenster. Als du eine Portion für Berta beiseitestellst, sagt ein Mann ganz hinten, für Leute vor dem Fenster bleibe dann wohl nichts übrig. Berta hört ihn von der Bank vor der Tür. Heute hat sie den Weg gewagt, stehen kann sie immer noch kaum. Sie winkt dich zu sich.",
       "a": [
         "Berta ihren Platz wählen lassen",
@@ -67,6 +70,7 @@
       },
       "vertiefung": {
         "titel": "Die Kelle splittert",
+        "bildId": "rolle_wohlfahrt_mitte",
         "text": "Nach der Ausgabe zieht Luise einen Splitter aus der Hand. Der Griff der Kelle ist rau geworden. Im Vereinshaus könnte jemand eine neue Kelle beschaffen. Berta streicht mit dem Daumen über das Holz. »Ich kenne jemanden, der den alten Griff glätten kann.«",
         "a": [
           "Den alten Griff mit Berta herrichten",
@@ -89,6 +93,7 @@
     },
     {
       "titel": "Wessen Weg zählt?",
+      "bildId": "rolle_wohlfahrt_mitte",
       "text": "Bertas Bein tut in der Kälte wieder mehr weh. Gleichzeitig ist die Frau, die gewöhnlich zwei Töpfe aus der Küche trägt, mit Husten zu Hause. Heute muss von der Küche aus erst der eine, dann der andere Hof erreicht werden. Luise kann vom Kessel kaum weg. Mit dem Finger ziehst du Wege auf die beschlagene Fensterscheibe. Wer übernimmt unterwegs Verantwortung?",
       "a": [
         "Die erste Strecke selbst tragen",
@@ -137,6 +142,7 @@
     },
     {
       "titel": "Bertas eigener Dienst",
+      "bildId": "rolle_wohlfahrt_spaet",
       "text": "Eine der Frauen in der Küche ist krank. Luise schöpft so hastig, dass der Holzgriff wieder wackelt. Berta kommt mit einem Stock ins Vereinshaus. »Sitzen kann ich längst«, sagt sie. »Ihr habt nie gefragt, was ich sonst noch kann.« Sie möchte selbst einen Dienst übernehmen und will dafür auch an Tagen mitessen, an denen ihr Bein sie im Stich lässt.",
       "a": [
         "Berta die Rückmeldungen überlassen",
@@ -158,6 +164,7 @@
         "jahr": 1914,
         "szene": {
           "titel": "Drei Töpfe vor einer Tür",
+          "bildId": "rolle_wohlfahrt_spaet",
           "text": "Die Nachbarin, die dich beim ersten Hausbesuch mit zu Berta nahm, steht vor der Tür mit der Glaskugel. Sie trägt drei volle Töpfe und sieht blass aus. Heute kann sie nicht auch noch die Treppen steigen. »Ich bin unten«, ruft Berta aus dem Erdgeschoss. Seit ihr Bein besser ist, hat die Hauswirtin ihr das kleine Zimmer an der Straße vermietet. »{name}, ich kenne inzwischen jedes Klopfen. Gebt mir eine Arbeit, die ich hier tun kann.«",
           "a": [
             "Berta die Übergabe anvertrauen",
@@ -181,6 +188,7 @@
     },
     {
       "titel": "Zu Tisch",
+      "bildId": "rolle_wohlfahrt_spaet",
       "text": "Luise hebt die alte Kelle vom Nagel. Im Vereinshaus steht ein kleiner Tisch zur Entscheidung. Man könnte an ihm Suppe ausgeben, aber auch mit den Leuten essen, die von der Straße kommen. Berta hat statt ihres Topfes drei Löffel mitgebracht. »{name}, wer kümmert sich heute um den Menschen vor dem Fenster?« Du kennst mittlerweile die Stiege, die Bank und die Gesichter auf beiden Seiten.",
       "a": [
         "Den Tisch vor das Fenster tragen",

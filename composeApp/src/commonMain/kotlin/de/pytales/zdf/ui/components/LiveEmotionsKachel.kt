@@ -48,6 +48,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import de.pytales.zdf.content.GameContent
+import de.pytales.zdf.engine.GameState
+import de.pytales.zdf.engine.rolle
 import de.pytales.zdf.model.Stimmung
 import de.pytales.zdf.ui.media.ArchivPortraitBild
 import de.pytales.zdf.ui.state.LiveEmotionUiState
@@ -277,6 +280,31 @@ fun ArchivPortraitRahmen(
     }
 }
 
+data class FigurenErinnerung(
+    val bezugsperson: String,
+    val frage: String,
+    val jahr: Int,
+    val wahl: String,
+    val ergebnis: String,
+)
+
+internal fun GameContent.figurenErinnerung(state: GameState): FigurenErinnerung? {
+    val rolle = rolle(state) ?: return null
+    // Nach dem ersten Morgen zählen auch die zusätzlichen Alltagsentscheidungen im langen Spiel.
+    if (state.protokoll.none { it.ereignisId.startsWith("rolle_${rolle.id}_") }) return null
+    val eintrag = state.protokoll.lastOrNull { it.station.isNotBlank() && it.nachklang != null } ?: return null
+    val ausgang = eintrag.nachklang?.text ?: return null
+    // Der Nachklang enthält den bereits gelesenen Ausgang. Die spätere Jahreserinnerung
+    // könnte hier Folgen vorwegnehmen, die beim Öffnen der Karte noch ausstehen.
+    return FigurenErinnerung(
+        bezugsperson = rolle.person,
+        frage = rolle.frage,
+        jahr = eintrag.jahr,
+        wahl = eintrag.wahl,
+        ergebnis = ausgang,
+    )
+}
+
 /**
  * Ruhige Figuren-Detailkarte für die Darstellung im leichten Overlay (ohne Technik-/Asset-IDs).
  */
@@ -285,6 +313,7 @@ fun LiveEmotionDetailKarte(
     emotion: LiveEmotionUiState,
     onSchliessen: () -> Unit,
     modifier: Modifier = Modifier,
+    erinnerung: FigurenErinnerung? = null,
     portraitContent: (@Composable BoxScope.(portraitId: String) -> Unit)? = null,
 ) {
     val farben = ArchivTheme.farben
@@ -326,7 +355,7 @@ fun LiveEmotionDetailKarte(
                     ArchivPortraitRahmen(
                         emotion = emotion,
                         stimmungsFarbe = akzent,
-                        groesse = 80.dp,
+                        groesse = if (metrik.kopfNebeneinander) 80.dp else 56.dp,
                         aufDunkel = false,
                         portraitContent = portraitContent,
                     )
@@ -345,21 +374,6 @@ fun LiveEmotionDetailKarte(
                             style = MaterialTheme.typography.bodySmall,
                             color = farben.tinteMatt,
                         )
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            ArchivStempel(
-                                text = emotion.stimmungBezeichnung,
-                                farbe = akzent,
-                                hintergrund = akzent.copy(alpha = 0.09f),
-                            )
-                            Text(
-                                text = emotion.stimmungKurzhinweis,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = farben.tinteMatt,
-                            )
-                        }
                     }
                     Box(
                         modifier = Modifier
@@ -376,6 +390,22 @@ fun LiveEmotionDetailKarte(
                     ) {
                         SchliessenIcon(farbe = farben.tinteMatt, groesse = 18.dp)
                     }
+                }
+
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    ArchivStempel(
+                        text = emotion.stimmungBezeichnung,
+                        farbe = akzent,
+                        hintergrund = akzent.copy(alpha = 0.09f),
+                    )
+                    Text(
+                        text = emotion.stimmungKurzhinweis,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = farben.tinteMatt,
+                    )
                 }
 
                 Row(
@@ -400,6 +430,42 @@ fun LiveEmotionDetailKarte(
                         color = farben.tinte,
                         modifier = Modifier.padding(vertical = 8.dp),
                     )
+                }
+
+                if (erinnerung != null) {
+                    ArchivTrennlinie()
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(
+                            text = erinnerung.bezugsperson,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = farben.tinte,
+                            modifier = Modifier.archivUeberschrift(),
+                        )
+                        Text(
+                            text = erinnerung.frage,
+                            style = MaterialTheme.typography.bodyMedium,
+                            fontFamily = FontFamily.Serif,
+                            color = farben.tinte,
+                        )
+                    }
+                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(
+                            text = "Deine letzte Entscheidung · ${erinnerung.jahr}",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = farben.tinteMatt,
+                        )
+                        Text(
+                            text = "»${erinnerung.wahl}«",
+                            style = MaterialTheme.typography.bodyMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = farben.tinte,
+                        )
+                        Text(
+                            text = erinnerung.ergebnis,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = farben.tinte,
+                        )
+                    }
                 }
             }
         }

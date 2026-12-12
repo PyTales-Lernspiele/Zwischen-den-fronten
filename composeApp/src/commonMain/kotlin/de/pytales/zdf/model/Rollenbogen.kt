@@ -18,6 +18,7 @@ data class Rollenbogen(
 @Serializable
 data class Rollenszene(
     val titel: String,
+    val bildId: String,
     val text: String,
     val a: List<String>,
     val b: List<String>,

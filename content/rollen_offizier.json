@@ -6,6 +6,7 @@
   "jahre": [
     {
       "titel": "Noch eine Zeile frei",
+      "bildId": "rolle_offizier_frueh",
       "text": "An deinem ersten Morgen als Offiziersaspirant bittet dich Julius hinter den Kasernenhof. Er hat im Frieden beim Fotografen gelernt. Er stellt die Kamera scharf und rückt für das Gruppenbild zwei Stühle vor einem grauen Tuch zurecht. »Dich lassen sie an den Tisch mit der Tinte, {name}. Schreibst du uns die Namen darunter?« Er will einen Abzug für seine Schwester. Du versprichst ihm, dass jeder selbst sagen darf, wie er auf dem Bild heißt. Neben dem hinteren Stuhl wartet ein schmaler Junge auf deine Feder.",
       "a": [
         "Den Jungen nach seinem Namen fragen",
@@ -21,6 +22,7 @@
     },
     {
       "titel": "Ein Abzug für die Schwester",
+      "bildId": "rolle_offizier_mitte",
       "text": "Julius hat seiner Schwester Ida einen Abzug geschickt. Sie erkennt ihren Bruder am Sitz seiner Jacke, schreibt sie. Aber warum trägt der Mann am Rand den Kopf so hoch? Du weißt es noch. Auf dem Hof hatte der hintere Stuhl ein kurzes Bein, alle drei hielten das Tuch hoch. Julius will Ida antworten. Zugleich bittet ein Vorgesetzter dich, ihm den zweiten Abzug zu überlassen.",
       "a": [
         "Den krummen Stuhl dazuschreiben",
@@ -42,13 +44,14 @@
     },
     {
       "titel": "Was der Fleck verdeckt",
-      "text": "Ferdinand Wilms ist nach einer Verwundung ins Lazarett gekommen. Seine Mutter hat von eurem Gruppenbild gehört. Ihr fehlt ein Bild ihres erwachsenen Sohnes. Julius hat ihr deine Anschrift gegeben. Du kannst ihr sagen, welcher der Männer ihr Sohn ist. Auf dem Abzug siehst du einen dunklen Fleck neben Ferdinands Hand. Bevor du antwortest, siehst du genauer hin.",
+      "bildId": "rolle_offizier_mitte",
+      "text": "Ferdinand Wilms ist nach einer Verwundung ins Lazarett gekommen. Seine Mutter hat von eurem Gruppenbild gehört. Ihr fehlt ein Bild ihres erwachsenen Sohnes. Julius hat ihr deine Anschrift gegeben. Du kannst ihr sagen, welcher der Männer ihr Sohn ist. Ferdinand sitzt ganz rechts. Auf seinem Schoß siehst du einen dunklen Fleck. Bevor du antwortest, siehst du genauer hin.",
       "uebung": {
         "art": "spuren",
         "titel": "Lies die beiden Seiten des Bildes",
         "felder": [
           [
-            "Vorderseite · Ferdinands Hand",
+            "Vorderseite · der dunkle Fleck",
             "Der dunkle Fleck reicht bis an den Stuhl. Julius erinnert sich an eine gefaltete Mütze, die Ferdinand vor die Hände hielt, weil er sich vor dem Fotografen schämte."
           ],
           [
@@ -77,6 +80,7 @@
     },
     {
       "titel": "Ferdinand diktiert",
+      "bildId": "rolle_offizier_mitte",
       "text": "Ferdinands Schwester schreibt für ihn, weil er die rechte Hand noch kaum bewegen kann. »Natürlich wars das Tuch. Und geschämt hab ich mich auch.« Über seine Hand, lässt er ausrichten, möchte er daheim selbst sprechen. Julius will ihm auch einen Abzug machen lassen. Für den Begleitbrief reicht er dir die Feder.",
       "a": [
         "Den freien Platz Ferdinand lassen",
@@ -90,8 +94,9 @@
       ],
       "ort": "Unterkunft vor der Postausgabe",
       "vertiefung": {
-        "ort": "Postausgabe im Quartier",
         "titel": "Das Wort am Rand",
+        "bildId": "rolle_offizier_mitte",
+        "ort": "Postausgabe im Quartier",
         "text": "Noch am selben Abend kramt Julius den Brief aus dem Lazarett hervor. »Was heißt das da am Rand?« Im vertrauten Ton von Ferdinands Schwester steht etwas über Haarekämmen. Am Fenster warten zwei Männer darauf, dass du ihnen vorliest. Sie kennen den Jungen vom Foto.",
         "a": [
           "Den einen Satz über das Bild vorlesen",
@@ -107,6 +112,7 @@
     },
     {
       "titel": "Julius gibt das Bild zurück",
+      "bildId": "rolle_offizier_spaet",
       "text": "Julius ist inzwischen in eine andere Kompanie gekommen. Kurz bevor ihr nach Hause könnt, erhältst du ein Päckchen von ihm. Der alte Abzug liegt zwischen zwei Stück Pappe. Auf der Hülle steht dein Name. »{name}, nimm ihn mit. Ich kann die Uniformen bald nicht mehr sehen. Ida hebt meinen Platz daheim sowieso auf.« Ein Kamerad möchte den Abzug noch einmal herumgehen lassen.",
       "a": [
         "Das Päckchen wieder zubinden",
@@ -123,6 +129,7 @@
         "jahr": 1916,
         "szene": {
           "titel": "Ein anderer Blick auf Ferdinand",
+          "bildId": "rolle_offizier_spaet",
           "ort": "Wartesaal auf der Heimfahrt",
           "text": "Auf der Heimfahrt steigst du in einem Wartesaal über einen abgestellten Koffer. »{name}! Immer noch mit den Augen beim Papier?« Ferdinand Wilms hält dir die linke Hand hin. Seine Rechte ist nach der Verwundung steif geblieben. Julius hat dir den Gruppenabzug für Ida mitgegeben. Auf das Blatt im Gepäck deutend fragt Ferdinand: »Kann sich dort einer vorstellen, dass ich inzwischen mit links schreibe?«",
           "a": [
@@ -146,6 +153,7 @@
     },
     {
       "titel": "Das kleine Bild im großen Rahmen",
+      "bildId": "rolle_offizier_spaet",
       "text": "Ida hat dich in Julius’ Werkstatt eingeladen. Julius steht in der Tür, schmaler als auf dem Foto. Die beiden Stühle vor dem grauen Tuch sind für Kunden. Auf einem davon liegt ein Rahmen für den Abzug vom ersten Morgen. Ida hat für das Familienalbum darunter »Unser Julius im Feld« geschrieben. Er schüttelt den Kopf. »Das war der Hof. Sonst erinnert sich bald keiner mehr.« Er schiebt dir die Feder hin.",
       "rueckgriff": {
         "jahr": 1914,

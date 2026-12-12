@@ -179,9 +179,9 @@ class SpielController(
             speicher?.lesen()?.let { text ->
                 val geladen = Spielstand.dekodieren(text)
                 letzterSpielstand = text
-                val morgen = engine.aktualisiereOffenenMorgen(geladen.gameState)
-                if (morgen == geladen.gameState) geladen else {
-                    val neu = geladen.copy(gameState = morgen)
+                val aktuell = engine.aktualisiereRollenkarte(geladen.gameState)
+                if (aktuell == geladen.gameState) geladen else {
+                    val neu = geladen.copy(gameState = aktuell)
                     val aktualisiert = Spielstand.kodieren(neu)
                     runCatching { requireNotNull(speicher).schreiben(aktualisiert) }
                         .fold(
